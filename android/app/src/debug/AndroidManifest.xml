@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- مطلوب للتطوير (hot reload) ولمكالمات الـ API. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- نسخة debug بس: الـ API المحلي على http://10.0.2.2:5000 من غير تشفير. -->
+    <application android:usesCleartextTraffic="true" />
+</manifest>
