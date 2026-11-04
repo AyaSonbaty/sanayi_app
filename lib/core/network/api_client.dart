@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:typed_data';
 
 import 'package:dio/dio.dart';
 
@@ -8,6 +9,11 @@ import '../session/session_store.dart';
 import 'api_exception.dart';
 
 enum _RefreshResult { refreshed, rejected, unavailable }
+
+/// المستخدم ضغط «إلغاء» أثناء الرفع. مش خطأ، فمش بيتحوّل لـ [ApiException].
+class UploadCancelled implements Exception {
+  const UploadCancelled();
+}
 
 /// الباب الوحيد للـ API.
 /// - بيضيف التوكن لكل طلب محتاجه.
@@ -45,14 +51,80 @@ class ApiClient {
   }) =>
       _json(() => dio.get<Map<String, dynamic>>(path, queryParameters: query));
 
+  /// للـ endpoints اللي بترد بقايمة JSON (التصنيفات والمناطق).
+  Future<List<dynamic>> getList(
+    String path, {
+    Map<String, dynamic>? query,
+  }) async {
+    try {
+      final response =
+          await dio.get<List<dynamic>>(path, queryParameters: query);
+      return response.data ?? const <dynamic>[];
+    } on DioException catch (e) {
+      throw ApiException.fromDio(e);
+    }
+  }
+
   Future<Map<String, dynamic>> postJson(String path, {Object? data}) =>
       _json(() => dio.post<Map<String, dynamic>>(path, data: data));
+
+  Future<Map<String, dynamic>> putJson(String path, {Object? data}) =>
+      _json(() => dio.put<Map<String, dynamic>>(path, data: data));
 
   /// للـ endpoints اللي بترد 204 من غير محتوى.
   Future<void> postNoContent(String path, {Object? data}) async {
     try {
       await dio.post<void>(path, data: data);
     } on DioException catch (e) {
+      throw ApiException.fromDio(e);
+    }
+  }
+
+  Future<void> delete(String path) async {
+    try {
+      await dio.delete<void>(path);
+    } on DioException catch (e) {
+      throw ApiException.fromDio(e);
+    }
+  }
+
+  /// تنزيل ملف (صورة أو PDF) بالتوكن. الـ API بيرد بالملف نفسه مش JSON.
+  Future<Uint8List> getBytes(String path) async {
+    try {
+      final response = await dio.get<List<int>>(
+        path,
+        options: Options(responseType: ResponseType.bytes),
+      );
+      return Uint8List.fromList(response.data ?? const <int>[]);
+    } on DioException catch (e) {
+      throw ApiException.fromDio(e);
+    }
+  }
+
+  /// رفع ملف (multipart).
+  /// [buildForm] بتتنده مرة لكل محاولة: الـ FormData بتتقفل بعد أول إرسال، فلو التوكن خلص
+  /// واتجدد لازم نبني واحدة جديدة للمحاولة التانية (شوف _onError).
+  /// الإلغاء بيرمي [UploadCancelled].
+  Future<Map<String, dynamic>> postMultipart(
+    String path,
+    FormData Function() buildForm, {
+    void Function(int sent, int total)? onProgress,
+    CancelToken? cancelToken,
+  }) async {
+    try {
+      final response = await dio.post<Map<String, dynamic>>(
+        path,
+        data: buildForm(),
+        options: Options(
+          contentType: Headers.multipartFormDataContentType,
+          extra: {'formBuilder': buildForm},
+        ),
+        onSendProgress: onProgress,
+        cancelToken: cancelToken,
+      );
+      return response.data ?? <String, dynamic>{};
+    } on DioException catch (e) {
+      if (e.type == DioExceptionType.cancel) throw const UploadCancelled();
       throw ApiException.fromDio(e);
     }
   }
@@ -101,8 +173,14 @@ class ApiClient {
     switch (await _refresh()) {
       case _RefreshResult.refreshed:
         try {
-          // ملحوظة: رفع الملفات (FormData) هيحتاج معاملة خاصة هنا في المرحلة 2.
           request.extra['retried'] = true;
+
+          // الـ FormData بتتقفل بعد الإرسال الأول، فبنبني واحدة جديدة للمحاولة التانية.
+          final builder = request.extra['formBuilder'];
+          if (builder is FormData Function()) {
+            request.data = builder();
+          }
+
           handler.resolve(await dio.fetch<dynamic>(request));
         } on DioException catch (retryError) {
           handler.next(retryError);
