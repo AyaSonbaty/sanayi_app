@@ -1027,4 +1027,870 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get adRejectConfirm => 'تأكيد الرفض';
+
+  @override
+  String get beWorkerNotAvailable => 'هذا الصنايعي غير متاح حاليًا.';
+
+  @override
+  String get beInvalidTransition => 'تغيّرت حالة الحجز. تم تحديث الصفحة.';
+
+  @override
+  String get beForbidden => 'لا تملك صلاحية تنفيذ هذا الإجراء.';
+
+  @override
+  String get bkListTitle => 'حجوزاتي';
+
+  @override
+  String get bkTabActive => 'نشطة';
+
+  @override
+  String get bkTabCompleted => 'مكتملة';
+
+  @override
+  String get bkTabClosed => 'ملغاة ومرفوضة';
+
+  @override
+  String get bkEmptyTitle => 'لا توجد حجوزات بعد';
+
+  @override
+  String get bkEmptyBody => 'عندما تطلب خدمة من صنايعي ستظهر هنا مع حالتها.';
+
+  @override
+  String get bkExplore => 'استكشف الصنايعية';
+
+  @override
+  String get bkViewDetails => 'عرض التفاصيل';
+
+  @override
+  String bkAreaPendingCustomer(String area) {
+    return '$area · العنوان الكامل يظهر بعد القبول';
+  }
+
+  @override
+  String bkAreaPendingWorker(String area) {
+    return '$area · العنوان والهاتف يظهران بعد القبول';
+  }
+
+  @override
+  String bkAreaDetails(String area) {
+    return '$area · العنوان الكامل في التفاصيل';
+  }
+
+  @override
+  String get bkStatusPending => 'قيد الانتظار';
+
+  @override
+  String get bkStatusAccepted => 'مقبول';
+
+  @override
+  String get bkStatusInProgress => 'جارٍ التنفيذ';
+
+  @override
+  String get bkStatusCompleted => 'مكتمل';
+
+  @override
+  String get bkStatusRejected => 'مرفوض';
+
+  @override
+  String get bkStatusCancelled => 'ملغي';
+
+  @override
+  String get bkDatePending => 'الموعد المطلوب (غير مؤكد)';
+
+  @override
+  String get bkDateConfirmed => 'الموعد المؤكد';
+
+  @override
+  String get bkDateStarted => 'بدأ التنفيذ';
+
+  @override
+  String get bkDateDone => 'تاريخ التنفيذ';
+
+  @override
+  String get bkDateRequested => 'الموعد المطلوب';
+
+  @override
+  String get bkDetailTitleCustomer => 'تفاصيل الحجز';
+
+  @override
+  String get bkDetailTitleWorker => 'تفاصيل الطلب';
+
+  @override
+  String get bkMsgPendingC =>
+      'بانتظار رد الصنايعي. الموعد المطلوب غير مؤكد حتى يقبل الطلب.';
+
+  @override
+  String get bkMsgAcceptedC =>
+      'تم قبول طلبك. الموعد مؤكد، ورقم هاتف الصنايعي ظاهر أدناه.';
+
+  @override
+  String get bkMsgInProgressC =>
+      'بدأ التنفيذ. لا يمكن إلغاء الحجز الآن، ويمكن الإبلاغ عن مشكلة.';
+
+  @override
+  String get bkMsgCompletedC => 'اكتمل الحجز. يمكن تقييم الصنايعي مرة واحدة.';
+
+  @override
+  String get bkMsgRejectedC => 'رفض الصنايعي الطلب. هذه الصفحة للعرض فقط.';
+
+  @override
+  String get bkMsgCancelledC => 'أُلغي الحجز. هذه الصفحة للعرض فقط.';
+
+  @override
+  String get bkMsgPendingW => 'طلب جديد من العميل. الرد مطلوب لتأكيد الموعد.';
+
+  @override
+  String get bkMsgAcceptedW =>
+      'تم قبول الطلب. بيانات التواصل والعنوان ظاهرة الآن.';
+
+  @override
+  String get bkMsgInProgressW =>
+      'بدأ التنفيذ. يمكن تأكيد إتمام العمل بعد الانتهاء.';
+
+  @override
+  String get bkMsgCompletedW => 'تم إتمام الطلب. هذه الصفحة للعرض فقط.';
+
+  @override
+  String get bkMsgRejectedW => 'رفض الصنايعي الطلب.';
+
+  @override
+  String get bkMsgCancelledW => 'أُلغي الطلب. هذه الصفحة للعرض فقط.';
+
+  @override
+  String get bkRowWorker => 'الصنايعي';
+
+  @override
+  String get bkRowCustomer => 'العميل';
+
+  @override
+  String get bkRowArea => 'المنطقة';
+
+  @override
+  String get bkRowPrice => 'السعر';
+
+  @override
+  String get bkRowAddress => 'العنوان';
+
+  @override
+  String get bkRowPhoneWorker => 'رقم هاتف الصنايعي';
+
+  @override
+  String get bkRowPhoneCustomer => 'الهاتف';
+
+  @override
+  String get bkPhoneLockedPending => 'يظهر بعد قبول الطلب';
+
+  @override
+  String get bkContactHidden => 'بيانات التواصل غير متاحة لهذا الحجز.';
+
+  @override
+  String get bkWorkerLockNote =>
+      'العنوان الكامل ورقم الهاتف يظهران بعد قبول الطلب.';
+
+  @override
+  String get bkBoxDescription => 'وصف المشكلة';
+
+  @override
+  String get bkBoxCustomerDescription => 'وصف العميل';
+
+  @override
+  String get bkBoxRejectReasonCustomer => 'سبب الرفض · الصنايعي';
+
+  @override
+  String get bkBoxRejectReasonWorker => 'سبب الرفض';
+
+  @override
+  String bkBoxCancelReason(String who) {
+    return 'سبب الإلغاء · $who';
+  }
+
+  @override
+  String get bkBoxReviewCustomer => 'تقييمك';
+
+  @override
+  String get bkBoxReviewWorker => 'تقييم العميل';
+
+  @override
+  String get bkRoleCustomer => 'العميل';
+
+  @override
+  String get bkRoleWorker => 'الصنايعي';
+
+  @override
+  String get bkTimelineCustomer => 'مسار الحجز';
+
+  @override
+  String get bkTimelineWorker => 'مسار الطلب';
+
+  @override
+  String get bkEvCreatedCustomer => 'طلب الحجز';
+
+  @override
+  String get bkEvCreatedWorker => 'تم استلام الطلب';
+
+  @override
+  String get bkEvAcceptedCustomer => 'قبول الطلب';
+
+  @override
+  String get bkEvAcceptedWorker => 'تم قبول الطلب';
+
+  @override
+  String get bkEvRejectedCustomer => 'رفض الطلب';
+
+  @override
+  String get bkEvRejectedWorker => 'تم رفض الطلب';
+
+  @override
+  String get bkEvCancelledCustomer => 'إلغاء الحجز';
+
+  @override
+  String get bkEvCancelledWorker => 'تم إلغاء الطلب';
+
+  @override
+  String get bkEvStarted => 'بدأ التنفيذ';
+
+  @override
+  String get bkEvCompletedCustomer => 'اكتمل الحجز';
+
+  @override
+  String get bkEvCompletedWorker => 'تم إتمام العمل';
+
+  @override
+  String bkEvReason(String note) {
+    return 'السبب: $note';
+  }
+
+  @override
+  String get bkAcceptRequest => 'قبول الطلب';
+
+  @override
+  String get bkRejectRequest => 'رفض الطلب';
+
+  @override
+  String get bkStartWork => 'بدء التنفيذ';
+
+  @override
+  String get bkCompleteWork => 'تأكيد إتمام العمل';
+
+  @override
+  String get bkCancelRequest => 'إلغاء الطلب';
+
+  @override
+  String get bkCancelRequestWorker => 'إلغاء الطلب';
+
+  @override
+  String get bkCancelBooking => 'إلغاء الحجز';
+
+  @override
+  String get bkReportProblem => 'الإبلاغ عن مشكلة';
+
+  @override
+  String get bkRateWorker => 'تقييم الصنايعي';
+
+  @override
+  String get bkFindAnother => 'البحث عن صنايعي آخر';
+
+  @override
+  String get bkNoCancelNote => 'لا يمكن إلغاء الحجز بعد بدء التنفيذ.';
+
+  @override
+  String get bkWorking => 'جارٍ المعالجة';
+
+  @override
+  String get bkBack => 'رجوع';
+
+  @override
+  String get bkDoneAccepted => 'تم قبول الطلب. ظهرت بيانات التواصل والعنوان.';
+
+  @override
+  String get bkDoneRejected => 'تم رفض الطلب.';
+
+  @override
+  String get bkDoneStarted => 'بدأ التنفيذ.';
+
+  @override
+  String get bkDoneCompleted => 'تم تأكيد إتمام العمل.';
+
+  @override
+  String get bkDoneCancelled => 'تم الإلغاء.';
+
+  @override
+  String get bkCancelPendingTitle => 'إلغاء الطلب؟';
+
+  @override
+  String get bkCancelPendingBody =>
+      'سيُبلَّغ الصنايعي بإلغاء طلبك. لا يمكن التراجع عن هذا الإجراء.';
+
+  @override
+  String get bkCompleteTitle => 'تأكيد إتمام العمل؟';
+
+  @override
+  String get bkCompleteBody =>
+      'سيصل إشعار للعميل بإتمام الطلب، ولا يمكن التعديل بعد التأكيد.';
+
+  @override
+  String get bkCompleteConfirm => 'تأكيد الإتمام';
+
+  @override
+  String get bkCustomerCancelTitle => 'سبب الإلغاء';
+
+  @override
+  String get bkCustomerCancelBody =>
+      'اختيار السبب مطلوب لإتمام الإلغاء، وسيظهر للصنايعي.';
+
+  @override
+  String get bkCustomerCancelReason1 => 'تغيّر الموعد المناسب';
+
+  @override
+  String get bkCustomerCancelReason2 => 'وجدت صنايعي آخر';
+
+  @override
+  String get bkCustomerCancelReason3 => 'لم تعد الخدمة مطلوبة';
+
+  @override
+  String get bkCancelChoiceError => 'اختيار السبب مطلوب لإتمام الإلغاء.';
+
+  @override
+  String get bkCancelConfirm => 'تأكيد الإلغاء';
+
+  @override
+  String get bkWorkerCancelTitle => 'سبب إلغاء الطلب';
+
+  @override
+  String get bkWorkerCancelBody =>
+      'سيصل السبب إلى العميل. الإلغاء بعد القبول يتطلب سببًا.';
+
+  @override
+  String get bkWorkerCancelReason1 => 'ظرف طارئ';
+
+  @override
+  String get bkWorkerCancelReason2 => 'تعذر الوصول إلى العنوان';
+
+  @override
+  String get bkWorkerCancelReason3 => 'تغيّر نطاق العمل المطلوب';
+
+  @override
+  String get bkRejectTitle => 'سبب رفض الطلب';
+
+  @override
+  String get bkRejectBody => 'يظهر السبب للعميل. اختيار سبب واحد مطلوب.';
+
+  @override
+  String get bkRejectReason1 => 'لا يمكن الوصول إلى هذه المنطقة';
+
+  @override
+  String get bkRejectReason2 => 'الموعد المطلوب غير مناسب';
+
+  @override
+  String get bkRejectReason3 => 'الخدمة خارج التخصص';
+
+  @override
+  String get bkRejectChoiceError => 'اختيار سبب واحد مطلوب.';
+
+  @override
+  String get bkRejectConfirm => 'تأكيد الرفض';
+
+  @override
+  String get bkRejectOtherError => 'يلزم كتابة السبب للمتابعة.';
+
+  @override
+  String get bkReasonOther => 'سبب آخر';
+
+  @override
+  String get bkReasonOtherShort => 'أخرى';
+
+  @override
+  String get bkReasonOtherHint => 'كتابة السبب هنا';
+
+  @override
+  String get bkReasonOtherError => 'كتابة السبب مطلوبة.';
+
+  @override
+  String get rpTitle => 'الإبلاغ عن مشكلة';
+
+  @override
+  String get rpInfo =>
+      'لا يمكن إلغاء الطلب بعد التنفيذ. يمكن إرسال بلاغ إلى الإدارة.';
+
+  @override
+  String get rpReasonTitle => 'سبب البلاغ';
+
+  @override
+  String get rpReasonOther => 'أخرى';
+
+  @override
+  String get rpWorkerReason1 => 'العميل لا يرد';
+
+  @override
+  String get rpWorkerReason2 => 'العنوان غير صحيح';
+
+  @override
+  String get rpWorkerReason3 => 'الطلب مختلف عن الوصف';
+
+  @override
+  String get rpCustomerReason1 => 'الصنايعي لا يرد';
+
+  @override
+  String get rpCustomerReason2 => 'العمل مختلف عن المتفق عليه';
+
+  @override
+  String get rpCustomerReason3 => 'سلوك غير لائق';
+
+  @override
+  String get rpChoiceError => 'اختر سببًا للمتابعة.';
+
+  @override
+  String get rpDetailsLabel => 'تفاصيل المشكلة';
+
+  @override
+  String get rpDetailsHelper => 'يلزم وصف المشكلة بجملة واحدة على الأقل.';
+
+  @override
+  String get rpDetailsError => 'يلزم وصف المشكلة للمتابعة.';
+
+  @override
+  String get rpSend => 'إرسال البلاغ';
+
+  @override
+  String get rpSending => 'جارٍ إرسال البلاغ';
+
+  @override
+  String get rpSentSnack => 'تم إرسال البلاغ إلى الإدارة.';
+
+  @override
+  String get rqTitle => 'الطلبات';
+
+  @override
+  String get rqTabNew => 'طلبات جديدة';
+
+  @override
+  String get rqTabAccepted => 'مقبولة';
+
+  @override
+  String get rqTabInProgress => 'جارية';
+
+  @override
+  String get rqTabDone => 'مكتملة';
+
+  @override
+  String get rqEmptyNewTitle => 'لا توجد طلبات جديدة';
+
+  @override
+  String get rqEmptyNewBody => 'تظهر طلبات العملاء الجدد هنا فور وصولها.';
+
+  @override
+  String get rqEmptyAcceptedTitle => 'لا توجد طلبات مقبولة';
+
+  @override
+  String get rqEmptyAcceptedBody =>
+      'الطلبات التي تقبلها تظهر هنا حتى تبدأ تنفيذها.';
+
+  @override
+  String get rqEmptyProgressTitle => 'لا توجد طلبات جارية';
+
+  @override
+  String get rqEmptyProgressBody => 'الطلبات التي تبدأ تنفيذها تظهر هنا.';
+
+  @override
+  String get rqEmptyDoneTitle => 'لا توجد طلبات مكتملة';
+
+  @override
+  String get rqEmptyDoneBody => 'الطلبات التي تُتمّها تظهر هنا.';
+
+  @override
+  String get rqRefreshList => 'تحديث القائمة';
+
+  @override
+  String get cnHome => 'الرئيسية';
+
+  @override
+  String get cnBookings => 'حجوزاتي';
+
+  @override
+  String get cnNotifications => 'الإشعارات';
+
+  @override
+  String get cnAccount => 'حسابي';
+
+  @override
+  String get contactCall => 'اتصال';
+
+  @override
+  String get contactWhatsapp => 'واتساب';
+
+  @override
+  String get contactOpenFailed => 'تعذّر فتح التطبيق على هذا الجهاز.';
+
+  @override
+  String get pagedLoadingMore => 'جارٍ تحميل المزيد';
+
+  @override
+  String get pagedStale => 'تعذّر تحديث البيانات. المعروض قد لا يكون محدّثًا.';
+
+  @override
+  String custGreeting(String name) {
+    return 'مرحبًا، $name';
+  }
+
+  @override
+  String get custGreetingSub => 'ما الخدمة التي تحتاجها اليوم؟';
+
+  @override
+  String get custSearchHint => 'البحث عن صنايعي أو خدمة';
+
+  @override
+  String get custHomeOffline =>
+      'لا يوجد اتصال بالإنترنت. بعض البيانات قد لا تكون محدّثة.';
+
+  @override
+  String get custActiveBooking => 'حجزك النشط';
+
+  @override
+  String get custCategoriesTitle => 'التصنيفات';
+
+  @override
+  String get custTopRated => 'الأعلى تقييمًا';
+
+  @override
+  String get custShowAll => 'عرض الكل';
+
+  @override
+  String get custVerifiedWorker => 'صنايعي موثّق';
+
+  @override
+  String get custViewProfile => 'عرض الملف';
+
+  @override
+  String custPriceFrom(int price) {
+    return 'يبدأ من $price ج.م';
+  }
+
+  @override
+  String get custPriceNote => 'السعر النهائي يُتفق عليه مباشرة بين الطرفين.';
+
+  @override
+  String get custNoRatingsYet => 'لا توجد تقييمات بعد';
+
+  @override
+  String custRatingCount(int count) {
+    return '($count تقييم)';
+  }
+
+  @override
+  String get custSearchTitle => 'البحث عن صنايعي';
+
+  @override
+  String get custSearchLabel => 'البحث';
+
+  @override
+  String get custSearchClear => 'مسح البحث';
+
+  @override
+  String get custSearchTooShort => 'يلزم حرفان على الأقل للبحث.';
+
+  @override
+  String get custChipCategory => 'التخصص';
+
+  @override
+  String get custChipArea => 'المنطقة';
+
+  @override
+  String get custChipRating => 'أدنى تقييم';
+
+  @override
+  String get custAllCategories => 'كل التخصصات';
+
+  @override
+  String get custAllAreas => 'كل المناطق';
+
+  @override
+  String get custResultsOne => 'صنايعي واحد في دمياط';
+
+  @override
+  String get custResultsTwo => 'صنايعيان في دمياط';
+
+  @override
+  String custResultsFew(int count) {
+    return '$count صنايعية في دمياط';
+  }
+
+  @override
+  String custResultsMany(int count) {
+    return '$count صنايعي في دمياط';
+  }
+
+  @override
+  String get custEmptyTitle => 'لا توجد نتائج مطابقة';
+
+  @override
+  String get custEmptyBody =>
+      'يمكن تغيير التخصص أو اختيار منطقة أخرى في دمياط.';
+
+  @override
+  String get custClearFilters => 'مسح الفلاتر';
+
+  @override
+  String get custFilterTitle => 'التصفية والترتيب';
+
+  @override
+  String get custSortBy => 'الترتيب حسب';
+
+  @override
+  String get custSortRating => 'الأعلى تقييمًا';
+
+  @override
+  String get custSortPrice => 'الأقل سعرًا';
+
+  @override
+  String get custSortName => 'الاسم (أ - ي)';
+
+  @override
+  String get custFilterArea => 'المنطقة';
+
+  @override
+  String get custFilterMinRating => 'أدنى تقييم';
+
+  @override
+  String get custMinRatingAny => 'أي تقييم';
+
+  @override
+  String get custMinRating3 => '3 فأكثر';
+
+  @override
+  String get custMinRating4 => '4 فأكثر';
+
+  @override
+  String get custFilterApply => 'تطبيق';
+
+  @override
+  String get custFilterClear => 'مسح الكل';
+
+  @override
+  String get custProfileTitle => 'ملف الصنايعي';
+
+  @override
+  String get custSectionCategories => 'التخصصات';
+
+  @override
+  String get custSectionAreas => 'مناطق الخدمة';
+
+  @override
+  String get custSectionBio => 'نبذة';
+
+  @override
+  String get custYearsLabel => 'سنوات الخبرة';
+
+  @override
+  String get custYearsNone => 'أقل من سنة';
+
+  @override
+  String get custYearsOne => 'سنة واحدة';
+
+  @override
+  String get custYearsTwo => 'سنتان';
+
+  @override
+  String custYearsFew(int count) {
+    return '$count سنوات';
+  }
+
+  @override
+  String custYearsMany(int count) {
+    return '$count سنة';
+  }
+
+  @override
+  String get custLockNote =>
+      'رقم الهاتف والعنوان يظهران للطرفين بعد قبول الطلب فقط.';
+
+  @override
+  String custReviewsTitle(int count) {
+    return 'التقييمات ($count)';
+  }
+
+  @override
+  String get custShowAllReviews => 'عرض كل التقييمات';
+
+  @override
+  String get custAllReviewsTitle => 'كل التقييمات';
+
+  @override
+  String get custNoReviewsTitle => 'لا توجد تقييمات بعد';
+
+  @override
+  String get custNoReviewsBody => 'تظهر التقييمات هنا بعد إتمام الحجوزات.';
+
+  @override
+  String get custRequestService => 'طلب الخدمة';
+
+  @override
+  String get nbTitle => 'طلب الخدمة';
+
+  @override
+  String get nbInfo =>
+      'هذا طلب وليس حجزًا مؤكدًا. الموعد لا يُعتمد حتى يقبله الصنايعي، والسعر النهائي يتفق عليه مباشرة.';
+
+  @override
+  String get nbFieldCategory => 'التخصص';
+
+  @override
+  String get nbFieldDate => 'التاريخ';
+
+  @override
+  String get nbDateHelper => 'اختيار تاريخ من اليوم فصاعدًا';
+
+  @override
+  String get nbFieldTime => 'الوقت المطلوب';
+
+  @override
+  String get nbTimeHelper => 'الوقت مطلوب وغير مؤكد';
+
+  @override
+  String get nbFieldArea => 'المنطقة';
+
+  @override
+  String get nbFieldAddress => 'العنوان';
+
+  @override
+  String get nbAddressHelper => 'يظهر للصنايعي بعد قبول الطلب فقط';
+
+  @override
+  String get nbFieldDescription => 'وصف المشكلة';
+
+  @override
+  String get nbDescriptionHint => 'وصف المشكلة بالتفصيل';
+
+  @override
+  String get nbDescriptionHelper => 'تفاصيل تفيد الصنايعي في التحضير';
+
+  @override
+  String get nbToday => 'اليوم';
+
+  @override
+  String get nbTomorrow => 'غدًا';
+
+  @override
+  String get nbPickDateFirst => 'اختر التاريخ أولًا.';
+
+  @override
+  String get nbNoTimesToday => 'لا توجد أوقات متاحة اليوم. اختر يومًا آخر.';
+
+  @override
+  String get nbErrCategory => 'اختيار التخصص مطلوب.';
+
+  @override
+  String get nbErrArea => 'اختيار المنطقة مطلوب.';
+
+  @override
+  String get nbErrDateRequired => 'اختيار التاريخ مطلوب.';
+
+  @override
+  String get nbErrDatePast => 'لا يمكن اختيار تاريخ في الماضي.';
+
+  @override
+  String get nbErrTimeRequired => 'اختيار الوقت مطلوب.';
+
+  @override
+  String get nbErrTimePast => 'اختر وقتًا لاحقًا من الآن.';
+
+  @override
+  String get nbErrAddress => 'العنوان مطلوب.';
+
+  @override
+  String get nbErrDescription => 'وصف المشكلة مطلوب.';
+
+  @override
+  String get nbSummaryTitle => 'ملخص الطلب';
+
+  @override
+  String get nbSend => 'إرسال الطلب';
+
+  @override
+  String get nbSending => 'جارٍ إرسال الطلب';
+
+  @override
+  String get nbSentTitle => 'تم إرسال طلبك';
+
+  @override
+  String get nbSentBody =>
+      'بانتظار رد الصنايعي. الموعد المطلوب غير مؤكد حتى يقبل الطلب.';
+
+  @override
+  String get nbSentNext => 'ماذا بعد؟';
+
+  @override
+  String get nbSentStep1 => 'يراجع الصنايعي الطلب ويقبله أو يرفضه.';
+
+  @override
+  String get nbSentStep2 => 'عند القبول يظهر رقم الهاتف والعنوان للطرفين.';
+
+  @override
+  String get nbSentStep3 => 'يُتفق على السعر النهائي والتفاصيل مباشرة.';
+
+  @override
+  String get nbSentViewBookings => 'عرض حجوزاتي';
+
+  @override
+  String get nbSentBackHome => 'العودة إلى الرئيسية';
+
+  @override
+  String get ntfTitle => 'الإشعارات';
+
+  @override
+  String get ntfMarkAllRead => 'تحديد الكل كمقروء';
+
+  @override
+  String get ntfGroupToday => 'اليوم';
+
+  @override
+  String get ntfGroupYesterday => 'أمس';
+
+  @override
+  String get ntfGroupOlder => 'الأقدم';
+
+  @override
+  String get ntfEmptyTitle => 'لا توجد إشعارات';
+
+  @override
+  String get ntfEmptyBody => 'تظهر هنا تحديثات حجوزاتك فور حدوثها.';
+
+  @override
+  String get ntfNow => 'الآن';
+
+  @override
+  String get ntfMinOne => 'منذ دقيقة';
+
+  @override
+  String get ntfMinTwo => 'منذ دقيقتين';
+
+  @override
+  String ntfMinFew(int count) {
+    return 'منذ $count دقائق';
+  }
+
+  @override
+  String ntfMinMany(int count) {
+    return 'منذ $count دقيقة';
+  }
+
+  @override
+  String get ntfHourOne => 'منذ ساعة';
+
+  @override
+  String get ntfHourTwo => 'منذ ساعتين';
+
+  @override
+  String ntfHourFew(int count) {
+    return 'منذ $count ساعات';
+  }
+
+  @override
+  String ntfHourMany(int count) {
+    return 'منذ $count ساعة';
+  }
+
+  @override
+  String ntfYesterdayAt(String time) {
+    return 'أمس · $time';
+  }
 }

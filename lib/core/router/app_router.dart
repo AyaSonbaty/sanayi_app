@@ -16,12 +16,23 @@ import '../../features/auth/presentation/reset_password_screen.dart';
 import '../../features/auth/presentation/splash_screen.dart';
 import '../../features/auth/presentation/verify_email_screen.dart';
 import '../../features/auth/presentation/welcome_screen.dart';
+import '../../features/booking/presentation/booking_detail_screen.dart';
+import '../../features/booking/presentation/booking_sent_screen.dart';
+import '../../features/booking/presentation/bookings_screen.dart';
+import '../../features/booking/presentation/new_booking_screen.dart';
+import '../../features/booking/presentation/report_screen.dart';
+import '../../features/customer/presentation/customer_home_screen.dart';
+import '../../features/customer/presentation/customer_shell.dart';
+import '../../features/discovery/presentation/worker_profile_screen.dart';
+import '../../features/discovery/presentation/worker_reviews_screen.dart';
+import '../../features/discovery/presentation/workers_search_screen.dart';
+import '../../features/notifications/presentation/notifications_screen.dart';
 import '../../features/shared/presentation/account_screen.dart';
-import '../../features/shared/presentation/signed_in_placeholder.dart';
 import '../../features/shared/presentation/stub_screen.dart';
 import '../../features/worker/presentation/verification_status_screen.dart';
 import '../../features/worker/presentation/worker_dashboard_screen.dart';
 import '../../features/worker/presentation/worker_onboarding_screen.dart';
+import '../../features/worker/presentation/worker_requests_screen.dart';
 import '../../features/worker/presentation/worker_resubmit_screen.dart';
 import '../../features/worker/presentation/worker_shell.dart';
 import '../l10n_x.dart';
@@ -38,8 +49,23 @@ abstract final class AppRoutes {
   static const forgotPassword = '/forgot-password';
   static const resetPassword = '/reset-password';
 
-  // العميل (مؤقتة لحد المرحلة 3)
+  // العميل: تبويبات الشريط السفلي
   static const home = '/home';
+  static const bookings = '/bookings';
+  static const notifications = '/notifications';
+  static const profile = '/profile';
+
+  // العميل: شاشات فوق الشريط
+  static const workers = '/workers';
+  static const bookingNew = '/bookings/new';
+  static const bookingSent = '/bookings/sent';
+
+  static String workerProfile(String id) => '/workers/$id';
+  static String workerReviews(String id) => '/workers/$id/reviews';
+  static String bookingNewFor(String workerId) => '$bookingNew?workerId=$workerId';
+  static String bookingDetail(String id) => '/bookings/$id';
+  static String bookingReport(String id) => '/bookings/$id/report';
+  static String bookingReview(String id) => '/bookings/$id/review';
 
   // الصنايعي
   static const workerOnboarding = '/worker/onboarding/:step';
@@ -51,6 +77,8 @@ abstract final class AppRoutes {
   static const workerResubmit = '/worker/verification/resubmit';
 
   static String workerOnboardingStep(int step) => '/worker/onboarding/$step';
+  static String workerRequestDetail(String id) => '/worker/requests/$id';
+  static String workerRequestReport(String id) => '/worker/requests/$id/report';
 
   // الأدمن
   static const adminLogin = '/admin/login';
@@ -82,11 +110,24 @@ const _authPaths = {
   AppRoutes.resetPassword,
 };
 
-/// الشاشات المحمية: بتحتاج جلسة.
-const _protectedPrefixes = ['/home', '/worker', '/admin'];
+/// جذور منطقة العميل. المقارنة بالمقطع الكامل علشان `/worker` (الصنايعي) و`/workers` (بحث العميل)
+/// ما يتلخبطوش.
+const _customerRoots = [
+  AppRoutes.home,
+  AppRoutes.workers,
+  AppRoutes.bookings,
+  AppRoutes.notifications,
+  AppRoutes.profile,
+];
+
+bool _inArea(String path, String root) =>
+    path == root || path.startsWith('$root/');
 
 String? _redirect(AuthSession? session, String path) {
   final isAdminLogin = path == AppRoutes.adminLogin;
+  final inAdmin = _inArea(path, '/admin');
+  final inWorker = _inArea(path, '/worker');
+  final inCustomer = _customerRoots.any((root) => _inArea(path, root));
 
   if (session != null) {
     final role = session.user.role;
@@ -96,15 +137,15 @@ String? _redirect(AuthSession? session, String path) {
     if (_authPaths.contains(path) || isAdminLogin) return home;
 
     // كل دور يفضل في منطقته.
-    if (path.startsWith('/admin') && role != UserRole.admin) return home;
-    if (path.startsWith('/worker') && role != UserRole.worker) return home;
-    if (path.startsWith('/home') && role != UserRole.customer) return home;
+    if (inAdmin && role != UserRole.admin) return home;
+    if (inWorker && role != UserRole.worker) return home;
+    if (inCustomer && role != UserRole.customer) return home;
     return null;
   }
 
   if (isAdminLogin) return null;
-  if (path.startsWith('/admin')) return AppRoutes.adminLogin;
-  if (_protectedPrefixes.any(path.startsWith)) return AppRoutes.login;
+  if (inAdmin) return AppRoutes.adminLogin;
+  if (inWorker || inCustomer) return AppRoutes.login;
   return null;
 }
 
@@ -166,10 +207,84 @@ final routerProvider = Provider<GoRouter>((ref) {
         ),
       ),
 
-      // العميل: مؤقتة لحد المرحلة 3.
+      // ───── العميل: شاشات فوق الشريط السفلي ─────
+      // المسارات الثابتة (/bookings/new, /bookings/sent) قبل مسار الـ id علشان ما يتاخدوش كـ id.
       GoRoute(
-        path: AppRoutes.home,
-        builder: (context, state) => const SignedInPlaceholder(),
+        path: AppRoutes.workers,
+        builder: (context, state) => WorkersSearchScreen(
+          initialCategoryId: state.uri.queryParameters['categoryId'],
+          initialAreaId: state.uri.queryParameters['areaId'],
+          autofocusSearch: state.uri.queryParameters['focus'] == '1',
+        ),
+      ),
+      GoRoute(
+        path: '/workers/:workerId',
+        builder: (context, state) =>
+            WorkerProfileScreen(workerId: state.pathParameters['workerId']!),
+      ),
+      GoRoute(
+        path: '/workers/:workerId/reviews',
+        builder: (context, state) =>
+            WorkerReviewsScreen(workerId: state.pathParameters['workerId']!),
+      ),
+      GoRoute(
+        path: AppRoutes.bookingNew,
+        // من غير workerId مفيش حجز نبنيه: نرجّع للبحث.
+        redirect: (context, state) =>
+            (state.uri.queryParameters['workerId'] ?? '').isEmpty
+                ? AppRoutes.workers
+                : null,
+        builder: (context, state) => NewBookingScreen(
+          workerId: state.uri.queryParameters['workerId'] ?? '',
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.bookingSent,
+        builder: (context, state) => const BookingSentScreen(),
+      ),
+      GoRoute(
+        path: '/bookings/:bookingId',
+        builder: (context, state) =>
+            BookingDetailScreen(bookingId: state.pathParameters['bookingId']!),
+      ),
+      GoRoute(
+        path: '/bookings/:bookingId/report',
+        builder: (context, state) => ReportScreen(
+          bookingId: state.pathParameters['bookingId']!,
+          forWorker: false,
+        ),
+      ),
+      GoRoute(
+        path: '/bookings/:bookingId/review',
+        // تقييم الصنايعي بيتبني في المرحلة 4.
+        builder: (context, state) => StubScreen(
+          title: context.l10n.bkRateWorker,
+          icon: Icons.star_outline_rounded,
+        ),
+      ),
+
+      // ───── العميل: الشريط السفلي ─────
+      ShellRoute(
+        builder: (context, state, child) =>
+            CustomerShell(location: state.uri.path, child: child),
+        routes: [
+          GoRoute(
+            path: AppRoutes.home,
+            builder: (context, state) => const CustomerHomeScreen(),
+          ),
+          GoRoute(
+            path: AppRoutes.bookings,
+            builder: (context, state) => const BookingsScreen(),
+          ),
+          GoRoute(
+            path: AppRoutes.notifications,
+            builder: (context, state) => const NotificationsScreen(),
+          ),
+          GoRoute(
+            path: AppRoutes.profile,
+            builder: (context, state) => const AccountScreen(),
+          ),
+        ],
       ),
 
       // ───── الصنايعي ─────
@@ -189,6 +304,20 @@ final routerProvider = Provider<GoRouter>((ref) {
           ),
         ],
       ),
+      GoRoute(
+        path: '/worker/requests/:requestId',
+        builder: (context, state) => BookingDetailScreen(
+          bookingId: state.pathParameters['requestId']!,
+          forWorker: true,
+        ),
+      ),
+      GoRoute(
+        path: '/worker/requests/:requestId/report',
+        builder: (context, state) => ReportScreen(
+          bookingId: state.pathParameters['requestId']!,
+          forWorker: true,
+        ),
+      ),
       ShellRoute(
         builder: (context, state, child) =>
             WorkerShell(location: state.uri.path, child: child),
@@ -199,17 +328,13 @@ final routerProvider = Provider<GoRouter>((ref) {
           ),
           GoRoute(
             path: AppRoutes.workerRequests,
-            builder: (context, state) => StubScreen(
-              title: context.l10n.wkNavRequests,
-              icon: Icons.assignment_outlined,
+            builder: (context, state) => WorkerRequestsScreen(
+              initialTab: state.uri.queryParameters['tab'],
             ),
           ),
           GoRoute(
             path: AppRoutes.workerNotifications,
-            builder: (context, state) => StubScreen(
-              title: context.l10n.wkNavNotifications,
-              icon: Icons.notifications_none_rounded,
-            ),
+            builder: (context, state) => const NotificationsScreen(),
           ),
           GoRoute(
             path: AppRoutes.workerAccount,

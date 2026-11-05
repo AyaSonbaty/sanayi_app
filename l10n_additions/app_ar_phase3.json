@@ -1,0 +1,399 @@
+{
+  "beWorkerNotAvailable": "هذا الصنايعي غير متاح حاليًا.",
+  "beInvalidTransition": "تغيّرت حالة الحجز. تم تحديث الصفحة.",
+  "beForbidden": "لا تملك صلاحية تنفيذ هذا الإجراء.",
+  "bkListTitle": "حجوزاتي",
+  "bkTabActive": "نشطة",
+  "bkTabCompleted": "مكتملة",
+  "bkTabClosed": "ملغاة ومرفوضة",
+  "bkEmptyTitle": "لا توجد حجوزات بعد",
+  "bkEmptyBody": "عندما تطلب خدمة من صنايعي ستظهر هنا مع حالتها.",
+  "bkExplore": "استكشف الصنايعية",
+  "bkViewDetails": "عرض التفاصيل",
+  "bkAreaPendingCustomer": "{area} · العنوان الكامل يظهر بعد القبول",
+  "@bkAreaPendingCustomer": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "bkAreaPendingWorker": "{area} · العنوان والهاتف يظهران بعد القبول",
+  "@bkAreaPendingWorker": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "bkAreaDetails": "{area} · العنوان الكامل في التفاصيل",
+  "@bkAreaDetails": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "bkStatusPending": "قيد الانتظار",
+  "bkStatusAccepted": "مقبول",
+  "bkStatusInProgress": "جارٍ التنفيذ",
+  "bkStatusCompleted": "مكتمل",
+  "bkStatusRejected": "مرفوض",
+  "bkStatusCancelled": "ملغي",
+  "bkDatePending": "الموعد المطلوب (غير مؤكد)",
+  "bkDateConfirmed": "الموعد المؤكد",
+  "bkDateStarted": "بدأ التنفيذ",
+  "bkDateDone": "تاريخ التنفيذ",
+  "bkDateRequested": "الموعد المطلوب",
+  "bkDetailTitleCustomer": "تفاصيل الحجز",
+  "bkDetailTitleWorker": "تفاصيل الطلب",
+  "bkMsgPendingC": "بانتظار رد الصنايعي. الموعد المطلوب غير مؤكد حتى يقبل الطلب.",
+  "bkMsgAcceptedC": "تم قبول طلبك. الموعد مؤكد، ورقم هاتف الصنايعي ظاهر أدناه.",
+  "bkMsgInProgressC": "بدأ التنفيذ. لا يمكن إلغاء الحجز الآن، ويمكن الإبلاغ عن مشكلة.",
+  "bkMsgCompletedC": "اكتمل الحجز. يمكن تقييم الصنايعي مرة واحدة.",
+  "bkMsgRejectedC": "رفض الصنايعي الطلب. هذه الصفحة للعرض فقط.",
+  "bkMsgCancelledC": "أُلغي الحجز. هذه الصفحة للعرض فقط.",
+  "bkMsgPendingW": "طلب جديد من العميل. الرد مطلوب لتأكيد الموعد.",
+  "bkMsgAcceptedW": "تم قبول الطلب. بيانات التواصل والعنوان ظاهرة الآن.",
+  "bkMsgInProgressW": "بدأ التنفيذ. يمكن تأكيد إتمام العمل بعد الانتهاء.",
+  "bkMsgCompletedW": "تم إتمام الطلب. هذه الصفحة للعرض فقط.",
+  "bkMsgRejectedW": "رفض الصنايعي الطلب.",
+  "bkMsgCancelledW": "أُلغي الطلب. هذه الصفحة للعرض فقط.",
+  "bkRowWorker": "الصنايعي",
+  "bkRowCustomer": "العميل",
+  "bkRowArea": "المنطقة",
+  "bkRowPrice": "السعر",
+  "bkRowAddress": "العنوان",
+  "bkRowPhoneWorker": "رقم هاتف الصنايعي",
+  "bkRowPhoneCustomer": "الهاتف",
+  "bkPhoneLockedPending": "يظهر بعد قبول الطلب",
+  "bkContactHidden": "بيانات التواصل غير متاحة لهذا الحجز.",
+  "bkWorkerLockNote": "العنوان الكامل ورقم الهاتف يظهران بعد قبول الطلب.",
+  "bkBoxDescription": "وصف المشكلة",
+  "bkBoxCustomerDescription": "وصف العميل",
+  "bkBoxRejectReasonCustomer": "سبب الرفض · الصنايعي",
+  "bkBoxRejectReasonWorker": "سبب الرفض",
+  "bkBoxCancelReason": "سبب الإلغاء · {who}",
+  "@bkBoxCancelReason": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "bkBoxReviewCustomer": "تقييمك",
+  "bkBoxReviewWorker": "تقييم العميل",
+  "bkRoleCustomer": "العميل",
+  "bkRoleWorker": "الصنايعي",
+  "bkTimelineCustomer": "مسار الحجز",
+  "bkTimelineWorker": "مسار الطلب",
+  "bkEvCreatedCustomer": "طلب الحجز",
+  "bkEvCreatedWorker": "تم استلام الطلب",
+  "bkEvAcceptedCustomer": "قبول الطلب",
+  "bkEvAcceptedWorker": "تم قبول الطلب",
+  "bkEvRejectedCustomer": "رفض الطلب",
+  "bkEvRejectedWorker": "تم رفض الطلب",
+  "bkEvCancelledCustomer": "إلغاء الحجز",
+  "bkEvCancelledWorker": "تم إلغاء الطلب",
+  "bkEvStarted": "بدأ التنفيذ",
+  "bkEvCompletedCustomer": "اكتمل الحجز",
+  "bkEvCompletedWorker": "تم إتمام العمل",
+  "bkEvReason": "السبب: {note}",
+  "@bkEvReason": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "bkAcceptRequest": "قبول الطلب",
+  "bkRejectRequest": "رفض الطلب",
+  "bkStartWork": "بدء التنفيذ",
+  "bkCompleteWork": "تأكيد إتمام العمل",
+  "bkCancelRequest": "إلغاء الطلب",
+  "bkCancelRequestWorker": "إلغاء الطلب",
+  "bkCancelBooking": "إلغاء الحجز",
+  "bkReportProblem": "الإبلاغ عن مشكلة",
+  "bkRateWorker": "تقييم الصنايعي",
+  "bkFindAnother": "البحث عن صنايعي آخر",
+  "bkNoCancelNote": "لا يمكن إلغاء الحجز بعد بدء التنفيذ.",
+  "bkWorking": "جارٍ المعالجة",
+  "bkBack": "رجوع",
+  "bkDoneAccepted": "تم قبول الطلب. ظهرت بيانات التواصل والعنوان.",
+  "bkDoneRejected": "تم رفض الطلب.",
+  "bkDoneStarted": "بدأ التنفيذ.",
+  "bkDoneCompleted": "تم تأكيد إتمام العمل.",
+  "bkDoneCancelled": "تم الإلغاء.",
+  "bkCancelPendingTitle": "إلغاء الطلب؟",
+  "bkCancelPendingBody": "سيُبلَّغ الصنايعي بإلغاء طلبك. لا يمكن التراجع عن هذا الإجراء.",
+  "bkCompleteTitle": "تأكيد إتمام العمل؟",
+  "bkCompleteBody": "سيصل إشعار للعميل بإتمام الطلب، ولا يمكن التعديل بعد التأكيد.",
+  "bkCompleteConfirm": "تأكيد الإتمام",
+  "bkCustomerCancelTitle": "سبب الإلغاء",
+  "bkCustomerCancelBody": "اختيار السبب مطلوب لإتمام الإلغاء، وسيظهر للصنايعي.",
+  "bkCustomerCancelReason1": "تغيّر الموعد المناسب",
+  "bkCustomerCancelReason2": "وجدت صنايعي آخر",
+  "bkCustomerCancelReason3": "لم تعد الخدمة مطلوبة",
+  "bkCancelChoiceError": "اختيار السبب مطلوب لإتمام الإلغاء.",
+  "bkCancelConfirm": "تأكيد الإلغاء",
+  "bkWorkerCancelTitle": "سبب إلغاء الطلب",
+  "bkWorkerCancelBody": "سيصل السبب إلى العميل. الإلغاء بعد القبول يتطلب سببًا.",
+  "bkWorkerCancelReason1": "ظرف طارئ",
+  "bkWorkerCancelReason2": "تعذر الوصول إلى العنوان",
+  "bkWorkerCancelReason3": "تغيّر نطاق العمل المطلوب",
+  "bkRejectTitle": "سبب رفض الطلب",
+  "bkRejectBody": "يظهر السبب للعميل. اختيار سبب واحد مطلوب.",
+  "bkRejectReason1": "لا يمكن الوصول إلى هذه المنطقة",
+  "bkRejectReason2": "الموعد المطلوب غير مناسب",
+  "bkRejectReason3": "الخدمة خارج التخصص",
+  "bkRejectChoiceError": "اختيار سبب واحد مطلوب.",
+  "bkRejectConfirm": "تأكيد الرفض",
+  "bkRejectOtherError": "يلزم كتابة السبب للمتابعة.",
+  "bkReasonOther": "سبب آخر",
+  "bkReasonOtherShort": "أخرى",
+  "bkReasonOtherHint": "كتابة السبب هنا",
+  "bkReasonOtherError": "كتابة السبب مطلوبة.",
+  "rpTitle": "الإبلاغ عن مشكلة",
+  "rpInfo": "لا يمكن إلغاء الطلب بعد التنفيذ. يمكن إرسال بلاغ إلى الإدارة.",
+  "rpReasonTitle": "سبب البلاغ",
+  "rpReasonOther": "أخرى",
+  "rpWorkerReason1": "العميل لا يرد",
+  "rpWorkerReason2": "العنوان غير صحيح",
+  "rpWorkerReason3": "الطلب مختلف عن الوصف",
+  "rpCustomerReason1": "الصنايعي لا يرد",
+  "rpCustomerReason2": "العمل مختلف عن المتفق عليه",
+  "rpCustomerReason3": "سلوك غير لائق",
+  "rpChoiceError": "اختر سببًا للمتابعة.",
+  "rpDetailsLabel": "تفاصيل المشكلة",
+  "rpDetailsHelper": "يلزم وصف المشكلة بجملة واحدة على الأقل.",
+  "rpDetailsError": "يلزم وصف المشكلة للمتابعة.",
+  "rpSend": "إرسال البلاغ",
+  "rpSending": "جارٍ إرسال البلاغ",
+  "rpSentSnack": "تم إرسال البلاغ إلى الإدارة.",
+  "rqTitle": "الطلبات",
+  "rqTabNew": "طلبات جديدة",
+  "rqTabAccepted": "مقبولة",
+  "rqTabInProgress": "جارية",
+  "rqTabDone": "مكتملة",
+  "rqEmptyNewTitle": "لا توجد طلبات جديدة",
+  "rqEmptyNewBody": "تظهر طلبات العملاء الجدد هنا فور وصولها.",
+  "rqEmptyAcceptedTitle": "لا توجد طلبات مقبولة",
+  "rqEmptyAcceptedBody": "الطلبات التي تقبلها تظهر هنا حتى تبدأ تنفيذها.",
+  "rqEmptyProgressTitle": "لا توجد طلبات جارية",
+  "rqEmptyProgressBody": "الطلبات التي تبدأ تنفيذها تظهر هنا.",
+  "rqEmptyDoneTitle": "لا توجد طلبات مكتملة",
+  "rqEmptyDoneBody": "الطلبات التي تُتمّها تظهر هنا.",
+  "rqRefreshList": "تحديث القائمة",
+  "cnHome": "الرئيسية",
+  "cnBookings": "حجوزاتي",
+  "cnNotifications": "الإشعارات",
+  "cnAccount": "حسابي",
+  "contactCall": "اتصال",
+  "contactWhatsapp": "واتساب",
+  "contactOpenFailed": "تعذّر فتح التطبيق على هذا الجهاز.",
+  "pagedLoadingMore": "جارٍ تحميل المزيد",
+  "pagedStale": "تعذّر تحديث البيانات. المعروض قد لا يكون محدّثًا.",
+  "custGreeting": "مرحبًا، {name}",
+  "@custGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "custGreetingSub": "ما الخدمة التي تحتاجها اليوم؟",
+  "custSearchHint": "البحث عن صنايعي أو خدمة",
+  "custHomeOffline": "لا يوجد اتصال بالإنترنت. بعض البيانات قد لا تكون محدّثة.",
+  "custActiveBooking": "حجزك النشط",
+  "custCategoriesTitle": "التصنيفات",
+  "custTopRated": "الأعلى تقييمًا",
+  "custShowAll": "عرض الكل",
+  "custVerifiedWorker": "صنايعي موثّق",
+  "custViewProfile": "عرض الملف",
+  "custPriceFrom": "يبدأ من {price} ج.م",
+  "@custPriceFrom": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "custPriceNote": "السعر النهائي يُتفق عليه مباشرة بين الطرفين.",
+  "custNoRatingsYet": "لا توجد تقييمات بعد",
+  "custRatingCount": "({count} تقييم)",
+  "@custRatingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custSearchTitle": "البحث عن صنايعي",
+  "custSearchLabel": "البحث",
+  "custSearchClear": "مسح البحث",
+  "custSearchTooShort": "يلزم حرفان على الأقل للبحث.",
+  "custChipCategory": "التخصص",
+  "custChipArea": "المنطقة",
+  "custChipRating": "أدنى تقييم",
+  "custAllCategories": "كل التخصصات",
+  "custAllAreas": "كل المناطق",
+  "custResultsOne": "صنايعي واحد في دمياط",
+  "custResultsTwo": "صنايعيان في دمياط",
+  "custResultsFew": "{count} صنايعية في دمياط",
+  "@custResultsFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custResultsMany": "{count} صنايعي في دمياط",
+  "@custResultsMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custEmptyTitle": "لا توجد نتائج مطابقة",
+  "custEmptyBody": "يمكن تغيير التخصص أو اختيار منطقة أخرى في دمياط.",
+  "custClearFilters": "مسح الفلاتر",
+  "custFilterTitle": "التصفية والترتيب",
+  "custSortBy": "الترتيب حسب",
+  "custSortRating": "الأعلى تقييمًا",
+  "custSortPrice": "الأقل سعرًا",
+  "custSortName": "الاسم (أ - ي)",
+  "custFilterArea": "المنطقة",
+  "custFilterMinRating": "أدنى تقييم",
+  "custMinRatingAny": "أي تقييم",
+  "custMinRating3": "3 فأكثر",
+  "custMinRating4": "4 فأكثر",
+  "custFilterApply": "تطبيق",
+  "custFilterClear": "مسح الكل",
+  "custProfileTitle": "ملف الصنايعي",
+  "custSectionCategories": "التخصصات",
+  "custSectionAreas": "مناطق الخدمة",
+  "custSectionBio": "نبذة",
+  "custYearsLabel": "سنوات الخبرة",
+  "custYearsNone": "أقل من سنة",
+  "custYearsOne": "سنة واحدة",
+  "custYearsTwo": "سنتان",
+  "custYearsFew": "{count} سنوات",
+  "@custYearsFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custYearsMany": "{count} سنة",
+  "@custYearsMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custLockNote": "رقم الهاتف والعنوان يظهران للطرفين بعد قبول الطلب فقط.",
+  "custReviewsTitle": "التقييمات ({count})",
+  "@custReviewsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custShowAllReviews": "عرض كل التقييمات",
+  "custAllReviewsTitle": "كل التقييمات",
+  "custNoReviewsTitle": "لا توجد تقييمات بعد",
+  "custNoReviewsBody": "تظهر التقييمات هنا بعد إتمام الحجوزات.",
+  "custRequestService": "طلب الخدمة",
+  "nbTitle": "طلب الخدمة",
+  "nbInfo": "هذا طلب وليس حجزًا مؤكدًا. الموعد لا يُعتمد حتى يقبله الصنايعي، والسعر النهائي يتفق عليه مباشرة.",
+  "nbFieldCategory": "التخصص",
+  "nbFieldDate": "التاريخ",
+  "nbDateHelper": "اختيار تاريخ من اليوم فصاعدًا",
+  "nbFieldTime": "الوقت المطلوب",
+  "nbTimeHelper": "الوقت مطلوب وغير مؤكد",
+  "nbFieldArea": "المنطقة",
+  "nbFieldAddress": "العنوان",
+  "nbAddressHelper": "يظهر للصنايعي بعد قبول الطلب فقط",
+  "nbFieldDescription": "وصف المشكلة",
+  "nbDescriptionHint": "وصف المشكلة بالتفصيل",
+  "nbDescriptionHelper": "تفاصيل تفيد الصنايعي في التحضير",
+  "nbToday": "اليوم",
+  "nbTomorrow": "غدًا",
+  "nbPickDateFirst": "اختر التاريخ أولًا.",
+  "nbNoTimesToday": "لا توجد أوقات متاحة اليوم. اختر يومًا آخر.",
+  "nbErrCategory": "اختيار التخصص مطلوب.",
+  "nbErrArea": "اختيار المنطقة مطلوب.",
+  "nbErrDateRequired": "اختيار التاريخ مطلوب.",
+  "nbErrDatePast": "لا يمكن اختيار تاريخ في الماضي.",
+  "nbErrTimeRequired": "اختيار الوقت مطلوب.",
+  "nbErrTimePast": "اختر وقتًا لاحقًا من الآن.",
+  "nbErrAddress": "العنوان مطلوب.",
+  "nbErrDescription": "وصف المشكلة مطلوب.",
+  "nbSummaryTitle": "ملخص الطلب",
+  "nbSend": "إرسال الطلب",
+  "nbSending": "جارٍ إرسال الطلب",
+  "nbSentTitle": "تم إرسال طلبك",
+  "nbSentBody": "بانتظار رد الصنايعي. الموعد المطلوب غير مؤكد حتى يقبل الطلب.",
+  "nbSentNext": "ماذا بعد؟",
+  "nbSentStep1": "يراجع الصنايعي الطلب ويقبله أو يرفضه.",
+  "nbSentStep2": "عند القبول يظهر رقم الهاتف والعنوان للطرفين.",
+  "nbSentStep3": "يُتفق على السعر النهائي والتفاصيل مباشرة.",
+  "nbSentViewBookings": "عرض حجوزاتي",
+  "nbSentBackHome": "العودة إلى الرئيسية",
+  "ntfTitle": "الإشعارات",
+  "ntfMarkAllRead": "تحديد الكل كمقروء",
+  "ntfGroupToday": "اليوم",
+  "ntfGroupYesterday": "أمس",
+  "ntfGroupOlder": "الأقدم",
+  "ntfEmptyTitle": "لا توجد إشعارات",
+  "ntfEmptyBody": "تظهر هنا تحديثات حجوزاتك فور حدوثها.",
+  "ntfNow": "الآن",
+  "ntfMinOne": "منذ دقيقة",
+  "ntfMinTwo": "منذ دقيقتين",
+  "ntfMinFew": "منذ {count} دقائق",
+  "@ntfMinFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfMinMany": "منذ {count} دقيقة",
+  "@ntfMinMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfHourOne": "منذ ساعة",
+  "ntfHourTwo": "منذ ساعتين",
+  "ntfHourFew": "منذ {count} ساعات",
+  "@ntfHourFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfHourMany": "منذ {count} ساعة",
+  "@ntfHourMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfYesterdayAt": "أمس · {time}",
+  "@ntfYesterdayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
+}

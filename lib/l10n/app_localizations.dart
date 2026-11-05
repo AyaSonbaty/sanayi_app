@@ -1969,6 +1969,1632 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تأكيد الرفض'**
   String get adRejectConfirm;
+
+  /// No description provided for @beWorkerNotAvailable.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا الصنايعي غير متاح حاليًا.'**
+  String get beWorkerNotAvailable;
+
+  /// No description provided for @beInvalidTransition.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيّرت حالة الحجز. تم تحديث الصفحة.'**
+  String get beInvalidTransition;
+
+  /// No description provided for @beForbidden.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا تملك صلاحية تنفيذ هذا الإجراء.'**
+  String get beForbidden;
+
+  /// No description provided for @bkListTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حجوزاتي'**
+  String get bkListTitle;
+
+  /// No description provided for @bkTabActive.
+  ///
+  /// In ar, this message translates to:
+  /// **'نشطة'**
+  String get bkTabActive;
+
+  /// No description provided for @bkTabCompleted.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكتملة'**
+  String get bkTabCompleted;
+
+  /// No description provided for @bkTabClosed.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملغاة ومرفوضة'**
+  String get bkTabClosed;
+
+  /// No description provided for @bkEmptyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد حجوزات بعد'**
+  String get bkEmptyTitle;
+
+  /// No description provided for @bkEmptyBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'عندما تطلب خدمة من صنايعي ستظهر هنا مع حالتها.'**
+  String get bkEmptyBody;
+
+  /// No description provided for @bkExplore.
+  ///
+  /// In ar, this message translates to:
+  /// **'استكشف الصنايعية'**
+  String get bkExplore;
+
+  /// No description provided for @bkViewDetails.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض التفاصيل'**
+  String get bkViewDetails;
+
+  /// No description provided for @bkAreaPendingCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'{area} · العنوان الكامل يظهر بعد القبول'**
+  String bkAreaPendingCustomer(String area);
+
+  /// No description provided for @bkAreaPendingWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'{area} · العنوان والهاتف يظهران بعد القبول'**
+  String bkAreaPendingWorker(String area);
+
+  /// No description provided for @bkAreaDetails.
+  ///
+  /// In ar, this message translates to:
+  /// **'{area} · العنوان الكامل في التفاصيل'**
+  String bkAreaDetails(String area);
+
+  /// No description provided for @bkStatusPending.
+  ///
+  /// In ar, this message translates to:
+  /// **'قيد الانتظار'**
+  String get bkStatusPending;
+
+  /// No description provided for @bkStatusAccepted.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقبول'**
+  String get bkStatusAccepted;
+
+  /// No description provided for @bkStatusInProgress.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ التنفيذ'**
+  String get bkStatusInProgress;
+
+  /// No description provided for @bkStatusCompleted.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكتمل'**
+  String get bkStatusCompleted;
+
+  /// No description provided for @bkStatusRejected.
+  ///
+  /// In ar, this message translates to:
+  /// **'مرفوض'**
+  String get bkStatusRejected;
+
+  /// No description provided for @bkStatusCancelled.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملغي'**
+  String get bkStatusCancelled;
+
+  /// No description provided for @bkDatePending.
+  ///
+  /// In ar, this message translates to:
+  /// **'الموعد المطلوب (غير مؤكد)'**
+  String get bkDatePending;
+
+  /// No description provided for @bkDateConfirmed.
+  ///
+  /// In ar, this message translates to:
+  /// **'الموعد المؤكد'**
+  String get bkDateConfirmed;
+
+  /// No description provided for @bkDateStarted.
+  ///
+  /// In ar, this message translates to:
+  /// **'بدأ التنفيذ'**
+  String get bkDateStarted;
+
+  /// No description provided for @bkDateDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'تاريخ التنفيذ'**
+  String get bkDateDone;
+
+  /// No description provided for @bkDateRequested.
+  ///
+  /// In ar, this message translates to:
+  /// **'الموعد المطلوب'**
+  String get bkDateRequested;
+
+  /// No description provided for @bkDetailTitleCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'تفاصيل الحجز'**
+  String get bkDetailTitleCustomer;
+
+  /// No description provided for @bkDetailTitleWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'تفاصيل الطلب'**
+  String get bkDetailTitleWorker;
+
+  /// No description provided for @bkMsgPendingC.
+  ///
+  /// In ar, this message translates to:
+  /// **'بانتظار رد الصنايعي. الموعد المطلوب غير مؤكد حتى يقبل الطلب.'**
+  String get bkMsgPendingC;
+
+  /// No description provided for @bkMsgAcceptedC.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم قبول طلبك. الموعد مؤكد، ورقم هاتف الصنايعي ظاهر أدناه.'**
+  String get bkMsgAcceptedC;
+
+  /// No description provided for @bkMsgInProgressC.
+  ///
+  /// In ar, this message translates to:
+  /// **'بدأ التنفيذ. لا يمكن إلغاء الحجز الآن، ويمكن الإبلاغ عن مشكلة.'**
+  String get bkMsgInProgressC;
+
+  /// No description provided for @bkMsgCompletedC.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتمل الحجز. يمكن تقييم الصنايعي مرة واحدة.'**
+  String get bkMsgCompletedC;
+
+  /// No description provided for @bkMsgRejectedC.
+  ///
+  /// In ar, this message translates to:
+  /// **'رفض الصنايعي الطلب. هذه الصفحة للعرض فقط.'**
+  String get bkMsgRejectedC;
+
+  /// No description provided for @bkMsgCancelledC.
+  ///
+  /// In ar, this message translates to:
+  /// **'أُلغي الحجز. هذه الصفحة للعرض فقط.'**
+  String get bkMsgCancelledC;
+
+  /// No description provided for @bkMsgPendingW.
+  ///
+  /// In ar, this message translates to:
+  /// **'طلب جديد من العميل. الرد مطلوب لتأكيد الموعد.'**
+  String get bkMsgPendingW;
+
+  /// No description provided for @bkMsgAcceptedW.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم قبول الطلب. بيانات التواصل والعنوان ظاهرة الآن.'**
+  String get bkMsgAcceptedW;
+
+  /// No description provided for @bkMsgInProgressW.
+  ///
+  /// In ar, this message translates to:
+  /// **'بدأ التنفيذ. يمكن تأكيد إتمام العمل بعد الانتهاء.'**
+  String get bkMsgInProgressW;
+
+  /// No description provided for @bkMsgCompletedW.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم إتمام الطلب. هذه الصفحة للعرض فقط.'**
+  String get bkMsgCompletedW;
+
+  /// No description provided for @bkMsgRejectedW.
+  ///
+  /// In ar, this message translates to:
+  /// **'رفض الصنايعي الطلب.'**
+  String get bkMsgRejectedW;
+
+  /// No description provided for @bkMsgCancelledW.
+  ///
+  /// In ar, this message translates to:
+  /// **'أُلغي الطلب. هذه الصفحة للعرض فقط.'**
+  String get bkMsgCancelledW;
+
+  /// No description provided for @bkRowWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'الصنايعي'**
+  String get bkRowWorker;
+
+  /// No description provided for @bkRowCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'العميل'**
+  String get bkRowCustomer;
+
+  /// No description provided for @bkRowArea.
+  ///
+  /// In ar, this message translates to:
+  /// **'المنطقة'**
+  String get bkRowArea;
+
+  /// No description provided for @bkRowPrice.
+  ///
+  /// In ar, this message translates to:
+  /// **'السعر'**
+  String get bkRowPrice;
+
+  /// No description provided for @bkRowAddress.
+  ///
+  /// In ar, this message translates to:
+  /// **'العنوان'**
+  String get bkRowAddress;
+
+  /// No description provided for @bkRowPhoneWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'رقم هاتف الصنايعي'**
+  String get bkRowPhoneWorker;
+
+  /// No description provided for @bkRowPhoneCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'الهاتف'**
+  String get bkRowPhoneCustomer;
+
+  /// No description provided for @bkPhoneLockedPending.
+  ///
+  /// In ar, this message translates to:
+  /// **'يظهر بعد قبول الطلب'**
+  String get bkPhoneLockedPending;
+
+  /// No description provided for @bkContactHidden.
+  ///
+  /// In ar, this message translates to:
+  /// **'بيانات التواصل غير متاحة لهذا الحجز.'**
+  String get bkContactHidden;
+
+  /// No description provided for @bkWorkerLockNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'العنوان الكامل ورقم الهاتف يظهران بعد قبول الطلب.'**
+  String get bkWorkerLockNote;
+
+  /// No description provided for @bkBoxDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'وصف المشكلة'**
+  String get bkBoxDescription;
+
+  /// No description provided for @bkBoxCustomerDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'وصف العميل'**
+  String get bkBoxCustomerDescription;
+
+  /// No description provided for @bkBoxRejectReasonCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'سبب الرفض · الصنايعي'**
+  String get bkBoxRejectReasonCustomer;
+
+  /// No description provided for @bkBoxRejectReasonWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'سبب الرفض'**
+  String get bkBoxRejectReasonWorker;
+
+  /// No description provided for @bkBoxCancelReason.
+  ///
+  /// In ar, this message translates to:
+  /// **'سبب الإلغاء · {who}'**
+  String bkBoxCancelReason(String who);
+
+  /// No description provided for @bkBoxReviewCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقييمك'**
+  String get bkBoxReviewCustomer;
+
+  /// No description provided for @bkBoxReviewWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقييم العميل'**
+  String get bkBoxReviewWorker;
+
+  /// No description provided for @bkRoleCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'العميل'**
+  String get bkRoleCustomer;
+
+  /// No description provided for @bkRoleWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'الصنايعي'**
+  String get bkRoleWorker;
+
+  /// No description provided for @bkTimelineCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'مسار الحجز'**
+  String get bkTimelineCustomer;
+
+  /// No description provided for @bkTimelineWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'مسار الطلب'**
+  String get bkTimelineWorker;
+
+  /// No description provided for @bkEvCreatedCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'طلب الحجز'**
+  String get bkEvCreatedCustomer;
+
+  /// No description provided for @bkEvCreatedWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم استلام الطلب'**
+  String get bkEvCreatedWorker;
+
+  /// No description provided for @bkEvAcceptedCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'قبول الطلب'**
+  String get bkEvAcceptedCustomer;
+
+  /// No description provided for @bkEvAcceptedWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم قبول الطلب'**
+  String get bkEvAcceptedWorker;
+
+  /// No description provided for @bkEvRejectedCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'رفض الطلب'**
+  String get bkEvRejectedCustomer;
+
+  /// No description provided for @bkEvRejectedWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم رفض الطلب'**
+  String get bkEvRejectedWorker;
+
+  /// No description provided for @bkEvCancelledCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلغاء الحجز'**
+  String get bkEvCancelledCustomer;
+
+  /// No description provided for @bkEvCancelledWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم إلغاء الطلب'**
+  String get bkEvCancelledWorker;
+
+  /// No description provided for @bkEvStarted.
+  ///
+  /// In ar, this message translates to:
+  /// **'بدأ التنفيذ'**
+  String get bkEvStarted;
+
+  /// No description provided for @bkEvCompletedCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتمل الحجز'**
+  String get bkEvCompletedCustomer;
+
+  /// No description provided for @bkEvCompletedWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم إتمام العمل'**
+  String get bkEvCompletedWorker;
+
+  /// No description provided for @bkEvReason.
+  ///
+  /// In ar, this message translates to:
+  /// **'السبب: {note}'**
+  String bkEvReason(String note);
+
+  /// No description provided for @bkAcceptRequest.
+  ///
+  /// In ar, this message translates to:
+  /// **'قبول الطلب'**
+  String get bkAcceptRequest;
+
+  /// No description provided for @bkRejectRequest.
+  ///
+  /// In ar, this message translates to:
+  /// **'رفض الطلب'**
+  String get bkRejectRequest;
+
+  /// No description provided for @bkStartWork.
+  ///
+  /// In ar, this message translates to:
+  /// **'بدء التنفيذ'**
+  String get bkStartWork;
+
+  /// No description provided for @bkCompleteWork.
+  ///
+  /// In ar, this message translates to:
+  /// **'تأكيد إتمام العمل'**
+  String get bkCompleteWork;
+
+  /// No description provided for @bkCancelRequest.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلغاء الطلب'**
+  String get bkCancelRequest;
+
+  /// No description provided for @bkCancelRequestWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلغاء الطلب'**
+  String get bkCancelRequestWorker;
+
+  /// No description provided for @bkCancelBooking.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلغاء الحجز'**
+  String get bkCancelBooking;
+
+  /// No description provided for @bkReportProblem.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإبلاغ عن مشكلة'**
+  String get bkReportProblem;
+
+  /// No description provided for @bkRateWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقييم الصنايعي'**
+  String get bkRateWorker;
+
+  /// No description provided for @bkFindAnother.
+  ///
+  /// In ar, this message translates to:
+  /// **'البحث عن صنايعي آخر'**
+  String get bkFindAnother;
+
+  /// No description provided for @bkNoCancelNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن إلغاء الحجز بعد بدء التنفيذ.'**
+  String get bkNoCancelNote;
+
+  /// No description provided for @bkWorking.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ المعالجة'**
+  String get bkWorking;
+
+  /// No description provided for @bkBack.
+  ///
+  /// In ar, this message translates to:
+  /// **'رجوع'**
+  String get bkBack;
+
+  /// No description provided for @bkDoneAccepted.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم قبول الطلب. ظهرت بيانات التواصل والعنوان.'**
+  String get bkDoneAccepted;
+
+  /// No description provided for @bkDoneRejected.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم رفض الطلب.'**
+  String get bkDoneRejected;
+
+  /// No description provided for @bkDoneStarted.
+  ///
+  /// In ar, this message translates to:
+  /// **'بدأ التنفيذ.'**
+  String get bkDoneStarted;
+
+  /// No description provided for @bkDoneCompleted.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم تأكيد إتمام العمل.'**
+  String get bkDoneCompleted;
+
+  /// No description provided for @bkDoneCancelled.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم الإلغاء.'**
+  String get bkDoneCancelled;
+
+  /// No description provided for @bkCancelPendingTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلغاء الطلب؟'**
+  String get bkCancelPendingTitle;
+
+  /// No description provided for @bkCancelPendingBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيُبلَّغ الصنايعي بإلغاء طلبك. لا يمكن التراجع عن هذا الإجراء.'**
+  String get bkCancelPendingBody;
+
+  /// No description provided for @bkCompleteTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تأكيد إتمام العمل؟'**
+  String get bkCompleteTitle;
+
+  /// No description provided for @bkCompleteBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيصل إشعار للعميل بإتمام الطلب، ولا يمكن التعديل بعد التأكيد.'**
+  String get bkCompleteBody;
+
+  /// No description provided for @bkCompleteConfirm.
+  ///
+  /// In ar, this message translates to:
+  /// **'تأكيد الإتمام'**
+  String get bkCompleteConfirm;
+
+  /// No description provided for @bkCustomerCancelTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'سبب الإلغاء'**
+  String get bkCustomerCancelTitle;
+
+  /// No description provided for @bkCustomerCancelBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار السبب مطلوب لإتمام الإلغاء، وسيظهر للصنايعي.'**
+  String get bkCustomerCancelBody;
+
+  /// No description provided for @bkCustomerCancelReason1.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيّر الموعد المناسب'**
+  String get bkCustomerCancelReason1;
+
+  /// No description provided for @bkCustomerCancelReason2.
+  ///
+  /// In ar, this message translates to:
+  /// **'وجدت صنايعي آخر'**
+  String get bkCustomerCancelReason2;
+
+  /// No description provided for @bkCustomerCancelReason3.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تعد الخدمة مطلوبة'**
+  String get bkCustomerCancelReason3;
+
+  /// No description provided for @bkCancelChoiceError.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار السبب مطلوب لإتمام الإلغاء.'**
+  String get bkCancelChoiceError;
+
+  /// No description provided for @bkCancelConfirm.
+  ///
+  /// In ar, this message translates to:
+  /// **'تأكيد الإلغاء'**
+  String get bkCancelConfirm;
+
+  /// No description provided for @bkWorkerCancelTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'سبب إلغاء الطلب'**
+  String get bkWorkerCancelTitle;
+
+  /// No description provided for @bkWorkerCancelBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيصل السبب إلى العميل. الإلغاء بعد القبول يتطلب سببًا.'**
+  String get bkWorkerCancelBody;
+
+  /// No description provided for @bkWorkerCancelReason1.
+  ///
+  /// In ar, this message translates to:
+  /// **'ظرف طارئ'**
+  String get bkWorkerCancelReason1;
+
+  /// No description provided for @bkWorkerCancelReason2.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذر الوصول إلى العنوان'**
+  String get bkWorkerCancelReason2;
+
+  /// No description provided for @bkWorkerCancelReason3.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيّر نطاق العمل المطلوب'**
+  String get bkWorkerCancelReason3;
+
+  /// No description provided for @bkRejectTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'سبب رفض الطلب'**
+  String get bkRejectTitle;
+
+  /// No description provided for @bkRejectBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'يظهر السبب للعميل. اختيار سبب واحد مطلوب.'**
+  String get bkRejectBody;
+
+  /// No description provided for @bkRejectReason1.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن الوصول إلى هذه المنطقة'**
+  String get bkRejectReason1;
+
+  /// No description provided for @bkRejectReason2.
+  ///
+  /// In ar, this message translates to:
+  /// **'الموعد المطلوب غير مناسب'**
+  String get bkRejectReason2;
+
+  /// No description provided for @bkRejectReason3.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخدمة خارج التخصص'**
+  String get bkRejectReason3;
+
+  /// No description provided for @bkRejectChoiceError.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار سبب واحد مطلوب.'**
+  String get bkRejectChoiceError;
+
+  /// No description provided for @bkRejectConfirm.
+  ///
+  /// In ar, this message translates to:
+  /// **'تأكيد الرفض'**
+  String get bkRejectConfirm;
+
+  /// No description provided for @bkRejectOtherError.
+  ///
+  /// In ar, this message translates to:
+  /// **'يلزم كتابة السبب للمتابعة.'**
+  String get bkRejectOtherError;
+
+  /// No description provided for @bkReasonOther.
+  ///
+  /// In ar, this message translates to:
+  /// **'سبب آخر'**
+  String get bkReasonOther;
+
+  /// No description provided for @bkReasonOtherShort.
+  ///
+  /// In ar, this message translates to:
+  /// **'أخرى'**
+  String get bkReasonOtherShort;
+
+  /// No description provided for @bkReasonOtherHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'كتابة السبب هنا'**
+  String get bkReasonOtherHint;
+
+  /// No description provided for @bkReasonOtherError.
+  ///
+  /// In ar, this message translates to:
+  /// **'كتابة السبب مطلوبة.'**
+  String get bkReasonOtherError;
+
+  /// No description provided for @rpTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإبلاغ عن مشكلة'**
+  String get rpTitle;
+
+  /// No description provided for @rpInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن إلغاء الطلب بعد التنفيذ. يمكن إرسال بلاغ إلى الإدارة.'**
+  String get rpInfo;
+
+  /// No description provided for @rpReasonTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'سبب البلاغ'**
+  String get rpReasonTitle;
+
+  /// No description provided for @rpReasonOther.
+  ///
+  /// In ar, this message translates to:
+  /// **'أخرى'**
+  String get rpReasonOther;
+
+  /// No description provided for @rpWorkerReason1.
+  ///
+  /// In ar, this message translates to:
+  /// **'العميل لا يرد'**
+  String get rpWorkerReason1;
+
+  /// No description provided for @rpWorkerReason2.
+  ///
+  /// In ar, this message translates to:
+  /// **'العنوان غير صحيح'**
+  String get rpWorkerReason2;
+
+  /// No description provided for @rpWorkerReason3.
+  ///
+  /// In ar, this message translates to:
+  /// **'الطلب مختلف عن الوصف'**
+  String get rpWorkerReason3;
+
+  /// No description provided for @rpCustomerReason1.
+  ///
+  /// In ar, this message translates to:
+  /// **'الصنايعي لا يرد'**
+  String get rpCustomerReason1;
+
+  /// No description provided for @rpCustomerReason2.
+  ///
+  /// In ar, this message translates to:
+  /// **'العمل مختلف عن المتفق عليه'**
+  String get rpCustomerReason2;
+
+  /// No description provided for @rpCustomerReason3.
+  ///
+  /// In ar, this message translates to:
+  /// **'سلوك غير لائق'**
+  String get rpCustomerReason3;
+
+  /// No description provided for @rpChoiceError.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر سببًا للمتابعة.'**
+  String get rpChoiceError;
+
+  /// No description provided for @rpDetailsLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'تفاصيل المشكلة'**
+  String get rpDetailsLabel;
+
+  /// No description provided for @rpDetailsHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'يلزم وصف المشكلة بجملة واحدة على الأقل.'**
+  String get rpDetailsHelper;
+
+  /// No description provided for @rpDetailsError.
+  ///
+  /// In ar, this message translates to:
+  /// **'يلزم وصف المشكلة للمتابعة.'**
+  String get rpDetailsError;
+
+  /// No description provided for @rpSend.
+  ///
+  /// In ar, this message translates to:
+  /// **'إرسال البلاغ'**
+  String get rpSend;
+
+  /// No description provided for @rpSending.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ إرسال البلاغ'**
+  String get rpSending;
+
+  /// No description provided for @rpSentSnack.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم إرسال البلاغ إلى الإدارة.'**
+  String get rpSentSnack;
+
+  /// No description provided for @rqTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الطلبات'**
+  String get rqTitle;
+
+  /// No description provided for @rqTabNew.
+  ///
+  /// In ar, this message translates to:
+  /// **'طلبات جديدة'**
+  String get rqTabNew;
+
+  /// No description provided for @rqTabAccepted.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقبولة'**
+  String get rqTabAccepted;
+
+  /// No description provided for @rqTabInProgress.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارية'**
+  String get rqTabInProgress;
+
+  /// No description provided for @rqTabDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكتملة'**
+  String get rqTabDone;
+
+  /// No description provided for @rqEmptyNewTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد طلبات جديدة'**
+  String get rqEmptyNewTitle;
+
+  /// No description provided for @rqEmptyNewBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'تظهر طلبات العملاء الجدد هنا فور وصولها.'**
+  String get rqEmptyNewBody;
+
+  /// No description provided for @rqEmptyAcceptedTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد طلبات مقبولة'**
+  String get rqEmptyAcceptedTitle;
+
+  /// No description provided for @rqEmptyAcceptedBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'الطلبات التي تقبلها تظهر هنا حتى تبدأ تنفيذها.'**
+  String get rqEmptyAcceptedBody;
+
+  /// No description provided for @rqEmptyProgressTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد طلبات جارية'**
+  String get rqEmptyProgressTitle;
+
+  /// No description provided for @rqEmptyProgressBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'الطلبات التي تبدأ تنفيذها تظهر هنا.'**
+  String get rqEmptyProgressBody;
+
+  /// No description provided for @rqEmptyDoneTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد طلبات مكتملة'**
+  String get rqEmptyDoneTitle;
+
+  /// No description provided for @rqEmptyDoneBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'الطلبات التي تُتمّها تظهر هنا.'**
+  String get rqEmptyDoneBody;
+
+  /// No description provided for @rqRefreshList.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحديث القائمة'**
+  String get rqRefreshList;
+
+  /// No description provided for @cnHome.
+  ///
+  /// In ar, this message translates to:
+  /// **'الرئيسية'**
+  String get cnHome;
+
+  /// No description provided for @cnBookings.
+  ///
+  /// In ar, this message translates to:
+  /// **'حجوزاتي'**
+  String get cnBookings;
+
+  /// No description provided for @cnNotifications.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإشعارات'**
+  String get cnNotifications;
+
+  /// No description provided for @cnAccount.
+  ///
+  /// In ar, this message translates to:
+  /// **'حسابي'**
+  String get cnAccount;
+
+  /// No description provided for @contactCall.
+  ///
+  /// In ar, this message translates to:
+  /// **'اتصال'**
+  String get contactCall;
+
+  /// No description provided for @contactWhatsapp.
+  ///
+  /// In ar, this message translates to:
+  /// **'واتساب'**
+  String get contactWhatsapp;
+
+  /// No description provided for @contactOpenFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر فتح التطبيق على هذا الجهاز.'**
+  String get contactOpenFailed;
+
+  /// No description provided for @pagedLoadingMore.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ تحميل المزيد'**
+  String get pagedLoadingMore;
+
+  /// No description provided for @pagedStale.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تحديث البيانات. المعروض قد لا يكون محدّثًا.'**
+  String get pagedStale;
+
+  /// No description provided for @custGreeting.
+  ///
+  /// In ar, this message translates to:
+  /// **'مرحبًا، {name}'**
+  String custGreeting(String name);
+
+  /// No description provided for @custGreetingSub.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما الخدمة التي تحتاجها اليوم؟'**
+  String get custGreetingSub;
+
+  /// No description provided for @custSearchHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'البحث عن صنايعي أو خدمة'**
+  String get custSearchHint;
+
+  /// No description provided for @custHomeOffline.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يوجد اتصال بالإنترنت. بعض البيانات قد لا تكون محدّثة.'**
+  String get custHomeOffline;
+
+  /// No description provided for @custActiveBooking.
+  ///
+  /// In ar, this message translates to:
+  /// **'حجزك النشط'**
+  String get custActiveBooking;
+
+  /// No description provided for @custCategoriesTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'التصنيفات'**
+  String get custCategoriesTitle;
+
+  /// No description provided for @custTopRated.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأعلى تقييمًا'**
+  String get custTopRated;
+
+  /// No description provided for @custShowAll.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض الكل'**
+  String get custShowAll;
+
+  /// No description provided for @custVerifiedWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'صنايعي موثّق'**
+  String get custVerifiedWorker;
+
+  /// No description provided for @custViewProfile.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض الملف'**
+  String get custViewProfile;
+
+  /// No description provided for @custPriceFrom.
+  ///
+  /// In ar, this message translates to:
+  /// **'يبدأ من {price} ج.م'**
+  String custPriceFrom(int price);
+
+  /// No description provided for @custPriceNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'السعر النهائي يُتفق عليه مباشرة بين الطرفين.'**
+  String get custPriceNote;
+
+  /// No description provided for @custNoRatingsYet.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد تقييمات بعد'**
+  String get custNoRatingsYet;
+
+  /// No description provided for @custRatingCount.
+  ///
+  /// In ar, this message translates to:
+  /// **'({count} تقييم)'**
+  String custRatingCount(int count);
+
+  /// No description provided for @custSearchTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'البحث عن صنايعي'**
+  String get custSearchTitle;
+
+  /// No description provided for @custSearchLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'البحث'**
+  String get custSearchLabel;
+
+  /// No description provided for @custSearchClear.
+  ///
+  /// In ar, this message translates to:
+  /// **'مسح البحث'**
+  String get custSearchClear;
+
+  /// No description provided for @custSearchTooShort.
+  ///
+  /// In ar, this message translates to:
+  /// **'يلزم حرفان على الأقل للبحث.'**
+  String get custSearchTooShort;
+
+  /// No description provided for @custChipCategory.
+  ///
+  /// In ar, this message translates to:
+  /// **'التخصص'**
+  String get custChipCategory;
+
+  /// No description provided for @custChipArea.
+  ///
+  /// In ar, this message translates to:
+  /// **'المنطقة'**
+  String get custChipArea;
+
+  /// No description provided for @custChipRating.
+  ///
+  /// In ar, this message translates to:
+  /// **'أدنى تقييم'**
+  String get custChipRating;
+
+  /// No description provided for @custAllCategories.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل التخصصات'**
+  String get custAllCategories;
+
+  /// No description provided for @custAllAreas.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل المناطق'**
+  String get custAllAreas;
+
+  /// No description provided for @custResultsOne.
+  ///
+  /// In ar, this message translates to:
+  /// **'صنايعي واحد في دمياط'**
+  String get custResultsOne;
+
+  /// No description provided for @custResultsTwo.
+  ///
+  /// In ar, this message translates to:
+  /// **'صنايعيان في دمياط'**
+  String get custResultsTwo;
+
+  /// No description provided for @custResultsFew.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count} صنايعية في دمياط'**
+  String custResultsFew(int count);
+
+  /// No description provided for @custResultsMany.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count} صنايعي في دمياط'**
+  String custResultsMany(int count);
+
+  /// No description provided for @custEmptyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد نتائج مطابقة'**
+  String get custEmptyTitle;
+
+  /// No description provided for @custEmptyBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكن تغيير التخصص أو اختيار منطقة أخرى في دمياط.'**
+  String get custEmptyBody;
+
+  /// No description provided for @custClearFilters.
+  ///
+  /// In ar, this message translates to:
+  /// **'مسح الفلاتر'**
+  String get custClearFilters;
+
+  /// No description provided for @custFilterTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'التصفية والترتيب'**
+  String get custFilterTitle;
+
+  /// No description provided for @custSortBy.
+  ///
+  /// In ar, this message translates to:
+  /// **'الترتيب حسب'**
+  String get custSortBy;
+
+  /// No description provided for @custSortRating.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأعلى تقييمًا'**
+  String get custSortRating;
+
+  /// No description provided for @custSortPrice.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأقل سعرًا'**
+  String get custSortPrice;
+
+  /// No description provided for @custSortName.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاسم (أ - ي)'**
+  String get custSortName;
+
+  /// No description provided for @custFilterArea.
+  ///
+  /// In ar, this message translates to:
+  /// **'المنطقة'**
+  String get custFilterArea;
+
+  /// No description provided for @custFilterMinRating.
+  ///
+  /// In ar, this message translates to:
+  /// **'أدنى تقييم'**
+  String get custFilterMinRating;
+
+  /// No description provided for @custMinRatingAny.
+  ///
+  /// In ar, this message translates to:
+  /// **'أي تقييم'**
+  String get custMinRatingAny;
+
+  /// No description provided for @custMinRating3.
+  ///
+  /// In ar, this message translates to:
+  /// **'3 فأكثر'**
+  String get custMinRating3;
+
+  /// No description provided for @custMinRating4.
+  ///
+  /// In ar, this message translates to:
+  /// **'4 فأكثر'**
+  String get custMinRating4;
+
+  /// No description provided for @custFilterApply.
+  ///
+  /// In ar, this message translates to:
+  /// **'تطبيق'**
+  String get custFilterApply;
+
+  /// No description provided for @custFilterClear.
+  ///
+  /// In ar, this message translates to:
+  /// **'مسح الكل'**
+  String get custFilterClear;
+
+  /// No description provided for @custProfileTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملف الصنايعي'**
+  String get custProfileTitle;
+
+  /// No description provided for @custSectionCategories.
+  ///
+  /// In ar, this message translates to:
+  /// **'التخصصات'**
+  String get custSectionCategories;
+
+  /// No description provided for @custSectionAreas.
+  ///
+  /// In ar, this message translates to:
+  /// **'مناطق الخدمة'**
+  String get custSectionAreas;
+
+  /// No description provided for @custSectionBio.
+  ///
+  /// In ar, this message translates to:
+  /// **'نبذة'**
+  String get custSectionBio;
+
+  /// No description provided for @custYearsLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'سنوات الخبرة'**
+  String get custYearsLabel;
+
+  /// No description provided for @custYearsNone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أقل من سنة'**
+  String get custYearsNone;
+
+  /// No description provided for @custYearsOne.
+  ///
+  /// In ar, this message translates to:
+  /// **'سنة واحدة'**
+  String get custYearsOne;
+
+  /// No description provided for @custYearsTwo.
+  ///
+  /// In ar, this message translates to:
+  /// **'سنتان'**
+  String get custYearsTwo;
+
+  /// No description provided for @custYearsFew.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count} سنوات'**
+  String custYearsFew(int count);
+
+  /// No description provided for @custYearsMany.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count} سنة'**
+  String custYearsMany(int count);
+
+  /// No description provided for @custLockNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'رقم الهاتف والعنوان يظهران للطرفين بعد قبول الطلب فقط.'**
+  String get custLockNote;
+
+  /// No description provided for @custReviewsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'التقييمات ({count})'**
+  String custReviewsTitle(int count);
+
+  /// No description provided for @custShowAllReviews.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض كل التقييمات'**
+  String get custShowAllReviews;
+
+  /// No description provided for @custAllReviewsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل التقييمات'**
+  String get custAllReviewsTitle;
+
+  /// No description provided for @custNoReviewsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد تقييمات بعد'**
+  String get custNoReviewsTitle;
+
+  /// No description provided for @custNoReviewsBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'تظهر التقييمات هنا بعد إتمام الحجوزات.'**
+  String get custNoReviewsBody;
+
+  /// No description provided for @custRequestService.
+  ///
+  /// In ar, this message translates to:
+  /// **'طلب الخدمة'**
+  String get custRequestService;
+
+  /// No description provided for @nbTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'طلب الخدمة'**
+  String get nbTitle;
+
+  /// No description provided for @nbInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا طلب وليس حجزًا مؤكدًا. الموعد لا يُعتمد حتى يقبله الصنايعي، والسعر النهائي يتفق عليه مباشرة.'**
+  String get nbInfo;
+
+  /// No description provided for @nbFieldCategory.
+  ///
+  /// In ar, this message translates to:
+  /// **'التخصص'**
+  String get nbFieldCategory;
+
+  /// No description provided for @nbFieldDate.
+  ///
+  /// In ar, this message translates to:
+  /// **'التاريخ'**
+  String get nbFieldDate;
+
+  /// No description provided for @nbDateHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار تاريخ من اليوم فصاعدًا'**
+  String get nbDateHelper;
+
+  /// No description provided for @nbFieldTime.
+  ///
+  /// In ar, this message translates to:
+  /// **'الوقت المطلوب'**
+  String get nbFieldTime;
+
+  /// No description provided for @nbTimeHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'الوقت مطلوب وغير مؤكد'**
+  String get nbTimeHelper;
+
+  /// No description provided for @nbFieldArea.
+  ///
+  /// In ar, this message translates to:
+  /// **'المنطقة'**
+  String get nbFieldArea;
+
+  /// No description provided for @nbFieldAddress.
+  ///
+  /// In ar, this message translates to:
+  /// **'العنوان'**
+  String get nbFieldAddress;
+
+  /// No description provided for @nbAddressHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'يظهر للصنايعي بعد قبول الطلب فقط'**
+  String get nbAddressHelper;
+
+  /// No description provided for @nbFieldDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'وصف المشكلة'**
+  String get nbFieldDescription;
+
+  /// No description provided for @nbDescriptionHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'وصف المشكلة بالتفصيل'**
+  String get nbDescriptionHint;
+
+  /// No description provided for @nbDescriptionHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'تفاصيل تفيد الصنايعي في التحضير'**
+  String get nbDescriptionHelper;
+
+  /// No description provided for @nbToday.
+  ///
+  /// In ar, this message translates to:
+  /// **'اليوم'**
+  String get nbToday;
+
+  /// No description provided for @nbTomorrow.
+  ///
+  /// In ar, this message translates to:
+  /// **'غدًا'**
+  String get nbTomorrow;
+
+  /// No description provided for @nbPickDateFirst.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر التاريخ أولًا.'**
+  String get nbPickDateFirst;
+
+  /// No description provided for @nbNoTimesToday.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد أوقات متاحة اليوم. اختر يومًا آخر.'**
+  String get nbNoTimesToday;
+
+  /// No description provided for @nbErrCategory.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار التخصص مطلوب.'**
+  String get nbErrCategory;
+
+  /// No description provided for @nbErrArea.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار المنطقة مطلوب.'**
+  String get nbErrArea;
+
+  /// No description provided for @nbErrDateRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار التاريخ مطلوب.'**
+  String get nbErrDateRequired;
+
+  /// No description provided for @nbErrDatePast.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن اختيار تاريخ في الماضي.'**
+  String get nbErrDatePast;
+
+  /// No description provided for @nbErrTimeRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار الوقت مطلوب.'**
+  String get nbErrTimeRequired;
+
+  /// No description provided for @nbErrTimePast.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر وقتًا لاحقًا من الآن.'**
+  String get nbErrTimePast;
+
+  /// No description provided for @nbErrAddress.
+  ///
+  /// In ar, this message translates to:
+  /// **'العنوان مطلوب.'**
+  String get nbErrAddress;
+
+  /// No description provided for @nbErrDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'وصف المشكلة مطلوب.'**
+  String get nbErrDescription;
+
+  /// No description provided for @nbSummaryTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملخص الطلب'**
+  String get nbSummaryTitle;
+
+  /// No description provided for @nbSend.
+  ///
+  /// In ar, this message translates to:
+  /// **'إرسال الطلب'**
+  String get nbSend;
+
+  /// No description provided for @nbSending.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ إرسال الطلب'**
+  String get nbSending;
+
+  /// No description provided for @nbSentTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم إرسال طلبك'**
+  String get nbSentTitle;
+
+  /// No description provided for @nbSentBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'بانتظار رد الصنايعي. الموعد المطلوب غير مؤكد حتى يقبل الطلب.'**
+  String get nbSentBody;
+
+  /// No description provided for @nbSentNext.
+  ///
+  /// In ar, this message translates to:
+  /// **'ماذا بعد؟'**
+  String get nbSentNext;
+
+  /// No description provided for @nbSentStep1.
+  ///
+  /// In ar, this message translates to:
+  /// **'يراجع الصنايعي الطلب ويقبله أو يرفضه.'**
+  String get nbSentStep1;
+
+  /// No description provided for @nbSentStep2.
+  ///
+  /// In ar, this message translates to:
+  /// **'عند القبول يظهر رقم الهاتف والعنوان للطرفين.'**
+  String get nbSentStep2;
+
+  /// No description provided for @nbSentStep3.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُتفق على السعر النهائي والتفاصيل مباشرة.'**
+  String get nbSentStep3;
+
+  /// No description provided for @nbSentViewBookings.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض حجوزاتي'**
+  String get nbSentViewBookings;
+
+  /// No description provided for @nbSentBackHome.
+  ///
+  /// In ar, this message translates to:
+  /// **'العودة إلى الرئيسية'**
+  String get nbSentBackHome;
+
+  /// No description provided for @ntfTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإشعارات'**
+  String get ntfTitle;
+
+  /// No description provided for @ntfMarkAllRead.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحديد الكل كمقروء'**
+  String get ntfMarkAllRead;
+
+  /// No description provided for @ntfGroupToday.
+  ///
+  /// In ar, this message translates to:
+  /// **'اليوم'**
+  String get ntfGroupToday;
+
+  /// No description provided for @ntfGroupYesterday.
+  ///
+  /// In ar, this message translates to:
+  /// **'أمس'**
+  String get ntfGroupYesterday;
+
+  /// No description provided for @ntfGroupOlder.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأقدم'**
+  String get ntfGroupOlder;
+
+  /// No description provided for @ntfEmptyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد إشعارات'**
+  String get ntfEmptyTitle;
+
+  /// No description provided for @ntfEmptyBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'تظهر هنا تحديثات حجوزاتك فور حدوثها.'**
+  String get ntfEmptyBody;
+
+  /// No description provided for @ntfNow.
+  ///
+  /// In ar, this message translates to:
+  /// **'الآن'**
+  String get ntfNow;
+
+  /// No description provided for @ntfMinOne.
+  ///
+  /// In ar, this message translates to:
+  /// **'منذ دقيقة'**
+  String get ntfMinOne;
+
+  /// No description provided for @ntfMinTwo.
+  ///
+  /// In ar, this message translates to:
+  /// **'منذ دقيقتين'**
+  String get ntfMinTwo;
+
+  /// No description provided for @ntfMinFew.
+  ///
+  /// In ar, this message translates to:
+  /// **'منذ {count} دقائق'**
+  String ntfMinFew(int count);
+
+  /// No description provided for @ntfMinMany.
+  ///
+  /// In ar, this message translates to:
+  /// **'منذ {count} دقيقة'**
+  String ntfMinMany(int count);
+
+  /// No description provided for @ntfHourOne.
+  ///
+  /// In ar, this message translates to:
+  /// **'منذ ساعة'**
+  String get ntfHourOne;
+
+  /// No description provided for @ntfHourTwo.
+  ///
+  /// In ar, this message translates to:
+  /// **'منذ ساعتين'**
+  String get ntfHourTwo;
+
+  /// No description provided for @ntfHourFew.
+  ///
+  /// In ar, this message translates to:
+  /// **'منذ {count} ساعات'**
+  String ntfHourFew(int count);
+
+  /// No description provided for @ntfHourMany.
+  ///
+  /// In ar, this message translates to:
+  /// **'منذ {count} ساعة'**
+  String ntfHourMany(int count);
+
+  /// No description provided for @ntfYesterdayAt.
+  ///
+  /// In ar, this message translates to:
+  /// **'أمس · {time}'**
+  String ntfYesterdayAt(String time);
 }
 
 class _AppLocalizationsDelegate

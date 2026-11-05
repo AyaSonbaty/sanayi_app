@@ -1042,4 +1042,891 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get adRejectConfirm => 'Confirm rejection';
+
+  @override
+  String get beWorkerNotAvailable => 'This worker is not available right now.';
+
+  @override
+  String get beInvalidTransition =>
+      'The booking status has changed. The page was refreshed.';
+
+  @override
+  String get beForbidden => 'You don\'t have permission to do this.';
+
+  @override
+  String get bkListTitle => 'My bookings';
+
+  @override
+  String get bkTabActive => 'Active';
+
+  @override
+  String get bkTabCompleted => 'Completed';
+
+  @override
+  String get bkTabClosed => 'Cancelled and rejected';
+
+  @override
+  String get bkEmptyTitle => 'No bookings yet';
+
+  @override
+  String get bkEmptyBody =>
+      'When you request a service from a worker, it shows up here with its status.';
+
+  @override
+  String get bkExplore => 'Explore workers';
+
+  @override
+  String get bkViewDetails => 'View details';
+
+  @override
+  String bkAreaPendingCustomer(String area) {
+    return '$area · Full address shown after acceptance';
+  }
+
+  @override
+  String bkAreaPendingWorker(String area) {
+    return '$area · Address and phone shown after acceptance';
+  }
+
+  @override
+  String bkAreaDetails(String area) {
+    return '$area · Full address in details';
+  }
+
+  @override
+  String get bkStatusPending => 'Pending';
+
+  @override
+  String get bkStatusAccepted => 'Accepted';
+
+  @override
+  String get bkStatusInProgress => 'In progress';
+
+  @override
+  String get bkStatusCompleted => 'Completed';
+
+  @override
+  String get bkStatusRejected => 'Rejected';
+
+  @override
+  String get bkStatusCancelled => 'Cancelled';
+
+  @override
+  String get bkDatePending => 'Requested time (not confirmed)';
+
+  @override
+  String get bkDateConfirmed => 'Confirmed time';
+
+  @override
+  String get bkDateStarted => 'Started';
+
+  @override
+  String get bkDateDone => 'Completed on';
+
+  @override
+  String get bkDateRequested => 'Requested time';
+
+  @override
+  String get bkDetailTitleCustomer => 'Booking details';
+
+  @override
+  String get bkDetailTitleWorker => 'Request details';
+
+  @override
+  String get bkMsgPendingC =>
+      'Waiting for the worker\'s reply. The requested time isn\'t confirmed until the request is accepted.';
+
+  @override
+  String get bkMsgAcceptedC =>
+      'Your request was accepted. The time is confirmed and the worker\'s phone number is shown below.';
+
+  @override
+  String get bkMsgInProgressC =>
+      'Work has started. The booking can\'t be cancelled now, but you can report a problem.';
+
+  @override
+  String get bkMsgCompletedC =>
+      'The booking is complete. You can rate the worker once.';
+
+  @override
+  String get bkMsgRejectedC =>
+      'The worker rejected the request. This page is view-only.';
+
+  @override
+  String get bkMsgCancelledC =>
+      'The booking was cancelled. This page is view-only.';
+
+  @override
+  String get bkMsgPendingW =>
+      'New request from the customer. Your reply is needed to confirm the time.';
+
+  @override
+  String get bkMsgAcceptedW =>
+      'Request accepted. Contact details and address are now visible.';
+
+  @override
+  String get bkMsgInProgressW =>
+      'Work has started. Confirm completion when you\'re done.';
+
+  @override
+  String get bkMsgCompletedW =>
+      'The request is complete. This page is view-only.';
+
+  @override
+  String get bkMsgRejectedW => 'The worker rejected the request.';
+
+  @override
+  String get bkMsgCancelledW =>
+      'The request was cancelled. This page is view-only.';
+
+  @override
+  String get bkRowWorker => 'Worker';
+
+  @override
+  String get bkRowCustomer => 'Customer';
+
+  @override
+  String get bkRowArea => 'Area';
+
+  @override
+  String get bkRowPrice => 'Price';
+
+  @override
+  String get bkRowAddress => 'Address';
+
+  @override
+  String get bkRowPhoneWorker => 'Worker\'s phone number';
+
+  @override
+  String get bkRowPhoneCustomer => 'Phone';
+
+  @override
+  String get bkPhoneLockedPending => 'Shown after the request is accepted';
+
+  @override
+  String get bkContactHidden =>
+      'Contact details aren\'t available for this booking.';
+
+  @override
+  String get bkWorkerLockNote =>
+      'The full address and phone number are shown after you accept the request.';
+
+  @override
+  String get bkBoxDescription => 'Problem description';
+
+  @override
+  String get bkBoxCustomerDescription => 'Customer\'s description';
+
+  @override
+  String get bkBoxRejectReasonCustomer => 'Rejection reason · Worker';
+
+  @override
+  String get bkBoxRejectReasonWorker => 'Rejection reason';
+
+  @override
+  String bkBoxCancelReason(String who) {
+    return 'Cancellation reason · $who';
+  }
+
+  @override
+  String get bkBoxReviewCustomer => 'Your review';
+
+  @override
+  String get bkBoxReviewWorker => 'Customer\'s review';
+
+  @override
+  String get bkRoleCustomer => 'Customer';
+
+  @override
+  String get bkRoleWorker => 'Worker';
+
+  @override
+  String get bkTimelineCustomer => 'Booking timeline';
+
+  @override
+  String get bkTimelineWorker => 'Request timeline';
+
+  @override
+  String get bkEvCreatedCustomer => 'Booking requested';
+
+  @override
+  String get bkEvCreatedWorker => 'Request received';
+
+  @override
+  String get bkEvAcceptedCustomer => 'Request accepted';
+
+  @override
+  String get bkEvAcceptedWorker => 'Request accepted';
+
+  @override
+  String get bkEvRejectedCustomer => 'Request rejected';
+
+  @override
+  String get bkEvRejectedWorker => 'Request rejected';
+
+  @override
+  String get bkEvCancelledCustomer => 'Booking cancelled';
+
+  @override
+  String get bkEvCancelledWorker => 'Request cancelled';
+
+  @override
+  String get bkEvStarted => 'Work started';
+
+  @override
+  String get bkEvCompletedCustomer => 'Booking completed';
+
+  @override
+  String get bkEvCompletedWorker => 'Work completed';
+
+  @override
+  String bkEvReason(String note) {
+    return 'Reason: $note';
+  }
+
+  @override
+  String get bkAcceptRequest => 'Accept request';
+
+  @override
+  String get bkRejectRequest => 'Reject request';
+
+  @override
+  String get bkStartWork => 'Start work';
+
+  @override
+  String get bkCompleteWork => 'Confirm work completed';
+
+  @override
+  String get bkCancelRequest => 'Cancel request';
+
+  @override
+  String get bkCancelRequestWorker => 'Cancel request';
+
+  @override
+  String get bkCancelBooking => 'Cancel booking';
+
+  @override
+  String get bkReportProblem => 'Report a problem';
+
+  @override
+  String get bkRateWorker => 'Rate the worker';
+
+  @override
+  String get bkFindAnother => 'Find another worker';
+
+  @override
+  String get bkNoCancelNote =>
+      'A booking can\'t be cancelled once work has started.';
+
+  @override
+  String get bkWorking => 'Processing';
+
+  @override
+  String get bkBack => 'Back';
+
+  @override
+  String get bkDoneAccepted =>
+      'Request accepted. Contact details and address are now visible.';
+
+  @override
+  String get bkDoneRejected => 'Request rejected.';
+
+  @override
+  String get bkDoneStarted => 'Work started.';
+
+  @override
+  String get bkDoneCompleted => 'Work marked as completed.';
+
+  @override
+  String get bkDoneCancelled => 'Cancelled.';
+
+  @override
+  String get bkCancelPendingTitle => 'Cancel the request?';
+
+  @override
+  String get bkCancelPendingBody =>
+      'The worker will be told you cancelled. This can\'t be undone.';
+
+  @override
+  String get bkCompleteTitle => 'Confirm the work is done?';
+
+  @override
+  String get bkCompleteBody =>
+      'The customer will be notified that the job is done. This can\'t be changed after you confirm.';
+
+  @override
+  String get bkCompleteConfirm => 'Confirm completion';
+
+  @override
+  String get bkCustomerCancelTitle => 'Cancellation reason';
+
+  @override
+  String get bkCustomerCancelBody =>
+      'A reason is required to cancel, and the worker will see it.';
+
+  @override
+  String get bkCustomerCancelReason1 => 'My schedule changed';
+
+  @override
+  String get bkCustomerCancelReason2 => 'I found another worker';
+
+  @override
+  String get bkCustomerCancelReason3 => 'I no longer need the service';
+
+  @override
+  String get bkCancelChoiceError =>
+      'Choose a reason to complete the cancellation.';
+
+  @override
+  String get bkCancelConfirm => 'Confirm cancellation';
+
+  @override
+  String get bkWorkerCancelTitle => 'Reason for cancelling';
+
+  @override
+  String get bkWorkerCancelBody =>
+      'The customer will see the reason. Cancelling after acceptance requires one.';
+
+  @override
+  String get bkWorkerCancelReason1 => 'An emergency came up';
+
+  @override
+  String get bkWorkerCancelReason2 => 'I can\'t reach the address';
+
+  @override
+  String get bkWorkerCancelReason3 => 'The scope of work changed';
+
+  @override
+  String get bkRejectTitle => 'Reason for rejecting';
+
+  @override
+  String get bkRejectBody => 'The customer will see the reason. Choose one.';
+
+  @override
+  String get bkRejectReason1 => 'I can\'t reach this area';
+
+  @override
+  String get bkRejectReason2 => 'The requested time doesn\'t suit me';
+
+  @override
+  String get bkRejectReason3 => 'The service is outside my specialty';
+
+  @override
+  String get bkRejectChoiceError => 'Choose a reason.';
+
+  @override
+  String get bkRejectConfirm => 'Confirm rejection';
+
+  @override
+  String get bkRejectOtherError => 'Write the reason to continue.';
+
+  @override
+  String get bkReasonOther => 'Other reason';
+
+  @override
+  String get bkReasonOtherShort => 'Other';
+
+  @override
+  String get bkReasonOtherHint => 'Write the reason here';
+
+  @override
+  String get bkReasonOtherError => 'Please write the reason.';
+
+  @override
+  String get rpTitle => 'Report a problem';
+
+  @override
+  String get rpInfo =>
+      'Once work has started it can\'t be cancelled. You can send a report to the admins.';
+
+  @override
+  String get rpReasonTitle => 'Reason for the report';
+
+  @override
+  String get rpReasonOther => 'Other';
+
+  @override
+  String get rpWorkerReason1 => 'The customer isn\'t answering';
+
+  @override
+  String get rpWorkerReason2 => 'The address is wrong';
+
+  @override
+  String get rpWorkerReason3 => 'The job differs from the description';
+
+  @override
+  String get rpCustomerReason1 => 'The worker isn\'t answering';
+
+  @override
+  String get rpCustomerReason2 => 'The work differs from what was agreed';
+
+  @override
+  String get rpCustomerReason3 => 'Inappropriate behavior';
+
+  @override
+  String get rpChoiceError => 'Choose a reason to continue.';
+
+  @override
+  String get rpDetailsLabel => 'Problem details';
+
+  @override
+  String get rpDetailsHelper =>
+      'Describe the problem in at least one sentence.';
+
+  @override
+  String get rpDetailsError => 'Describe the problem to continue.';
+
+  @override
+  String get rpSend => 'Send report';
+
+  @override
+  String get rpSending => 'Sending report';
+
+  @override
+  String get rpSentSnack => 'Your report was sent to the admins.';
+
+  @override
+  String get rqTitle => 'Requests';
+
+  @override
+  String get rqTabNew => 'New';
+
+  @override
+  String get rqTabAccepted => 'Accepted';
+
+  @override
+  String get rqTabInProgress => 'In progress';
+
+  @override
+  String get rqTabDone => 'Completed';
+
+  @override
+  String get rqEmptyNewTitle => 'No new requests';
+
+  @override
+  String get rqEmptyNewBody =>
+      'New customer requests show up here as soon as they arrive.';
+
+  @override
+  String get rqEmptyAcceptedTitle => 'No accepted requests';
+
+  @override
+  String get rqEmptyAcceptedBody =>
+      'Requests you accept show up here until you start them.';
+
+  @override
+  String get rqEmptyProgressTitle => 'No requests in progress';
+
+  @override
+  String get rqEmptyProgressBody => 'Requests you\'ve started show up here.';
+
+  @override
+  String get rqEmptyDoneTitle => 'No completed requests';
+
+  @override
+  String get rqEmptyDoneBody => 'Requests you complete show up here.';
+
+  @override
+  String get rqRefreshList => 'Refresh the list';
+
+  @override
+  String get cnHome => 'Home';
+
+  @override
+  String get cnBookings => 'My bookings';
+
+  @override
+  String get cnNotifications => 'Notifications';
+
+  @override
+  String get cnAccount => 'Account';
+
+  @override
+  String get contactCall => 'Call';
+
+  @override
+  String get contactWhatsapp => 'WhatsApp';
+
+  @override
+  String get contactOpenFailed => 'Couldn\'t open the app on this device.';
+
+  @override
+  String get pagedLoadingMore => 'Loading more';
+
+  @override
+  String get pagedStale =>
+      'Couldn\'t refresh. What you see may be out of date.';
+
+  @override
+  String custGreeting(String name) {
+    return 'Hello, $name';
+  }
+
+  @override
+  String get custGreetingSub => 'What service do you need today?';
+
+  @override
+  String get custSearchHint => 'Search for a worker or service';
+
+  @override
+  String get custHomeOffline =>
+      'You\'re offline. Some data may be out of date.';
+
+  @override
+  String get custActiveBooking => 'Your active booking';
+
+  @override
+  String get custCategoriesTitle => 'Categories';
+
+  @override
+  String get custTopRated => 'Top rated';
+
+  @override
+  String get custShowAll => 'View all';
+
+  @override
+  String get custVerifiedWorker => 'Verified worker';
+
+  @override
+  String get custViewProfile => 'View profile';
+
+  @override
+  String custPriceFrom(int price) {
+    return 'From $price EGP';
+  }
+
+  @override
+  String get custPriceNote =>
+      'The final price is agreed directly between both parties.';
+
+  @override
+  String get custNoRatingsYet => 'No ratings yet';
+
+  @override
+  String custRatingCount(int count) {
+    return '($count reviews)';
+  }
+
+  @override
+  String get custSearchTitle => 'Find a worker';
+
+  @override
+  String get custSearchLabel => 'Search';
+
+  @override
+  String get custSearchClear => 'Clear search';
+
+  @override
+  String get custSearchTooShort => 'Type at least two characters to search.';
+
+  @override
+  String get custChipCategory => 'Specialty';
+
+  @override
+  String get custChipArea => 'Area';
+
+  @override
+  String get custChipRating => 'Min rating';
+
+  @override
+  String get custAllCategories => 'All specialties';
+
+  @override
+  String get custAllAreas => 'All areas';
+
+  @override
+  String get custResultsOne => '1 worker in Damietta';
+
+  @override
+  String get custResultsTwo => '2 workers in Damietta';
+
+  @override
+  String custResultsFew(int count) {
+    return '$count workers in Damietta';
+  }
+
+  @override
+  String custResultsMany(int count) {
+    return '$count workers in Damietta';
+  }
+
+  @override
+  String get custEmptyTitle => 'No matching results';
+
+  @override
+  String get custEmptyBody =>
+      'Try another specialty or another area in Damietta.';
+
+  @override
+  String get custClearFilters => 'Clear filters';
+
+  @override
+  String get custFilterTitle => 'Filter and sort';
+
+  @override
+  String get custSortBy => 'Sort by';
+
+  @override
+  String get custSortRating => 'Top rated';
+
+  @override
+  String get custSortPrice => 'Lowest price';
+
+  @override
+  String get custSortName => 'Name (A - Z)';
+
+  @override
+  String get custFilterArea => 'Area';
+
+  @override
+  String get custFilterMinRating => 'Minimum rating';
+
+  @override
+  String get custMinRatingAny => 'Any rating';
+
+  @override
+  String get custMinRating3 => '3 and up';
+
+  @override
+  String get custMinRating4 => '4 and up';
+
+  @override
+  String get custFilterApply => 'Apply';
+
+  @override
+  String get custFilterClear => 'Clear all';
+
+  @override
+  String get custProfileTitle => 'Worker profile';
+
+  @override
+  String get custSectionCategories => 'Specialties';
+
+  @override
+  String get custSectionAreas => 'Service areas';
+
+  @override
+  String get custSectionBio => 'About';
+
+  @override
+  String get custYearsLabel => 'Experience';
+
+  @override
+  String get custYearsNone => 'Less than a year';
+
+  @override
+  String get custYearsOne => '1 year';
+
+  @override
+  String get custYearsTwo => '2 years';
+
+  @override
+  String custYearsFew(int count) {
+    return '$count years';
+  }
+
+  @override
+  String custYearsMany(int count) {
+    return '$count years';
+  }
+
+  @override
+  String get custLockNote =>
+      'Phone number and address are shown to both sides only after the request is accepted.';
+
+  @override
+  String custReviewsTitle(int count) {
+    return 'Reviews ($count)';
+  }
+
+  @override
+  String get custShowAllReviews => 'View all reviews';
+
+  @override
+  String get custAllReviewsTitle => 'All reviews';
+
+  @override
+  String get custNoReviewsTitle => 'No reviews yet';
+
+  @override
+  String get custNoReviewsBody =>
+      'Reviews show up here after bookings are completed.';
+
+  @override
+  String get custRequestService => 'Request service';
+
+  @override
+  String get nbTitle => 'Request a service';
+
+  @override
+  String get nbInfo =>
+      'This is a request, not a confirmed booking. The time isn\'t final until the worker accepts, and the final price is agreed directly.';
+
+  @override
+  String get nbFieldCategory => 'Specialty';
+
+  @override
+  String get nbFieldDate => 'Date';
+
+  @override
+  String get nbDateHelper => 'Pick a date from today onward';
+
+  @override
+  String get nbFieldTime => 'Requested time';
+
+  @override
+  String get nbTimeHelper => 'The time is requested, not confirmed';
+
+  @override
+  String get nbFieldArea => 'Area';
+
+  @override
+  String get nbFieldAddress => 'Address';
+
+  @override
+  String get nbAddressHelper =>
+      'Shown to the worker only after the request is accepted';
+
+  @override
+  String get nbFieldDescription => 'Problem description';
+
+  @override
+  String get nbDescriptionHint => 'Describe the problem in detail';
+
+  @override
+  String get nbDescriptionHelper => 'Details that help the worker prepare';
+
+  @override
+  String get nbToday => 'Today';
+
+  @override
+  String get nbTomorrow => 'Tomorrow';
+
+  @override
+  String get nbPickDateFirst => 'Pick the date first.';
+
+  @override
+  String get nbNoTimesToday => 'No times left today. Pick another day.';
+
+  @override
+  String get nbErrCategory => 'Choose a specialty.';
+
+  @override
+  String get nbErrArea => 'Choose an area.';
+
+  @override
+  String get nbErrDateRequired => 'Choose a date.';
+
+  @override
+  String get nbErrDatePast => 'The date can\'t be in the past.';
+
+  @override
+  String get nbErrTimeRequired => 'Choose a time.';
+
+  @override
+  String get nbErrTimePast => 'Choose a time later than now.';
+
+  @override
+  String get nbErrAddress => 'The address is required.';
+
+  @override
+  String get nbErrDescription => 'The problem description is required.';
+
+  @override
+  String get nbSummaryTitle => 'Request summary';
+
+  @override
+  String get nbSend => 'Send request';
+
+  @override
+  String get nbSending => 'Sending request';
+
+  @override
+  String get nbSentTitle => 'Your request was sent';
+
+  @override
+  String get nbSentBody =>
+      'Waiting for the worker\'s reply. The requested time isn\'t confirmed until the request is accepted.';
+
+  @override
+  String get nbSentNext => 'What happens next?';
+
+  @override
+  String get nbSentStep1 =>
+      'The worker reviews the request and accepts or rejects it.';
+
+  @override
+  String get nbSentStep2 =>
+      'Once accepted, the phone number and address are shown to both sides.';
+
+  @override
+  String get nbSentStep3 => 'The final price and details are agreed directly.';
+
+  @override
+  String get nbSentViewBookings => 'View my bookings';
+
+  @override
+  String get nbSentBackHome => 'Back to home';
+
+  @override
+  String get ntfTitle => 'Notifications';
+
+  @override
+  String get ntfMarkAllRead => 'Mark all as read';
+
+  @override
+  String get ntfGroupToday => 'Today';
+
+  @override
+  String get ntfGroupYesterday => 'Yesterday';
+
+  @override
+  String get ntfGroupOlder => 'Earlier';
+
+  @override
+  String get ntfEmptyTitle => 'No notifications';
+
+  @override
+  String get ntfEmptyBody =>
+      'Updates about your bookings show up here as they happen.';
+
+  @override
+  String get ntfNow => 'Just now';
+
+  @override
+  String get ntfMinOne => '1 minute ago';
+
+  @override
+  String get ntfMinTwo => '2 minutes ago';
+
+  @override
+  String ntfMinFew(int count) {
+    return '$count minutes ago';
+  }
+
+  @override
+  String ntfMinMany(int count) {
+    return '$count minutes ago';
+  }
+
+  @override
+  String get ntfHourOne => '1 hour ago';
+
+  @override
+  String get ntfHourTwo => '2 hours ago';
+
+  @override
+  String ntfHourFew(int count) {
+    return '$count hours ago';
+  }
+
+  @override
+  String ntfHourMany(int count) {
+    return '$count hours ago';
+  }
+
+  @override
+  String ntfYesterdayAt(String time) {
+    return 'Yesterday · $time';
+  }
 }

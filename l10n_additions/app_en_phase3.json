@@ -1,0 +1,399 @@
+{
+  "beWorkerNotAvailable": "This worker is not available right now.",
+  "beInvalidTransition": "The booking status has changed. The page was refreshed.",
+  "beForbidden": "You don't have permission to do this.",
+  "bkListTitle": "My bookings",
+  "bkTabActive": "Active",
+  "bkTabCompleted": "Completed",
+  "bkTabClosed": "Cancelled and rejected",
+  "bkEmptyTitle": "No bookings yet",
+  "bkEmptyBody": "When you request a service from a worker, it shows up here with its status.",
+  "bkExplore": "Explore workers",
+  "bkViewDetails": "View details",
+  "bkAreaPendingCustomer": "{area} · Full address shown after acceptance",
+  "@bkAreaPendingCustomer": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "bkAreaPendingWorker": "{area} · Address and phone shown after acceptance",
+  "@bkAreaPendingWorker": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "bkAreaDetails": "{area} · Full address in details",
+  "@bkAreaDetails": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "bkStatusPending": "Pending",
+  "bkStatusAccepted": "Accepted",
+  "bkStatusInProgress": "In progress",
+  "bkStatusCompleted": "Completed",
+  "bkStatusRejected": "Rejected",
+  "bkStatusCancelled": "Cancelled",
+  "bkDatePending": "Requested time (not confirmed)",
+  "bkDateConfirmed": "Confirmed time",
+  "bkDateStarted": "Started",
+  "bkDateDone": "Completed on",
+  "bkDateRequested": "Requested time",
+  "bkDetailTitleCustomer": "Booking details",
+  "bkDetailTitleWorker": "Request details",
+  "bkMsgPendingC": "Waiting for the worker's reply. The requested time isn't confirmed until the request is accepted.",
+  "bkMsgAcceptedC": "Your request was accepted. The time is confirmed and the worker's phone number is shown below.",
+  "bkMsgInProgressC": "Work has started. The booking can't be cancelled now, but you can report a problem.",
+  "bkMsgCompletedC": "The booking is complete. You can rate the worker once.",
+  "bkMsgRejectedC": "The worker rejected the request. This page is view-only.",
+  "bkMsgCancelledC": "The booking was cancelled. This page is view-only.",
+  "bkMsgPendingW": "New request from the customer. Your reply is needed to confirm the time.",
+  "bkMsgAcceptedW": "Request accepted. Contact details and address are now visible.",
+  "bkMsgInProgressW": "Work has started. Confirm completion when you're done.",
+  "bkMsgCompletedW": "The request is complete. This page is view-only.",
+  "bkMsgRejectedW": "The worker rejected the request.",
+  "bkMsgCancelledW": "The request was cancelled. This page is view-only.",
+  "bkRowWorker": "Worker",
+  "bkRowCustomer": "Customer",
+  "bkRowArea": "Area",
+  "bkRowPrice": "Price",
+  "bkRowAddress": "Address",
+  "bkRowPhoneWorker": "Worker's phone number",
+  "bkRowPhoneCustomer": "Phone",
+  "bkPhoneLockedPending": "Shown after the request is accepted",
+  "bkContactHidden": "Contact details aren't available for this booking.",
+  "bkWorkerLockNote": "The full address and phone number are shown after you accept the request.",
+  "bkBoxDescription": "Problem description",
+  "bkBoxCustomerDescription": "Customer's description",
+  "bkBoxRejectReasonCustomer": "Rejection reason · Worker",
+  "bkBoxRejectReasonWorker": "Rejection reason",
+  "bkBoxCancelReason": "Cancellation reason · {who}",
+  "@bkBoxCancelReason": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "bkBoxReviewCustomer": "Your review",
+  "bkBoxReviewWorker": "Customer's review",
+  "bkRoleCustomer": "Customer",
+  "bkRoleWorker": "Worker",
+  "bkTimelineCustomer": "Booking timeline",
+  "bkTimelineWorker": "Request timeline",
+  "bkEvCreatedCustomer": "Booking requested",
+  "bkEvCreatedWorker": "Request received",
+  "bkEvAcceptedCustomer": "Request accepted",
+  "bkEvAcceptedWorker": "Request accepted",
+  "bkEvRejectedCustomer": "Request rejected",
+  "bkEvRejectedWorker": "Request rejected",
+  "bkEvCancelledCustomer": "Booking cancelled",
+  "bkEvCancelledWorker": "Request cancelled",
+  "bkEvStarted": "Work started",
+  "bkEvCompletedCustomer": "Booking completed",
+  "bkEvCompletedWorker": "Work completed",
+  "bkEvReason": "Reason: {note}",
+  "@bkEvReason": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "bkAcceptRequest": "Accept request",
+  "bkRejectRequest": "Reject request",
+  "bkStartWork": "Start work",
+  "bkCompleteWork": "Confirm work completed",
+  "bkCancelRequest": "Cancel request",
+  "bkCancelRequestWorker": "Cancel request",
+  "bkCancelBooking": "Cancel booking",
+  "bkReportProblem": "Report a problem",
+  "bkRateWorker": "Rate the worker",
+  "bkFindAnother": "Find another worker",
+  "bkNoCancelNote": "A booking can't be cancelled once work has started.",
+  "bkWorking": "Processing",
+  "bkBack": "Back",
+  "bkDoneAccepted": "Request accepted. Contact details and address are now visible.",
+  "bkDoneRejected": "Request rejected.",
+  "bkDoneStarted": "Work started.",
+  "bkDoneCompleted": "Work marked as completed.",
+  "bkDoneCancelled": "Cancelled.",
+  "bkCancelPendingTitle": "Cancel the request?",
+  "bkCancelPendingBody": "The worker will be told you cancelled. This can't be undone.",
+  "bkCompleteTitle": "Confirm the work is done?",
+  "bkCompleteBody": "The customer will be notified that the job is done. This can't be changed after you confirm.",
+  "bkCompleteConfirm": "Confirm completion",
+  "bkCustomerCancelTitle": "Cancellation reason",
+  "bkCustomerCancelBody": "A reason is required to cancel, and the worker will see it.",
+  "bkCustomerCancelReason1": "My schedule changed",
+  "bkCustomerCancelReason2": "I found another worker",
+  "bkCustomerCancelReason3": "I no longer need the service",
+  "bkCancelChoiceError": "Choose a reason to complete the cancellation.",
+  "bkCancelConfirm": "Confirm cancellation",
+  "bkWorkerCancelTitle": "Reason for cancelling",
+  "bkWorkerCancelBody": "The customer will see the reason. Cancelling after acceptance requires one.",
+  "bkWorkerCancelReason1": "An emergency came up",
+  "bkWorkerCancelReason2": "I can't reach the address",
+  "bkWorkerCancelReason3": "The scope of work changed",
+  "bkRejectTitle": "Reason for rejecting",
+  "bkRejectBody": "The customer will see the reason. Choose one.",
+  "bkRejectReason1": "I can't reach this area",
+  "bkRejectReason2": "The requested time doesn't suit me",
+  "bkRejectReason3": "The service is outside my specialty",
+  "bkRejectChoiceError": "Choose a reason.",
+  "bkRejectConfirm": "Confirm rejection",
+  "bkRejectOtherError": "Write the reason to continue.",
+  "bkReasonOther": "Other reason",
+  "bkReasonOtherShort": "Other",
+  "bkReasonOtherHint": "Write the reason here",
+  "bkReasonOtherError": "Please write the reason.",
+  "rpTitle": "Report a problem",
+  "rpInfo": "Once work has started it can't be cancelled. You can send a report to the admins.",
+  "rpReasonTitle": "Reason for the report",
+  "rpReasonOther": "Other",
+  "rpWorkerReason1": "The customer isn't answering",
+  "rpWorkerReason2": "The address is wrong",
+  "rpWorkerReason3": "The job differs from the description",
+  "rpCustomerReason1": "The worker isn't answering",
+  "rpCustomerReason2": "The work differs from what was agreed",
+  "rpCustomerReason3": "Inappropriate behavior",
+  "rpChoiceError": "Choose a reason to continue.",
+  "rpDetailsLabel": "Problem details",
+  "rpDetailsHelper": "Describe the problem in at least one sentence.",
+  "rpDetailsError": "Describe the problem to continue.",
+  "rpSend": "Send report",
+  "rpSending": "Sending report",
+  "rpSentSnack": "Your report was sent to the admins.",
+  "rqTitle": "Requests",
+  "rqTabNew": "New",
+  "rqTabAccepted": "Accepted",
+  "rqTabInProgress": "In progress",
+  "rqTabDone": "Completed",
+  "rqEmptyNewTitle": "No new requests",
+  "rqEmptyNewBody": "New customer requests show up here as soon as they arrive.",
+  "rqEmptyAcceptedTitle": "No accepted requests",
+  "rqEmptyAcceptedBody": "Requests you accept show up here until you start them.",
+  "rqEmptyProgressTitle": "No requests in progress",
+  "rqEmptyProgressBody": "Requests you've started show up here.",
+  "rqEmptyDoneTitle": "No completed requests",
+  "rqEmptyDoneBody": "Requests you complete show up here.",
+  "rqRefreshList": "Refresh the list",
+  "cnHome": "Home",
+  "cnBookings": "My bookings",
+  "cnNotifications": "Notifications",
+  "cnAccount": "Account",
+  "contactCall": "Call",
+  "contactWhatsapp": "WhatsApp",
+  "contactOpenFailed": "Couldn't open the app on this device.",
+  "pagedLoadingMore": "Loading more",
+  "pagedStale": "Couldn't refresh. What you see may be out of date.",
+  "custGreeting": "Hello, {name}",
+  "@custGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "custGreetingSub": "What service do you need today?",
+  "custSearchHint": "Search for a worker or service",
+  "custHomeOffline": "You're offline. Some data may be out of date.",
+  "custActiveBooking": "Your active booking",
+  "custCategoriesTitle": "Categories",
+  "custTopRated": "Top rated",
+  "custShowAll": "View all",
+  "custVerifiedWorker": "Verified worker",
+  "custViewProfile": "View profile",
+  "custPriceFrom": "From {price} EGP",
+  "@custPriceFrom": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "custPriceNote": "The final price is agreed directly between both parties.",
+  "custNoRatingsYet": "No ratings yet",
+  "custRatingCount": "({count} reviews)",
+  "@custRatingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custSearchTitle": "Find a worker",
+  "custSearchLabel": "Search",
+  "custSearchClear": "Clear search",
+  "custSearchTooShort": "Type at least two characters to search.",
+  "custChipCategory": "Specialty",
+  "custChipArea": "Area",
+  "custChipRating": "Min rating",
+  "custAllCategories": "All specialties",
+  "custAllAreas": "All areas",
+  "custResultsOne": "1 worker in Damietta",
+  "custResultsTwo": "2 workers in Damietta",
+  "custResultsFew": "{count} workers in Damietta",
+  "@custResultsFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custResultsMany": "{count} workers in Damietta",
+  "@custResultsMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custEmptyTitle": "No matching results",
+  "custEmptyBody": "Try another specialty or another area in Damietta.",
+  "custClearFilters": "Clear filters",
+  "custFilterTitle": "Filter and sort",
+  "custSortBy": "Sort by",
+  "custSortRating": "Top rated",
+  "custSortPrice": "Lowest price",
+  "custSortName": "Name (A - Z)",
+  "custFilterArea": "Area",
+  "custFilterMinRating": "Minimum rating",
+  "custMinRatingAny": "Any rating",
+  "custMinRating3": "3 and up",
+  "custMinRating4": "4 and up",
+  "custFilterApply": "Apply",
+  "custFilterClear": "Clear all",
+  "custProfileTitle": "Worker profile",
+  "custSectionCategories": "Specialties",
+  "custSectionAreas": "Service areas",
+  "custSectionBio": "About",
+  "custYearsLabel": "Experience",
+  "custYearsNone": "Less than a year",
+  "custYearsOne": "1 year",
+  "custYearsTwo": "2 years",
+  "custYearsFew": "{count} years",
+  "@custYearsFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custYearsMany": "{count} years",
+  "@custYearsMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custLockNote": "Phone number and address are shown to both sides only after the request is accepted.",
+  "custReviewsTitle": "Reviews ({count})",
+  "@custReviewsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custShowAllReviews": "View all reviews",
+  "custAllReviewsTitle": "All reviews",
+  "custNoReviewsTitle": "No reviews yet",
+  "custNoReviewsBody": "Reviews show up here after bookings are completed.",
+  "custRequestService": "Request service",
+  "nbTitle": "Request a service",
+  "nbInfo": "This is a request, not a confirmed booking. The time isn't final until the worker accepts, and the final price is agreed directly.",
+  "nbFieldCategory": "Specialty",
+  "nbFieldDate": "Date",
+  "nbDateHelper": "Pick a date from today onward",
+  "nbFieldTime": "Requested time",
+  "nbTimeHelper": "The time is requested, not confirmed",
+  "nbFieldArea": "Area",
+  "nbFieldAddress": "Address",
+  "nbAddressHelper": "Shown to the worker only after the request is accepted",
+  "nbFieldDescription": "Problem description",
+  "nbDescriptionHint": "Describe the problem in detail",
+  "nbDescriptionHelper": "Details that help the worker prepare",
+  "nbToday": "Today",
+  "nbTomorrow": "Tomorrow",
+  "nbPickDateFirst": "Pick the date first.",
+  "nbNoTimesToday": "No times left today. Pick another day.",
+  "nbErrCategory": "Choose a specialty.",
+  "nbErrArea": "Choose an area.",
+  "nbErrDateRequired": "Choose a date.",
+  "nbErrDatePast": "The date can't be in the past.",
+  "nbErrTimeRequired": "Choose a time.",
+  "nbErrTimePast": "Choose a time later than now.",
+  "nbErrAddress": "The address is required.",
+  "nbErrDescription": "The problem description is required.",
+  "nbSummaryTitle": "Request summary",
+  "nbSend": "Send request",
+  "nbSending": "Sending request",
+  "nbSentTitle": "Your request was sent",
+  "nbSentBody": "Waiting for the worker's reply. The requested time isn't confirmed until the request is accepted.",
+  "nbSentNext": "What happens next?",
+  "nbSentStep1": "The worker reviews the request and accepts or rejects it.",
+  "nbSentStep2": "Once accepted, the phone number and address are shown to both sides.",
+  "nbSentStep3": "The final price and details are agreed directly.",
+  "nbSentViewBookings": "View my bookings",
+  "nbSentBackHome": "Back to home",
+  "ntfTitle": "Notifications",
+  "ntfMarkAllRead": "Mark all as read",
+  "ntfGroupToday": "Today",
+  "ntfGroupYesterday": "Yesterday",
+  "ntfGroupOlder": "Earlier",
+  "ntfEmptyTitle": "No notifications",
+  "ntfEmptyBody": "Updates about your bookings show up here as they happen.",
+  "ntfNow": "Just now",
+  "ntfMinOne": "1 minute ago",
+  "ntfMinTwo": "2 minutes ago",
+  "ntfMinFew": "{count} minutes ago",
+  "@ntfMinFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfMinMany": "{count} minutes ago",
+  "@ntfMinMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfHourOne": "1 hour ago",
+  "ntfHourTwo": "2 hours ago",
+  "ntfHourFew": "{count} hours ago",
+  "@ntfHourFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfHourMany": "{count} hours ago",
+  "@ntfHourMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfYesterdayAt": "Yesterday · {time}",
+  "@ntfYesterdayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
+}
