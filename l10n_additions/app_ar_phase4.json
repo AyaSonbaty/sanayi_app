@@ -1,0 +1,194 @@
+{
+  "rvTitle": "تقييم الصنايعي",
+  "rvEditInfo": "يمكن تعديل التقييم خلال 7 أيام.",
+  "rvLeftOne": "المتبقي يوم واحد.",
+  "rvLeftTwo": "المتبقي يومان.",
+  "rvLeftMany": "المتبقي {days} أيام.",
+  "@rvLeftMany": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "rvExpiredInfo": "انتهت مهلة تعديل التقييم (7 أيام). تقييمك محفوظ للعرض فقط.",
+  "rvRateLabel": "تقييم الخدمة",
+  "rvYourRating": "تقييمك للخدمة",
+  "rvOutOf": "{n} من 5",
+  "@rvOutOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "rvRatingRequired": "اختيار التقييم مطلوب.",
+  "rvCommentLabel": "تعليق (اختياري)",
+  "rvCommentHint": "مشاركة تجربة الخدمة تفيد غيرك",
+  "rvCommentHelper": "لا يزيد التعليق عن {max} حرف",
+  "@rvCommentHelper": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "rvNote": "التقييم مرة واحدة لكل حجز مكتمل، ويمكن تعديله خلال 7 أيام.",
+  "rvSend": "إرسال التقييم",
+  "rvSending": "جارٍ إرسال التقييم",
+  "rvSaveEdit": "حفظ التعديل",
+  "rvSaving": "جارٍ حفظ التعديل",
+  "rvEditSaved": "تم حفظ التعديل",
+  "rvSentTitle": "تم إرسال تقييمك",
+  "rvSentBody": "شكرًا لمشاركة رأيك. يمكن تعديل التقييم خلال 7 أيام من إرساله.",
+  "rvBackToBooking": "العودة إلى الحجز",
+  "rvViewAllBookings": "عرض كل حجوزاتي",
+  "rvUnavailableTitle": "التقييم غير متاح",
+  "rvUnavailableBody": "يمكن تقييم الصنايعي بعد اكتمال الحجز فقط.",
+  "rvEditButton": "تعديل التقييم",
+  "rvErrNotAllowed": "لا يمكن تقييم هذا الحجز الآن.",
+  "rvErrAlreadyExists": "تم تقييم هذا الحجز من قبل.",
+  "rvErrEditExpired": "انتهت مهلة تعديل التقييم.",
+  "accVerificationRow": "حالة التوثيق",
+  "accEditData": "تعديل البيانات",
+  "accLanguage": "اللغة",
+  "accChangePassword": "تغيير كلمة المرور",
+  "accBookingNotifications": "إشعارات الحجوزات",
+  "accNotifOn": "مفعّل",
+  "accNotifOff": "متوقف",
+  "accLogoutTitle": "تسجيل الخروج؟",
+  "accLogoutBody": "سنحتاج إلى تسجيل الدخول مرة أخرى للوصول إلى حسابك وحجوزاتك.",
+  "accLogoutCancel": "إلغاء",
+  "acEditTitle": "تعديل البيانات",
+  "acNameLabel": "الاسم الكامل",
+  "acPhoneLabel": "رقم الهاتف",
+  "acPhoneHelperCustomer": "يظهر للصنايعي بعد قبول الطلب فقط.",
+  "acPhoneHelperWorker": "يظهر للعميل بعد قبول الطلب فقط.",
+  "acAreaLabel": "المنطقة",
+  "acEmailLabel": "البريد الإلكتروني",
+  "acEmailHelper": "لا يمكن تغيير البريد الإلكتروني من هنا.",
+  "acFixFields": "يلزم استكمال الحقول الموضحة قبل المتابعة.",
+  "acErrName": "الاسم مطلوب.",
+  "acErrPhone": "رقم الهاتف يجب أن يكون 11 رقمًا.",
+  "acErrArea": "اختر منطقة صحيحة.",
+  "acSave": "حفظ التعديلات",
+  "acSaving": "جارٍ الحفظ",
+  "acSaved": "تم حفظ التعديلات",
+  "acCurrentPasswordLabel": "كلمة المرور الحالية",
+  "acNewPasswordLabel": "كلمة المرور الجديدة",
+  "acNewPasswordHelper": "8 أحرف على الأقل، وتشمل حرفًا ورقمًا.",
+  "acConfirmPasswordLabel": "تأكيد كلمة المرور الجديدة",
+  "acChangePasswordButton": "تغيير كلمة المرور",
+  "acChangingPassword": "جارٍ تغيير كلمة المرور",
+  "acPasswordChanged": "تم تغيير كلمة المرور",
+  "acErrCurrentRequired": "كلمة المرور الحالية مطلوبة.",
+  "acErrCurrentWrong": "كلمة المرور الحالية غير صحيحة.",
+  "acErrNewRequired": "كلمة المرور الجديدة مطلوبة.",
+  "acErrNewShort": "كلمة المرور الجديدة قصيرة: 8 أحرف على الأقل.",
+  "acErrNewWeak": "يلزم أن تشمل كلمة المرور حرفًا ورقمًا.",
+  "acErrNewSame": "يجب أن تختلف كلمة المرور الجديدة عن الحالية.",
+  "acErrMismatch": "كلمتا المرور غير متطابقتين.",
+  "lgsSubtitle": "اختيار لغة التطبيق.",
+  "lgsArabicSub": "اللغة الافتراضية",
+  "lgsEnglishSub": "الإنجليزية",
+  "lgsNoteCurrent": "هذه هي اللغة الحالية.",
+  "lgsNoteToEnglish": "سيتغير اتجاه التطبيق ولغته إلى الإنجليزية.",
+  "lgsNoteToArabic": "سيتغير اتجاه التطبيق ولغته إلى العربية.",
+  "lgsApply": "تطبيق",
+  "adCatCountOne": "تصنيف واحد",
+  "adCatCountTwo": "تصنيفان",
+  "adCatCountFew": "{n} تصنيفات",
+  "@adCatCountFew": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adCatCountMany": "{n} تصنيفًا",
+  "@adCatCountMany": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adCatActiveOf": "{active} مفعّلة من {total}",
+  "@adCatActiveOf": {
+    "placeholders": {
+      "active": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "adCatActive": "نشط · يظهر للعملاء",
+  "adCatInactive": "غير نشط · مخفي عن العملاء",
+  "adCatToggleLabel": "تفعيل تصنيف {name}",
+  "@adCatToggleLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatEditTooltip": "تعديل",
+  "adCatAdd": "إضافة تصنيف",
+  "adCatOffline": "لا يوجد اتصال بالإنترنت. لا يمكن تغيير التصنيفات الآن.",
+  "adCatLoadErrorTitle": "تعذّر تحميل التصنيفات",
+  "adCatLoadErrorBody": "يرجى التحقق من الاتصال والمحاولة مرة أخرى.",
+  "adCatSaveFailed": "تعذّر حفظ التغيير. يرجى المحاولة مرة أخرى.",
+  "adCatSheetAddTitle": "إضافة تصنيف",
+  "adCatSheetEditTitle": "تعديل التصنيف",
+  "adCatNameLabel": "اسم التصنيف",
+  "adCatNameHint": "مثال: تركيب ستائر",
+  "adCatNameHelper": "يظهر للعملاء في البحث والحجز.",
+  "adCatIconLabel": "الأيقونة",
+  "adCatIconLocked": "أيقونات التصنيفات الأساسية ثابتة ولا يمكن تغييرها.",
+  "adCatErrName": "يلزم إدخال اسم التصنيف.",
+  "adCatErrNameLong": "اسم التصنيف طويل: 30 حرفًا كحد أقصى.",
+  "adCatErrTaken": "يوجد تصنيف بهذا الاسم بالفعل.",
+  "adCatErrIcon": "يلزم اختيار أيقونة.",
+  "adCatAddButton": "إضافة",
+  "adCatSaveButton": "حفظ التعديل",
+  "adCatSaving": "جارٍ الحفظ",
+  "adCatCancel": "إلغاء",
+  "adCatDeactivateTitle": "تعطيل تصنيف «{name}»؟",
+  "@adCatDeactivateTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatDeactivateBody": "لن يظهر التصنيف للعملاء في البحث والحجز. الحجوزات الحالية لا تتأثر.",
+  "adCatDeactivateConfirm": "تعطيل",
+  "adCatDeactivatedSnack": "تم تعطيل تصنيف «{name}».",
+  "@adCatDeactivatedSnack": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatActivatedSnack": "تم تفعيل تصنيف «{name}».",
+  "@adCatActivatedSnack": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatUndo": "تراجع",
+  "adCatAddedSnack": "تمت إضافة تصنيف «{name}».",
+  "@adCatAddedSnack": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatEditedSnack": "تم حفظ التعديل."
+}

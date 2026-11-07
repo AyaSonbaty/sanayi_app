@@ -189,6 +189,7 @@ Future<bool> showConfirmDialog(
   required String body,
   required String confirmLabel,
   bool destructive = false,
+  String? cancelLabel,
 }) async {
   final l10n = context.l10n;
   final result = await showDialog<bool>(
@@ -201,7 +202,7 @@ Future<bool> showConfirmDialog(
         actions: [
           TextButton(
             onPressed: () => Navigator.of(dialogContext).pop(false),
-            child: Text(l10n.bkBack),
+            child: Text(cancelLabel ?? l10n.bkBack),
           ),
           FilledButton(
             onPressed: () => Navigator.of(dialogContext).pop(true),

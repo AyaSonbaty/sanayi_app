@@ -41,6 +41,9 @@ abstract final class BookingActions {
   static const complete = 'complete';
   static const report = 'report';
   static const review = 'review';
+
+  /// التقييم موجود ولسه جوه مهلة التعديل (7 أيام).
+  static const editReview = 'editReview';
 }
 
 /// أنواع خطوات المسار الزمني.
@@ -199,6 +202,8 @@ class BookingReview {
     required this.comment,
     required this.customerName,
     required this.createdAt,
+    required this.editableUntil,
+    required this.editDaysLeft,
   });
 
   factory BookingReview.fromJson(Map<String, dynamic> json) => BookingReview(
@@ -207,6 +212,8 @@ class BookingReview {
         comment: json['comment'] as String?,
         customerName: _text(json['customerName']),
         createdAt: parseUtc(json['createdAt']),
+        editableUntil: parseUtc(json['editableUntil']),
+        editDaysLeft: _int(json['editDaysLeft']),
       );
 
   final String id;
@@ -214,6 +221,12 @@ class BookingReview {
   final String? comment;
   final String customerName;
   final DateTime? createdAt;
+
+  /// آخر لحظة للتعديل (7 أيام من إرسال التقييم).
+  final DateTime? editableUntil;
+
+  /// الأيام المتبقية للتعديل (السيرفر هو اللي بيحسبها)، 0 لو المهلة خلصت.
+  final int editDaysLeft;
 }
 
 /// تفاصيل الحجز كاملة (GET /bookings/{id}) ومعاها المسار الزمني والإجراءات المسموحة.

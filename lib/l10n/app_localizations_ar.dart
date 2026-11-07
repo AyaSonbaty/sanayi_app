@@ -1893,4 +1893,369 @@ class AppLocalizationsAr extends AppLocalizations {
   String ntfYesterdayAt(String time) {
     return 'أمس · $time';
   }
+
+  @override
+  String get rvTitle => 'تقييم الصنايعي';
+
+  @override
+  String get rvEditInfo => 'يمكن تعديل التقييم خلال 7 أيام.';
+
+  @override
+  String get rvLeftOne => 'المتبقي يوم واحد.';
+
+  @override
+  String get rvLeftTwo => 'المتبقي يومان.';
+
+  @override
+  String rvLeftMany(int days) {
+    return 'المتبقي $days أيام.';
+  }
+
+  @override
+  String get rvExpiredInfo =>
+      'انتهت مهلة تعديل التقييم (7 أيام). تقييمك محفوظ للعرض فقط.';
+
+  @override
+  String get rvRateLabel => 'تقييم الخدمة';
+
+  @override
+  String get rvYourRating => 'تقييمك للخدمة';
+
+  @override
+  String rvOutOf(int n) {
+    return '$n من 5';
+  }
+
+  @override
+  String get rvRatingRequired => 'اختيار التقييم مطلوب.';
+
+  @override
+  String get rvCommentLabel => 'تعليق (اختياري)';
+
+  @override
+  String get rvCommentHint => 'مشاركة تجربة الخدمة تفيد غيرك';
+
+  @override
+  String rvCommentHelper(int max) {
+    return 'لا يزيد التعليق عن $max حرف';
+  }
+
+  @override
+  String get rvNote =>
+      'التقييم مرة واحدة لكل حجز مكتمل، ويمكن تعديله خلال 7 أيام.';
+
+  @override
+  String get rvSend => 'إرسال التقييم';
+
+  @override
+  String get rvSending => 'جارٍ إرسال التقييم';
+
+  @override
+  String get rvSaveEdit => 'حفظ التعديل';
+
+  @override
+  String get rvSaving => 'جارٍ حفظ التعديل';
+
+  @override
+  String get rvEditSaved => 'تم حفظ التعديل';
+
+  @override
+  String get rvSentTitle => 'تم إرسال تقييمك';
+
+  @override
+  String get rvSentBody =>
+      'شكرًا لمشاركة رأيك. يمكن تعديل التقييم خلال 7 أيام من إرساله.';
+
+  @override
+  String get rvBackToBooking => 'العودة إلى الحجز';
+
+  @override
+  String get rvViewAllBookings => 'عرض كل حجوزاتي';
+
+  @override
+  String get rvUnavailableTitle => 'التقييم غير متاح';
+
+  @override
+  String get rvUnavailableBody => 'يمكن تقييم الصنايعي بعد اكتمال الحجز فقط.';
+
+  @override
+  String get rvEditButton => 'تعديل التقييم';
+
+  @override
+  String get rvErrNotAllowed => 'لا يمكن تقييم هذا الحجز الآن.';
+
+  @override
+  String get rvErrAlreadyExists => 'تم تقييم هذا الحجز من قبل.';
+
+  @override
+  String get rvErrEditExpired => 'انتهت مهلة تعديل التقييم.';
+
+  @override
+  String get accVerificationRow => 'حالة التوثيق';
+
+  @override
+  String get accEditData => 'تعديل البيانات';
+
+  @override
+  String get accLanguage => 'اللغة';
+
+  @override
+  String get accChangePassword => 'تغيير كلمة المرور';
+
+  @override
+  String get accBookingNotifications => 'إشعارات الحجوزات';
+
+  @override
+  String get accNotifOn => 'مفعّل';
+
+  @override
+  String get accNotifOff => 'متوقف';
+
+  @override
+  String get accLogoutTitle => 'تسجيل الخروج؟';
+
+  @override
+  String get accLogoutBody =>
+      'سنحتاج إلى تسجيل الدخول مرة أخرى للوصول إلى حسابك وحجوزاتك.';
+
+  @override
+  String get accLogoutCancel => 'إلغاء';
+
+  @override
+  String get acEditTitle => 'تعديل البيانات';
+
+  @override
+  String get acNameLabel => 'الاسم الكامل';
+
+  @override
+  String get acPhoneLabel => 'رقم الهاتف';
+
+  @override
+  String get acPhoneHelperCustomer => 'يظهر للصنايعي بعد قبول الطلب فقط.';
+
+  @override
+  String get acPhoneHelperWorker => 'يظهر للعميل بعد قبول الطلب فقط.';
+
+  @override
+  String get acAreaLabel => 'المنطقة';
+
+  @override
+  String get acEmailLabel => 'البريد الإلكتروني';
+
+  @override
+  String get acEmailHelper => 'لا يمكن تغيير البريد الإلكتروني من هنا.';
+
+  @override
+  String get acFixFields => 'يلزم استكمال الحقول الموضحة قبل المتابعة.';
+
+  @override
+  String get acErrName => 'الاسم مطلوب.';
+
+  @override
+  String get acErrPhone => 'رقم الهاتف يجب أن يكون 11 رقمًا.';
+
+  @override
+  String get acErrArea => 'اختر منطقة صحيحة.';
+
+  @override
+  String get acSave => 'حفظ التعديلات';
+
+  @override
+  String get acSaving => 'جارٍ الحفظ';
+
+  @override
+  String get acSaved => 'تم حفظ التعديلات';
+
+  @override
+  String get acCurrentPasswordLabel => 'كلمة المرور الحالية';
+
+  @override
+  String get acNewPasswordLabel => 'كلمة المرور الجديدة';
+
+  @override
+  String get acNewPasswordHelper => '8 أحرف على الأقل، وتشمل حرفًا ورقمًا.';
+
+  @override
+  String get acConfirmPasswordLabel => 'تأكيد كلمة المرور الجديدة';
+
+  @override
+  String get acChangePasswordButton => 'تغيير كلمة المرور';
+
+  @override
+  String get acChangingPassword => 'جارٍ تغيير كلمة المرور';
+
+  @override
+  String get acPasswordChanged => 'تم تغيير كلمة المرور';
+
+  @override
+  String get acErrCurrentRequired => 'كلمة المرور الحالية مطلوبة.';
+
+  @override
+  String get acErrCurrentWrong => 'كلمة المرور الحالية غير صحيحة.';
+
+  @override
+  String get acErrNewRequired => 'كلمة المرور الجديدة مطلوبة.';
+
+  @override
+  String get acErrNewShort => 'كلمة المرور الجديدة قصيرة: 8 أحرف على الأقل.';
+
+  @override
+  String get acErrNewWeak => 'يلزم أن تشمل كلمة المرور حرفًا ورقمًا.';
+
+  @override
+  String get acErrNewSame => 'يجب أن تختلف كلمة المرور الجديدة عن الحالية.';
+
+  @override
+  String get acErrMismatch => 'كلمتا المرور غير متطابقتين.';
+
+  @override
+  String get lgsSubtitle => 'اختيار لغة التطبيق.';
+
+  @override
+  String get lgsArabicSub => 'اللغة الافتراضية';
+
+  @override
+  String get lgsEnglishSub => 'الإنجليزية';
+
+  @override
+  String get lgsNoteCurrent => 'هذه هي اللغة الحالية.';
+
+  @override
+  String get lgsNoteToEnglish => 'سيتغير اتجاه التطبيق ولغته إلى الإنجليزية.';
+
+  @override
+  String get lgsNoteToArabic => 'سيتغير اتجاه التطبيق ولغته إلى العربية.';
+
+  @override
+  String get lgsApply => 'تطبيق';
+
+  @override
+  String get adCatCountOne => 'تصنيف واحد';
+
+  @override
+  String get adCatCountTwo => 'تصنيفان';
+
+  @override
+  String adCatCountFew(int n) {
+    return '$n تصنيفات';
+  }
+
+  @override
+  String adCatCountMany(int n) {
+    return '$n تصنيفًا';
+  }
+
+  @override
+  String adCatActiveOf(int active, int total) {
+    return '$active مفعّلة من $total';
+  }
+
+  @override
+  String get adCatActive => 'نشط · يظهر للعملاء';
+
+  @override
+  String get adCatInactive => 'غير نشط · مخفي عن العملاء';
+
+  @override
+  String adCatToggleLabel(String name) {
+    return 'تفعيل تصنيف $name';
+  }
+
+  @override
+  String get adCatEditTooltip => 'تعديل';
+
+  @override
+  String get adCatAdd => 'إضافة تصنيف';
+
+  @override
+  String get adCatOffline =>
+      'لا يوجد اتصال بالإنترنت. لا يمكن تغيير التصنيفات الآن.';
+
+  @override
+  String get adCatLoadErrorTitle => 'تعذّر تحميل التصنيفات';
+
+  @override
+  String get adCatLoadErrorBody => 'يرجى التحقق من الاتصال والمحاولة مرة أخرى.';
+
+  @override
+  String get adCatSaveFailed => 'تعذّر حفظ التغيير. يرجى المحاولة مرة أخرى.';
+
+  @override
+  String get adCatSheetAddTitle => 'إضافة تصنيف';
+
+  @override
+  String get adCatSheetEditTitle => 'تعديل التصنيف';
+
+  @override
+  String get adCatNameLabel => 'اسم التصنيف';
+
+  @override
+  String get adCatNameHint => 'مثال: تركيب ستائر';
+
+  @override
+  String get adCatNameHelper => 'يظهر للعملاء في البحث والحجز.';
+
+  @override
+  String get adCatIconLabel => 'الأيقونة';
+
+  @override
+  String get adCatIconLocked =>
+      'أيقونات التصنيفات الأساسية ثابتة ولا يمكن تغييرها.';
+
+  @override
+  String get adCatErrName => 'يلزم إدخال اسم التصنيف.';
+
+  @override
+  String get adCatErrNameLong => 'اسم التصنيف طويل: 30 حرفًا كحد أقصى.';
+
+  @override
+  String get adCatErrTaken => 'يوجد تصنيف بهذا الاسم بالفعل.';
+
+  @override
+  String get adCatErrIcon => 'يلزم اختيار أيقونة.';
+
+  @override
+  String get adCatAddButton => 'إضافة';
+
+  @override
+  String get adCatSaveButton => 'حفظ التعديل';
+
+  @override
+  String get adCatSaving => 'جارٍ الحفظ';
+
+  @override
+  String get adCatCancel => 'إلغاء';
+
+  @override
+  String adCatDeactivateTitle(String name) {
+    return 'تعطيل تصنيف «$name»؟';
+  }
+
+  @override
+  String get adCatDeactivateBody =>
+      'لن يظهر التصنيف للعملاء في البحث والحجز. الحجوزات الحالية لا تتأثر.';
+
+  @override
+  String get adCatDeactivateConfirm => 'تعطيل';
+
+  @override
+  String adCatDeactivatedSnack(String name) {
+    return 'تم تعطيل تصنيف «$name».';
+  }
+
+  @override
+  String adCatActivatedSnack(String name) {
+    return 'تم تفعيل تصنيف «$name».';
+  }
+
+  @override
+  String get adCatUndo => 'تراجع';
+
+  @override
+  String adCatAddedSnack(String name) {
+    return 'تمت إضافة تصنيف «$name».';
+  }
+
+  @override
+  String get adCatEditedSnack => 'تم حفظ التعديل.';
 }

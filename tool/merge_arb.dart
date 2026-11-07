@@ -1,17 +1,21 @@
 // ignore_for_file: avoid_print
-// يدمج نصوص المرحلة 3 في ملفات الترجمة، ويتأكد إن كل مفتاح مستخدم في الكود موجود.
+// يدمج نصوص المراحل (3 و4) في ملفات الترجمة، ويتأكد إن كل مفتاح مستخدم في الكود موجود.
+// كل مرحلة بتتدمج مرة واحدة بس: اللي اتدمجت قبل كده بتتعدّى تلقائيًا.
 //
 //   dart run tool/merge_arb.dart            دمج ثم فحص
 //   dart run tool/merge_arb.dart --check    فحص بس (من غير ما يكتب أي حاجة)
 //
 // لازم يتشغّل من جذر مشروع Flutter (جنب pubspec.yaml).
-// لو أي مفتاح من نصوص المرحلة 3 موجود قبل كده في app_ar.arb أو app_en.arb، بيوقف من غير ما يكتب أي حاجة
-// ويطبع المفاتيح المتعارضة.
+// لو أي مفتاح من نصوص مرحلة موجود قبل كده في app_ar.arb أو app_en.arb بنص مختلف، بيوقف من غير ما يكتب
+// أي حاجة ويطبع المفاتيح المتعارضة.
 
 import 'dart:convert';
 import 'dart:io';
 
 const _langs = ['ar', 'en'];
+
+/// ملفات النصوص الإضافية بالترتيب. كل واحدة: `l10n_additions/app_<lang>_<phase>.json`
+const _phases = ['phase3', 'phase4'];
 const _encoder = JsonEncoder.withIndent('  ');
 
 Map<String, dynamic> _readJson(File file) =>
@@ -28,12 +32,29 @@ void main(List<String> args) {
 }
 
 int _merge() {
+  for (final phase in _phases) {
+    final code = _mergePhase(phase);
+    if (code != 0) return code;
+  }
+  return 0;
+}
+
+int _mergePhase(String phase) {
   final merged = <String, Map<String, dynamic>>{};
   var alreadyMerged = 0;
 
+  // ملفات المرحلة مش موجودة (مثلًا اتمسحت بعد دمجها): نتعدّاها، والفحص اللي في الآخر
+  // هيكشف أي مفتاح ناقص.
+  final missingParts = _langs
+      .where((lang) => !File('l10n_additions/app_${lang}_$phase.json').existsSync());
+  if (missingParts.length == _langs.length) {
+    print('نصوص $phase: ملفاتها مش موجودة في l10n_additions، اتعدّت.');
+    return 0;
+  }
+
   for (final lang in _langs) {
     final target = File('lib/l10n/app_$lang.arb');
-    final part = File('l10n_additions/app_${lang}_phase3.json');
+    final part = File('l10n_additions/app_${lang}_$phase.json');
 
     if (!target.existsSync()) {
       stderr.writeln('الملف ${target.path} مش موجود. شغّلي الأمر من جذر المشروع.');
@@ -57,7 +78,7 @@ int _merge() {
     }
 
     if (clashes.isNotEmpty) {
-      stderr.writeln('[$lang] مفاتيح موجودة قبل كده (ما اتكتبش أي حاجة):');
+      stderr.writeln('[$phase/$lang] مفاتيح موجودة قبل كده (ما اتكتبش أي حاجة):');
       for (final key in clashes.where((k) => !k.startsWith('@'))) {
         stderr.writeln('  $key');
       }
@@ -68,15 +89,15 @@ int _merge() {
   }
 
   if (alreadyMerged == _langs.length) {
-    print('نصوص المرحلة 3 متدمجة قبل كده.');
+    print('نصوص $phase متدمجة قبل كده.');
     return 0;
   }
   if (alreadyMerged != 0) {
-    stderr.writeln('لغة واحدة بس متدمجة والتانية لأ. راجعي الملفين يدويًا.');
+    stderr.writeln('[$phase] لغة واحدة بس متدمجة والتانية لأ. راجعي الملفين يدويًا.');
     return 1;
   }
 
-  final backup = Directory('l10n_additions/backup_before_phase3')
+  final backup = Directory('l10n_additions/backup_before_$phase')
     ..createSync(recursive: true);
   for (final entry in merged.entries) {
     final target = File('lib/l10n/app_${entry.key}.arb');
@@ -84,7 +105,7 @@ int _merge() {
     target.writeAsStringSync('${_encoder.convert(entry.value)}\n');
   }
 
-  print('تم الدمج. نسخة من الملفات القديمة في ${backup.path}');
+  print('تم دمج نصوص $phase. نسخة من الملفات القديمة في ${backup.path}');
   return 0;
 }
 
@@ -146,3 +167,4 @@ int _check() {
   }
   return 2;
 }
+

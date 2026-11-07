@@ -3595,6 +3595,678 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'أمس · {time}'**
   String ntfYesterdayAt(String time);
+
+  /// No description provided for @rvTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقييم الصنايعي'**
+  String get rvTitle;
+
+  /// No description provided for @rvEditInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكن تعديل التقييم خلال 7 أيام.'**
+  String get rvEditInfo;
+
+  /// No description provided for @rvLeftOne.
+  ///
+  /// In ar, this message translates to:
+  /// **'المتبقي يوم واحد.'**
+  String get rvLeftOne;
+
+  /// No description provided for @rvLeftTwo.
+  ///
+  /// In ar, this message translates to:
+  /// **'المتبقي يومان.'**
+  String get rvLeftTwo;
+
+  /// No description provided for @rvLeftMany.
+  ///
+  /// In ar, this message translates to:
+  /// **'المتبقي {days} أيام.'**
+  String rvLeftMany(int days);
+
+  /// No description provided for @rvExpiredInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهت مهلة تعديل التقييم (7 أيام). تقييمك محفوظ للعرض فقط.'**
+  String get rvExpiredInfo;
+
+  /// No description provided for @rvRateLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقييم الخدمة'**
+  String get rvRateLabel;
+
+  /// No description provided for @rvYourRating.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقييمك للخدمة'**
+  String get rvYourRating;
+
+  /// No description provided for @rvOutOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n} من 5'**
+  String rvOutOf(int n);
+
+  /// No description provided for @rvRatingRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار التقييم مطلوب.'**
+  String get rvRatingRequired;
+
+  /// No description provided for @rvCommentLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعليق (اختياري)'**
+  String get rvCommentLabel;
+
+  /// No description provided for @rvCommentHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'مشاركة تجربة الخدمة تفيد غيرك'**
+  String get rvCommentHint;
+
+  /// No description provided for @rvCommentHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يزيد التعليق عن {max} حرف'**
+  String rvCommentHelper(int max);
+
+  /// No description provided for @rvNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'التقييم مرة واحدة لكل حجز مكتمل، ويمكن تعديله خلال 7 أيام.'**
+  String get rvNote;
+
+  /// No description provided for @rvSend.
+  ///
+  /// In ar, this message translates to:
+  /// **'إرسال التقييم'**
+  String get rvSend;
+
+  /// No description provided for @rvSending.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ إرسال التقييم'**
+  String get rvSending;
+
+  /// No description provided for @rvSaveEdit.
+  ///
+  /// In ar, this message translates to:
+  /// **'حفظ التعديل'**
+  String get rvSaveEdit;
+
+  /// No description provided for @rvSaving.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ حفظ التعديل'**
+  String get rvSaving;
+
+  /// No description provided for @rvEditSaved.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم حفظ التعديل'**
+  String get rvEditSaved;
+
+  /// No description provided for @rvSentTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم إرسال تقييمك'**
+  String get rvSentTitle;
+
+  /// No description provided for @rvSentBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'شكرًا لمشاركة رأيك. يمكن تعديل التقييم خلال 7 أيام من إرساله.'**
+  String get rvSentBody;
+
+  /// No description provided for @rvBackToBooking.
+  ///
+  /// In ar, this message translates to:
+  /// **'العودة إلى الحجز'**
+  String get rvBackToBooking;
+
+  /// No description provided for @rvViewAllBookings.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض كل حجوزاتي'**
+  String get rvViewAllBookings;
+
+  /// No description provided for @rvUnavailableTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'التقييم غير متاح'**
+  String get rvUnavailableTitle;
+
+  /// No description provided for @rvUnavailableBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكن تقييم الصنايعي بعد اكتمال الحجز فقط.'**
+  String get rvUnavailableBody;
+
+  /// No description provided for @rvEditButton.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل التقييم'**
+  String get rvEditButton;
+
+  /// No description provided for @rvErrNotAllowed.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن تقييم هذا الحجز الآن.'**
+  String get rvErrNotAllowed;
+
+  /// No description provided for @rvErrAlreadyExists.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم تقييم هذا الحجز من قبل.'**
+  String get rvErrAlreadyExists;
+
+  /// No description provided for @rvErrEditExpired.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهت مهلة تعديل التقييم.'**
+  String get rvErrEditExpired;
+
+  /// No description provided for @accVerificationRow.
+  ///
+  /// In ar, this message translates to:
+  /// **'حالة التوثيق'**
+  String get accVerificationRow;
+
+  /// No description provided for @accEditData.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل البيانات'**
+  String get accEditData;
+
+  /// No description provided for @accLanguage.
+  ///
+  /// In ar, this message translates to:
+  /// **'اللغة'**
+  String get accLanguage;
+
+  /// No description provided for @accChangePassword.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيير كلمة المرور'**
+  String get accChangePassword;
+
+  /// No description provided for @accBookingNotifications.
+  ///
+  /// In ar, this message translates to:
+  /// **'إشعارات الحجوزات'**
+  String get accBookingNotifications;
+
+  /// No description provided for @accNotifOn.
+  ///
+  /// In ar, this message translates to:
+  /// **'مفعّل'**
+  String get accNotifOn;
+
+  /// No description provided for @accNotifOff.
+  ///
+  /// In ar, this message translates to:
+  /// **'متوقف'**
+  String get accNotifOff;
+
+  /// No description provided for @accLogoutTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تسجيل الخروج؟'**
+  String get accLogoutTitle;
+
+  /// No description provided for @accLogoutBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'سنحتاج إلى تسجيل الدخول مرة أخرى للوصول إلى حسابك وحجوزاتك.'**
+  String get accLogoutBody;
+
+  /// No description provided for @accLogoutCancel.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلغاء'**
+  String get accLogoutCancel;
+
+  /// No description provided for @acEditTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل البيانات'**
+  String get acEditTitle;
+
+  /// No description provided for @acNameLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاسم الكامل'**
+  String get acNameLabel;
+
+  /// No description provided for @acPhoneLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'رقم الهاتف'**
+  String get acPhoneLabel;
+
+  /// No description provided for @acPhoneHelperCustomer.
+  ///
+  /// In ar, this message translates to:
+  /// **'يظهر للصنايعي بعد قبول الطلب فقط.'**
+  String get acPhoneHelperCustomer;
+
+  /// No description provided for @acPhoneHelperWorker.
+  ///
+  /// In ar, this message translates to:
+  /// **'يظهر للعميل بعد قبول الطلب فقط.'**
+  String get acPhoneHelperWorker;
+
+  /// No description provided for @acAreaLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'المنطقة'**
+  String get acAreaLabel;
+
+  /// No description provided for @acEmailLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'البريد الإلكتروني'**
+  String get acEmailLabel;
+
+  /// No description provided for @acEmailHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن تغيير البريد الإلكتروني من هنا.'**
+  String get acEmailHelper;
+
+  /// No description provided for @acFixFields.
+  ///
+  /// In ar, this message translates to:
+  /// **'يلزم استكمال الحقول الموضحة قبل المتابعة.'**
+  String get acFixFields;
+
+  /// No description provided for @acErrName.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاسم مطلوب.'**
+  String get acErrName;
+
+  /// No description provided for @acErrPhone.
+  ///
+  /// In ar, this message translates to:
+  /// **'رقم الهاتف يجب أن يكون 11 رقمًا.'**
+  String get acErrPhone;
+
+  /// No description provided for @acErrArea.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر منطقة صحيحة.'**
+  String get acErrArea;
+
+  /// No description provided for @acSave.
+  ///
+  /// In ar, this message translates to:
+  /// **'حفظ التعديلات'**
+  String get acSave;
+
+  /// No description provided for @acSaving.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ الحفظ'**
+  String get acSaving;
+
+  /// No description provided for @acSaved.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم حفظ التعديلات'**
+  String get acSaved;
+
+  /// No description provided for @acCurrentPasswordLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور الحالية'**
+  String get acCurrentPasswordLabel;
+
+  /// No description provided for @acNewPasswordLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور الجديدة'**
+  String get acNewPasswordLabel;
+
+  /// No description provided for @acNewPasswordHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'8 أحرف على الأقل، وتشمل حرفًا ورقمًا.'**
+  String get acNewPasswordHelper;
+
+  /// No description provided for @acConfirmPasswordLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'تأكيد كلمة المرور الجديدة'**
+  String get acConfirmPasswordLabel;
+
+  /// No description provided for @acChangePasswordButton.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيير كلمة المرور'**
+  String get acChangePasswordButton;
+
+  /// No description provided for @acChangingPassword.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ تغيير كلمة المرور'**
+  String get acChangingPassword;
+
+  /// No description provided for @acPasswordChanged.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم تغيير كلمة المرور'**
+  String get acPasswordChanged;
+
+  /// No description provided for @acErrCurrentRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور الحالية مطلوبة.'**
+  String get acErrCurrentRequired;
+
+  /// No description provided for @acErrCurrentWrong.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور الحالية غير صحيحة.'**
+  String get acErrCurrentWrong;
+
+  /// No description provided for @acErrNewRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور الجديدة مطلوبة.'**
+  String get acErrNewRequired;
+
+  /// No description provided for @acErrNewShort.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور الجديدة قصيرة: 8 أحرف على الأقل.'**
+  String get acErrNewShort;
+
+  /// No description provided for @acErrNewWeak.
+  ///
+  /// In ar, this message translates to:
+  /// **'يلزم أن تشمل كلمة المرور حرفًا ورقمًا.'**
+  String get acErrNewWeak;
+
+  /// No description provided for @acErrNewSame.
+  ///
+  /// In ar, this message translates to:
+  /// **'يجب أن تختلف كلمة المرور الجديدة عن الحالية.'**
+  String get acErrNewSame;
+
+  /// No description provided for @acErrMismatch.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمتا المرور غير متطابقتين.'**
+  String get acErrMismatch;
+
+  /// No description provided for @lgsSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختيار لغة التطبيق.'**
+  String get lgsSubtitle;
+
+  /// No description provided for @lgsArabicSub.
+  ///
+  /// In ar, this message translates to:
+  /// **'اللغة الافتراضية'**
+  String get lgsArabicSub;
+
+  /// No description provided for @lgsEnglishSub.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإنجليزية'**
+  String get lgsEnglishSub;
+
+  /// No description provided for @lgsNoteCurrent.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذه هي اللغة الحالية.'**
+  String get lgsNoteCurrent;
+
+  /// No description provided for @lgsNoteToEnglish.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيتغير اتجاه التطبيق ولغته إلى الإنجليزية.'**
+  String get lgsNoteToEnglish;
+
+  /// No description provided for @lgsNoteToArabic.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيتغير اتجاه التطبيق ولغته إلى العربية.'**
+  String get lgsNoteToArabic;
+
+  /// No description provided for @lgsApply.
+  ///
+  /// In ar, this message translates to:
+  /// **'تطبيق'**
+  String get lgsApply;
+
+  /// No description provided for @adCatCountOne.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصنيف واحد'**
+  String get adCatCountOne;
+
+  /// No description provided for @adCatCountTwo.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصنيفان'**
+  String get adCatCountTwo;
+
+  /// No description provided for @adCatCountFew.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n} تصنيفات'**
+  String adCatCountFew(int n);
+
+  /// No description provided for @adCatCountMany.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n} تصنيفًا'**
+  String adCatCountMany(int n);
+
+  /// No description provided for @adCatActiveOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'{active} مفعّلة من {total}'**
+  String adCatActiveOf(int active, int total);
+
+  /// No description provided for @adCatActive.
+  ///
+  /// In ar, this message translates to:
+  /// **'نشط · يظهر للعملاء'**
+  String get adCatActive;
+
+  /// No description provided for @adCatInactive.
+  ///
+  /// In ar, this message translates to:
+  /// **'غير نشط · مخفي عن العملاء'**
+  String get adCatInactive;
+
+  /// No description provided for @adCatToggleLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'تفعيل تصنيف {name}'**
+  String adCatToggleLabel(String name);
+
+  /// No description provided for @adCatEditTooltip.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل'**
+  String get adCatEditTooltip;
+
+  /// No description provided for @adCatAdd.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافة تصنيف'**
+  String get adCatAdd;
+
+  /// No description provided for @adCatOffline.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يوجد اتصال بالإنترنت. لا يمكن تغيير التصنيفات الآن.'**
+  String get adCatOffline;
+
+  /// No description provided for @adCatLoadErrorTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تحميل التصنيفات'**
+  String get adCatLoadErrorTitle;
+
+  /// No description provided for @adCatLoadErrorBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'يرجى التحقق من الاتصال والمحاولة مرة أخرى.'**
+  String get adCatLoadErrorBody;
+
+  /// No description provided for @adCatSaveFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر حفظ التغيير. يرجى المحاولة مرة أخرى.'**
+  String get adCatSaveFailed;
+
+  /// No description provided for @adCatSheetAddTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافة تصنيف'**
+  String get adCatSheetAddTitle;
+
+  /// No description provided for @adCatSheetEditTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل التصنيف'**
+  String get adCatSheetEditTitle;
+
+  /// No description provided for @adCatNameLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسم التصنيف'**
+  String get adCatNameLabel;
+
+  /// No description provided for @adCatNameHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'مثال: تركيب ستائر'**
+  String get adCatNameHint;
+
+  /// No description provided for @adCatNameHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'يظهر للعملاء في البحث والحجز.'**
+  String get adCatNameHelper;
+
+  /// No description provided for @adCatIconLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأيقونة'**
+  String get adCatIconLabel;
+
+  /// No description provided for @adCatIconLocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'أيقونات التصنيفات الأساسية ثابتة ولا يمكن تغييرها.'**
+  String get adCatIconLocked;
+
+  /// No description provided for @adCatErrName.
+  ///
+  /// In ar, this message translates to:
+  /// **'يلزم إدخال اسم التصنيف.'**
+  String get adCatErrName;
+
+  /// No description provided for @adCatErrNameLong.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسم التصنيف طويل: 30 حرفًا كحد أقصى.'**
+  String get adCatErrNameLong;
+
+  /// No description provided for @adCatErrTaken.
+  ///
+  /// In ar, this message translates to:
+  /// **'يوجد تصنيف بهذا الاسم بالفعل.'**
+  String get adCatErrTaken;
+
+  /// No description provided for @adCatErrIcon.
+  ///
+  /// In ar, this message translates to:
+  /// **'يلزم اختيار أيقونة.'**
+  String get adCatErrIcon;
+
+  /// No description provided for @adCatAddButton.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافة'**
+  String get adCatAddButton;
+
+  /// No description provided for @adCatSaveButton.
+  ///
+  /// In ar, this message translates to:
+  /// **'حفظ التعديل'**
+  String get adCatSaveButton;
+
+  /// No description provided for @adCatSaving.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ الحفظ'**
+  String get adCatSaving;
+
+  /// No description provided for @adCatCancel.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلغاء'**
+  String get adCatCancel;
+
+  /// No description provided for @adCatDeactivateTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعطيل تصنيف «{name}»؟'**
+  String adCatDeactivateTitle(String name);
+
+  /// No description provided for @adCatDeactivateBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'لن يظهر التصنيف للعملاء في البحث والحجز. الحجوزات الحالية لا تتأثر.'**
+  String get adCatDeactivateBody;
+
+  /// No description provided for @adCatDeactivateConfirm.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعطيل'**
+  String get adCatDeactivateConfirm;
+
+  /// No description provided for @adCatDeactivatedSnack.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم تعطيل تصنيف «{name}».'**
+  String adCatDeactivatedSnack(String name);
+
+  /// No description provided for @adCatActivatedSnack.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم تفعيل تصنيف «{name}».'**
+  String adCatActivatedSnack(String name);
+
+  /// No description provided for @adCatUndo.
+  ///
+  /// In ar, this message translates to:
+  /// **'تراجع'**
+  String get adCatUndo;
+
+  /// No description provided for @adCatAddedSnack.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمت إضافة تصنيف «{name}».'**
+  String adCatAddedSnack(String name);
+
+  /// No description provided for @adCatEditedSnack.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم حفظ التعديل.'**
+  String get adCatEditedSnack;
 }
 
 class _AppLocalizationsDelegate

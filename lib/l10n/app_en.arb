@@ -708,5 +708,197 @@
         "type": "String"
       }
     }
-  }
+  },
+  "rvTitle": "Rate the worker",
+  "rvEditInfo": "You can edit your review within 7 days.",
+  "rvLeftOne": "1 day left.",
+  "rvLeftTwo": "2 days left.",
+  "rvLeftMany": "{days} days left.",
+  "@rvLeftMany": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "rvExpiredInfo": "The 7-day edit window has ended. Your review is saved and view-only.",
+  "rvRateLabel": "Rate the service",
+  "rvYourRating": "Your rating",
+  "rvOutOf": "{n} of 5",
+  "@rvOutOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "rvRatingRequired": "Please choose a rating.",
+  "rvCommentLabel": "Comment (optional)",
+  "rvCommentHint": "Sharing your experience helps others",
+  "rvCommentHelper": "Up to {max} characters",
+  "@rvCommentHelper": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "rvNote": "One review per completed booking. You can edit it within 7 days.",
+  "rvSend": "Submit review",
+  "rvSending": "Submitting review",
+  "rvSaveEdit": "Save changes",
+  "rvSaving": "Saving changes",
+  "rvEditSaved": "Your changes were saved",
+  "rvSentTitle": "Review submitted",
+  "rvSentBody": "Thanks for sharing your feedback. You can edit it within 7 days of submitting.",
+  "rvBackToBooking": "Back to booking",
+  "rvViewAllBookings": "View all my bookings",
+  "rvUnavailableTitle": "Review not available",
+  "rvUnavailableBody": "You can rate the worker once the booking is completed.",
+  "rvEditButton": "Edit review",
+  "rvErrNotAllowed": "This booking can't be reviewed right now.",
+  "rvErrAlreadyExists": "This booking already has a review.",
+  "rvErrEditExpired": "The edit window for this review has ended.",
+  "accVerificationRow": "Verification status",
+  "accEditData": "Edit details",
+  "accLanguage": "Language",
+  "accChangePassword": "Change password",
+  "accBookingNotifications": "Booking notifications",
+  "accNotifOn": "On",
+  "accNotifOff": "Off",
+  "accLogoutTitle": "Sign out?",
+  "accLogoutBody": "You'll need to sign in again to reach your account and bookings.",
+  "accLogoutCancel": "Cancel",
+  "acEditTitle": "Edit details",
+  "acNameLabel": "Full name",
+  "acPhoneLabel": "Phone number",
+  "acPhoneHelperCustomer": "Shown to the worker only after they accept your request.",
+  "acPhoneHelperWorker": "Shown to the customer only after you accept the request.",
+  "acAreaLabel": "Area",
+  "acEmailLabel": "Email",
+  "acEmailHelper": "Email can't be changed here.",
+  "acFixFields": "Please complete the highlighted fields to continue.",
+  "acErrName": "Name is required.",
+  "acErrPhone": "Phone number must be 11 digits.",
+  "acErrArea": "Choose a valid area.",
+  "acSave": "Save changes",
+  "acSaving": "Saving",
+  "acSaved": "Changes saved",
+  "acCurrentPasswordLabel": "Current password",
+  "acNewPasswordLabel": "New password",
+  "acNewPasswordHelper": "At least 8 characters, including a letter and a number.",
+  "acConfirmPasswordLabel": "Confirm new password",
+  "acChangePasswordButton": "Change password",
+  "acChangingPassword": "Changing password",
+  "acPasswordChanged": "Password changed",
+  "acErrCurrentRequired": "Enter your current password.",
+  "acErrCurrentWrong": "The current password is incorrect.",
+  "acErrNewRequired": "Enter a new password.",
+  "acErrNewShort": "The new password is too short: at least 8 characters.",
+  "acErrNewWeak": "The password must include a letter and a number.",
+  "acErrNewSame": "The new password must be different from the current one.",
+  "acErrMismatch": "The passwords don't match.",
+  "lgsSubtitle": "Choose the app language.",
+  "lgsArabicSub": "Default language",
+  "lgsEnglishSub": "International language",
+  "lgsNoteCurrent": "This is the current language.",
+  "lgsNoteToEnglish": "The app's direction and language will change to English.",
+  "lgsNoteToArabic": "The app's direction and language will change to Arabic.",
+  "lgsApply": "Apply",
+  "adCatCountOne": "1 category",
+  "adCatCountTwo": "2 categories",
+  "adCatCountFew": "{n} categories",
+  "@adCatCountFew": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adCatCountMany": "{n} categories",
+  "@adCatCountMany": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adCatActiveOf": "{active} active of {total}",
+  "@adCatActiveOf": {
+    "placeholders": {
+      "active": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "adCatActive": "Active · visible to customers",
+  "adCatInactive": "Inactive · hidden from customers",
+  "adCatToggleLabel": "Activate category {name}",
+  "@adCatToggleLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatEditTooltip": "Edit",
+  "adCatAdd": "Add category",
+  "adCatOffline": "No internet connection. Categories can't be changed right now.",
+  "adCatLoadErrorTitle": "Couldn't load categories",
+  "adCatLoadErrorBody": "Please check your connection and try again.",
+  "adCatSaveFailed": "Couldn't save the change. Please try again.",
+  "adCatSheetAddTitle": "Add category",
+  "adCatSheetEditTitle": "Edit category",
+  "adCatNameLabel": "Category name",
+  "adCatNameHint": "e.g. Curtain installation",
+  "adCatNameHelper": "Shown to customers in search and booking.",
+  "adCatIconLabel": "Icon",
+  "adCatIconLocked": "Icons of base categories are fixed and can't be changed.",
+  "adCatErrName": "Enter a category name.",
+  "adCatErrNameLong": "The name is too long: 30 characters at most.",
+  "adCatErrTaken": "A category with this name already exists.",
+  "adCatErrIcon": "Choose an icon.",
+  "adCatAddButton": "Add",
+  "adCatSaveButton": "Save changes",
+  "adCatSaving": "Saving",
+  "adCatCancel": "Cancel",
+  "adCatDeactivateTitle": "Deactivate “{name}”?",
+  "@adCatDeactivateTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatDeactivateBody": "The category won't appear to customers in search and booking. Existing bookings aren't affected.",
+  "adCatDeactivateConfirm": "Deactivate",
+  "adCatDeactivatedSnack": "“{name}” was deactivated.",
+  "@adCatDeactivatedSnack": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatActivatedSnack": "“{name}” was activated.",
+  "@adCatActivatedSnack": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatUndo": "Undo",
+  "adCatAddedSnack": "“{name}” was added.",
+  "@adCatAddedSnack": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adCatEditedSnack": "Changes saved."
 }

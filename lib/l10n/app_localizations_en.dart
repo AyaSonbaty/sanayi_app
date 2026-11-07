@@ -1929,4 +1929,379 @@ class AppLocalizationsEn extends AppLocalizations {
   String ntfYesterdayAt(String time) {
     return 'Yesterday · $time';
   }
+
+  @override
+  String get rvTitle => 'Rate the worker';
+
+  @override
+  String get rvEditInfo => 'You can edit your review within 7 days.';
+
+  @override
+  String get rvLeftOne => '1 day left.';
+
+  @override
+  String get rvLeftTwo => '2 days left.';
+
+  @override
+  String rvLeftMany(int days) {
+    return '$days days left.';
+  }
+
+  @override
+  String get rvExpiredInfo =>
+      'The 7-day edit window has ended. Your review is saved and view-only.';
+
+  @override
+  String get rvRateLabel => 'Rate the service';
+
+  @override
+  String get rvYourRating => 'Your rating';
+
+  @override
+  String rvOutOf(int n) {
+    return '$n of 5';
+  }
+
+  @override
+  String get rvRatingRequired => 'Please choose a rating.';
+
+  @override
+  String get rvCommentLabel => 'Comment (optional)';
+
+  @override
+  String get rvCommentHint => 'Sharing your experience helps others';
+
+  @override
+  String rvCommentHelper(int max) {
+    return 'Up to $max characters';
+  }
+
+  @override
+  String get rvNote =>
+      'One review per completed booking. You can edit it within 7 days.';
+
+  @override
+  String get rvSend => 'Submit review';
+
+  @override
+  String get rvSending => 'Submitting review';
+
+  @override
+  String get rvSaveEdit => 'Save changes';
+
+  @override
+  String get rvSaving => 'Saving changes';
+
+  @override
+  String get rvEditSaved => 'Your changes were saved';
+
+  @override
+  String get rvSentTitle => 'Review submitted';
+
+  @override
+  String get rvSentBody =>
+      'Thanks for sharing your feedback. You can edit it within 7 days of submitting.';
+
+  @override
+  String get rvBackToBooking => 'Back to booking';
+
+  @override
+  String get rvViewAllBookings => 'View all my bookings';
+
+  @override
+  String get rvUnavailableTitle => 'Review not available';
+
+  @override
+  String get rvUnavailableBody =>
+      'You can rate the worker once the booking is completed.';
+
+  @override
+  String get rvEditButton => 'Edit review';
+
+  @override
+  String get rvErrNotAllowed => 'This booking can\'t be reviewed right now.';
+
+  @override
+  String get rvErrAlreadyExists => 'This booking already has a review.';
+
+  @override
+  String get rvErrEditExpired => 'The edit window for this review has ended.';
+
+  @override
+  String get accVerificationRow => 'Verification status';
+
+  @override
+  String get accEditData => 'Edit details';
+
+  @override
+  String get accLanguage => 'Language';
+
+  @override
+  String get accChangePassword => 'Change password';
+
+  @override
+  String get accBookingNotifications => 'Booking notifications';
+
+  @override
+  String get accNotifOn => 'On';
+
+  @override
+  String get accNotifOff => 'Off';
+
+  @override
+  String get accLogoutTitle => 'Sign out?';
+
+  @override
+  String get accLogoutBody =>
+      'You\'ll need to sign in again to reach your account and bookings.';
+
+  @override
+  String get accLogoutCancel => 'Cancel';
+
+  @override
+  String get acEditTitle => 'Edit details';
+
+  @override
+  String get acNameLabel => 'Full name';
+
+  @override
+  String get acPhoneLabel => 'Phone number';
+
+  @override
+  String get acPhoneHelperCustomer =>
+      'Shown to the worker only after they accept your request.';
+
+  @override
+  String get acPhoneHelperWorker =>
+      'Shown to the customer only after you accept the request.';
+
+  @override
+  String get acAreaLabel => 'Area';
+
+  @override
+  String get acEmailLabel => 'Email';
+
+  @override
+  String get acEmailHelper => 'Email can\'t be changed here.';
+
+  @override
+  String get acFixFields =>
+      'Please complete the highlighted fields to continue.';
+
+  @override
+  String get acErrName => 'Name is required.';
+
+  @override
+  String get acErrPhone => 'Phone number must be 11 digits.';
+
+  @override
+  String get acErrArea => 'Choose a valid area.';
+
+  @override
+  String get acSave => 'Save changes';
+
+  @override
+  String get acSaving => 'Saving';
+
+  @override
+  String get acSaved => 'Changes saved';
+
+  @override
+  String get acCurrentPasswordLabel => 'Current password';
+
+  @override
+  String get acNewPasswordLabel => 'New password';
+
+  @override
+  String get acNewPasswordHelper =>
+      'At least 8 characters, including a letter and a number.';
+
+  @override
+  String get acConfirmPasswordLabel => 'Confirm new password';
+
+  @override
+  String get acChangePasswordButton => 'Change password';
+
+  @override
+  String get acChangingPassword => 'Changing password';
+
+  @override
+  String get acPasswordChanged => 'Password changed';
+
+  @override
+  String get acErrCurrentRequired => 'Enter your current password.';
+
+  @override
+  String get acErrCurrentWrong => 'The current password is incorrect.';
+
+  @override
+  String get acErrNewRequired => 'Enter a new password.';
+
+  @override
+  String get acErrNewShort =>
+      'The new password is too short: at least 8 characters.';
+
+  @override
+  String get acErrNewWeak => 'The password must include a letter and a number.';
+
+  @override
+  String get acErrNewSame =>
+      'The new password must be different from the current one.';
+
+  @override
+  String get acErrMismatch => 'The passwords don\'t match.';
+
+  @override
+  String get lgsSubtitle => 'Choose the app language.';
+
+  @override
+  String get lgsArabicSub => 'Default language';
+
+  @override
+  String get lgsEnglishSub => 'International language';
+
+  @override
+  String get lgsNoteCurrent => 'This is the current language.';
+
+  @override
+  String get lgsNoteToEnglish =>
+      'The app\'s direction and language will change to English.';
+
+  @override
+  String get lgsNoteToArabic =>
+      'The app\'s direction and language will change to Arabic.';
+
+  @override
+  String get lgsApply => 'Apply';
+
+  @override
+  String get adCatCountOne => '1 category';
+
+  @override
+  String get adCatCountTwo => '2 categories';
+
+  @override
+  String adCatCountFew(int n) {
+    return '$n categories';
+  }
+
+  @override
+  String adCatCountMany(int n) {
+    return '$n categories';
+  }
+
+  @override
+  String adCatActiveOf(int active, int total) {
+    return '$active active of $total';
+  }
+
+  @override
+  String get adCatActive => 'Active · visible to customers';
+
+  @override
+  String get adCatInactive => 'Inactive · hidden from customers';
+
+  @override
+  String adCatToggleLabel(String name) {
+    return 'Activate category $name';
+  }
+
+  @override
+  String get adCatEditTooltip => 'Edit';
+
+  @override
+  String get adCatAdd => 'Add category';
+
+  @override
+  String get adCatOffline =>
+      'No internet connection. Categories can\'t be changed right now.';
+
+  @override
+  String get adCatLoadErrorTitle => 'Couldn\'t load categories';
+
+  @override
+  String get adCatLoadErrorBody =>
+      'Please check your connection and try again.';
+
+  @override
+  String get adCatSaveFailed => 'Couldn\'t save the change. Please try again.';
+
+  @override
+  String get adCatSheetAddTitle => 'Add category';
+
+  @override
+  String get adCatSheetEditTitle => 'Edit category';
+
+  @override
+  String get adCatNameLabel => 'Category name';
+
+  @override
+  String get adCatNameHint => 'e.g. Curtain installation';
+
+  @override
+  String get adCatNameHelper => 'Shown to customers in search and booking.';
+
+  @override
+  String get adCatIconLabel => 'Icon';
+
+  @override
+  String get adCatIconLocked =>
+      'Icons of base categories are fixed and can\'t be changed.';
+
+  @override
+  String get adCatErrName => 'Enter a category name.';
+
+  @override
+  String get adCatErrNameLong => 'The name is too long: 30 characters at most.';
+
+  @override
+  String get adCatErrTaken => 'A category with this name already exists.';
+
+  @override
+  String get adCatErrIcon => 'Choose an icon.';
+
+  @override
+  String get adCatAddButton => 'Add';
+
+  @override
+  String get adCatSaveButton => 'Save changes';
+
+  @override
+  String get adCatSaving => 'Saving';
+
+  @override
+  String get adCatCancel => 'Cancel';
+
+  @override
+  String adCatDeactivateTitle(String name) {
+    return 'Deactivate “$name”?';
+  }
+
+  @override
+  String get adCatDeactivateBody =>
+      'The category won\'t appear to customers in search and booking. Existing bookings aren\'t affected.';
+
+  @override
+  String get adCatDeactivateConfirm => 'Deactivate';
+
+  @override
+  String adCatDeactivatedSnack(String name) {
+    return '“$name” was deactivated.';
+  }
+
+  @override
+  String adCatActivatedSnack(String name) {
+    return '“$name” was activated.';
+  }
+
+  @override
+  String get adCatUndo => 'Undo';
+
+  @override
+  String adCatAddedSnack(String name) {
+    return '“$name” was added.';
+  }
+
+  @override
+  String get adCatEditedSnack => 'Changes saved.';
 }

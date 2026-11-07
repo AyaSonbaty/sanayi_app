@@ -1,0 +1,885 @@
+{
+  "@@locale": "ar",
+  "appName": "صنايعي",
+  "splashTagline": "الصنايعية في دمياط في مكان واحد",
+  "languageTitle": "اختيار اللغة",
+  "languageSubtitle": "العربية هي اللغة الافتراضية، ويمكن تغييرها لاحقًا من الإعدادات.",
+  "languageArabicSub": "اللغة الافتراضية",
+  "languageEnglishSub": "الإنجليزية",
+  "continueButton": "متابعة",
+  "welcomeHeadline": "صنايعي موثّق لكل مهمة في دمياط",
+  "welcomeBody": "طلب الخدمة ومتابعة حالة الحجز من مكان واحد، مع صنايعية تمت مراجعتهم.",
+  "createAccount": "إنشاء حساب",
+  "haveAccount": "لدي حساب بالفعل",
+  "categoryPlumbing": "سباكة",
+  "categoryElectrical": "كهرباء",
+  "categoryCarpentry": "نجارة",
+  "categoryPainting": "نقاشة",
+  "passwordRuleLength": "8 أحرف على الأقل",
+  "passwordRuleLetter": "حرف واحد على الأقل",
+  "passwordRuleDigit": "رقم واحد على الأقل",
+  "accountTypeCustomer": "عميل",
+  "accountTypeWorker": "صنايعي",
+  "showPassword": "إظهار كلمة المرور",
+  "hidePassword": "إخفاء كلمة المرور",
+  "retry": "إعادة المحاولة",
+  "sending": "جارٍ الإرسال",
+  "createAccountButton": "إنشاء الحساب",
+  "verifyEmailTitle": "تأكيد البريد الإلكتروني",
+  "accountTypeLabel": "نوع الحساب",
+  "fullNameLabel": "الاسم بالكامل",
+  "fullNameHint": "مثال: أحمد حسن",
+  "fullNameHelper": "الاسم الظاهر في الملف الشخصي",
+  "emailLabel": "البريد الإلكتروني",
+  "emailHint": "name@example.com",
+  "emailHelperRegister": "سنرسل رمز التأكيد إلى هذا البريد",
+  "phoneLabel": "رقم الهاتف",
+  "phoneHint": "01001234567",
+  "phoneHelper": "رقم مصري مكوّن من 11 رقمًا",
+  "passwordLabel": "كلمة المرور",
+  "passwordHelperStrong": "اختيار كلمة مرور قوية",
+  "termsLabel": "أوافق على الشروط والأحكام وسياسة الخصوصية",
+  "errNameRequired": "الاسم مطلوب.",
+  "errNameTooLong": "الاسم طويل جدًا.",
+  "errEmailRequired": "البريد الإلكتروني مطلوب.",
+  "errEmailInvalid": "صيغة البريد الإلكتروني غير صحيحة.",
+  "errEmailTaken": "هذا البريد الإلكتروني مسجّل بالفعل.",
+  "errPhoneInvalid": "رقم الهاتف يجب أن يتكون من 11 رقمًا.",
+  "errPasswordWeak": "كلمة المرور لا تستوفي الشروط.",
+  "errTermsRequired": "الموافقة على الشروط مطلوبة للمتابعة.",
+  "errNetwork": "لا يوجد اتصال بالإنترنت.",
+  "errUnexpected": "حدث خطأ غير متوقع. يمكن المحاولة مرة أخرى بعد لحظات.",
+  "errEmailSendFailed": "تعذّر إرسال البريد. يمكن المحاولة مرة أخرى بعد لحظات.",
+  "verifyHeading": "إدخال رمز التأكيد",
+  "verifyBody": "أرسلنا رمزًا من 6 أرقام إلى",
+  "verifyButton": "تأكيد",
+  "resendCode": "إعادة إرسال الرمز",
+  "sendNewCode": "إرسال رمز جديد",
+  "changeEmail": "تغيير البريد الإلكتروني",
+  "codeSentInfo": "أرسلنا رمزًا إلى بريدك الإلكتروني.",
+  "errOtpExpired": "انتهت صلاحية الرمز. يمكن طلب رمز جديد.",
+  "errOtpTooMany": "استنفدت المحاولات المتاحة. يمكن طلب رمز جديد.",
+  "resendCountdown": "يمكن إعادة إرسال الرمز بعد {time}",
+  "@resendCountdown": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "errOtpInvalid": "الرمز غير صحيح. {count, plural, =1{تبقّت محاولة واحدة.} =2{تبقّت محاولتان.} other{تبقّت {count} محاولات.}}",
+  "@errOtpInvalid": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "loginTitle": "تسجيل الدخول",
+  "loginHeading": "مرحبًا بعودتك",
+  "loginSubtitle": "تسجيل الدخول للوصول إلى الحجوزات والإشعارات.",
+  "loginButton": "تسجيل الدخول",
+  "signingIn": "جارٍ تسجيل الدخول",
+  "forgotPasswordLink": "نسيت كلمة المرور؟",
+  "createNewAccount": "إنشاء حساب جديد",
+  "errPasswordRequired": "كلمة المرور مطلوبة.",
+  "errInvalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+  "errAccountDisabled": "هذا الحساب موقوف حاليًا.",
+  "forgotTitle": "نسيت كلمة المرور",
+  "forgotHeading": "نسيت كلمة المرور؟",
+  "forgotBody": "كتابة البريد الإلكتروني المسجّل لإرسال رمز إعادة التعيين.",
+  "sendCodeButton": "إرسال الرمز",
+  "backToLogin": "العودة إلى تسجيل الدخول",
+  "forgotSentInfo": "إذا كان البريد مسجّلًا لدينا فسيصلك رمز إعادة التعيين خلال دقائق.",
+  "resetTitle": "إعادة التعيين",
+  "resetHeading": "كلمة مرور جديدة",
+  "resetBody": "إدخال الرمز المرسل إلى البريد الإلكتروني، ثم اختيار كلمة مرور جديدة.",
+  "codeLabel": "رمز التحقق",
+  "codeHint": "000000",
+  "codeHelper": "6 أرقام",
+  "newPasswordLabel": "كلمة المرور الجديدة",
+  "confirmPasswordLabel": "تأكيد كلمة المرور",
+  "confirmPasswordHelper": "إعادة كتابة كلمة المرور نفسها",
+  "savePasswordButton": "حفظ كلمة المرور",
+  "errCodeInvalid": "الرمز غير صحيح.",
+  "errPasswordMismatch": "كلمتا المرور غير متطابقتين.",
+  "resetSuccessTitle": "تم تغيير كلمة المرور",
+  "resetSuccessBody": "يمكن الآن تسجيل الدخول بكلمة المرور الجديدة.",
+  "logoutButton": "تسجيل الخروج",
+  "wkRetry": "إعادة المحاولة",
+  "wkOffline": "لا يوجد اتصال بالإنترنت. يرجى التحقق من الاتصال والمحاولة مرة أخرى.",
+  "wkErrFileTooLarge": "حجم الملف يتجاوز 5 ميجابايت. يلزم ملف أصغر.",
+  "wkErrFileType": "الملف غير صالح. الصيغ المسموحة: JPG أو PNG أو PDF.",
+  "wkErrLocked": "الملف قيد المراجعة حاليًا ولا يمكن تعديله.",
+  "wkErrIncomplete": "بيانات الملف غير مكتملة. يرجى استكمالها قبل الإرسال.",
+  "wkErrInvalidState": "حالة الملف تغيّرت. يرجى تحديث الصفحة والمحاولة مرة أخرى.",
+  "wkErrNotFound": "العنصر المطلوب غير موجود.",
+  "relToday": "اليوم",
+  "relYesterday": "أمس",
+  "relTwoDays": "قبل يومين",
+  "relFewDays": "قبل {n} أيام",
+  "@relFewDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "relManyDays": "قبل {n} يومًا",
+  "@relManyDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "wkNavDashboard": "لوحة التحكم",
+  "wkNavRequests": "الطلبات",
+  "wkNavNotifications": "الإشعارات",
+  "wkNavAccount": "حسابي",
+  "accRoleWorker": "صنايعي",
+  "accRoleAdmin": "إدارة",
+  "accRoleCustomer": "عميل",
+  "stubBody": "هذه الشاشة تُبنى في مرحلة لاحقة من المشروع.",
+  "onbTitle": "إنشاء ملف الصنايعي",
+  "onbStepOf": "الخطوة {n} من {total} · {title}",
+  "@onbStepOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "onbStep1Title": "البيانات الأساسية",
+  "onbStep2Title": "التخصصات",
+  "onbStep3Title": "مناطق الخدمة",
+  "onbStep4Title": "وثائق التوثيق",
+  "onbStep5Title": "المراجعة والإرسال",
+  "onbPrev": "السابق",
+  "onbNext": "التالي",
+  "onbStep1Subtitle": "هذه البيانات تظهر للعملاء في صفحتك.",
+  "onbAddPhoto": "إضافة صورة شخصية",
+  "onbNameLabel": "الاسم الظاهر",
+  "onbNameHint": "مثال: محمود الشيمي",
+  "onbNameHelper": "يظهر للعملاء في بطاقتك",
+  "onbBioLabel": "نبذة مختصرة",
+  "onbBioHint": "جملة أو جملتان عن الخبرة",
+  "onbBioHelper": "اختياري: جملة أو جملتان عن الخبرة",
+  "onbYearsLabel": "سنوات الخبرة",
+  "onbYearsHelper": "تظهر في ملفك للعملاء",
+  "onbYearsZero": "أقل من سنة",
+  "onbYearsOne": "سنة",
+  "onbYearsTwo": "سنتان",
+  "onbYearsFew": "{n} سنوات",
+  "@onbYearsFew": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "onbYearsMany": "{n} سنة",
+  "@onbYearsMany": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "onbPhoneLabel": "رقم الهاتف",
+  "onbPhoneHelper": "يظهر للعميل بعد قبول الطلب فقط",
+  "onbPriceLabel": "السعر يبدأ من (ج.م)",
+  "onbPriceHelper": "السعر المعروض «يبدأ من» وقد يختلف بعد المعاينة",
+  "onbErrFixFields": "يلزم استكمال الحقول الموضحة قبل المتابعة.",
+  "onbErrNameRequired": "الاسم مطلوب",
+  "onbErrNameLong": "الاسم يجب ألا يزيد على 100 حرف",
+  "onbErrPhone": "رقم الهاتف يجب أن يكون 11 رقمًا",
+  "onbErrPrice": "يلزم إدخال سعر أكبر من 0",
+  "onbErrPriceMax": "السعر يجب ألا يزيد على 100000 ج.م",
+  "onbCategoriesBody": "يمكن اختيار أكثر من تخصص. تظهر في ملفك وفي نتائج البحث.",
+  "onbCategoriesCounter": "تم اختيار {n} من {total}",
+  "@onbCategoriesCounter": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onbCategoriesError": "يلزم اختيار تخصص واحد على الأقل للمتابعة.",
+  "onbAreasBody": "اختيار المناطق التي يمكن الوصول إليها لتنفيذ الطلبات.",
+  "onbAreasNone": "لم يتم اختيار أي منطقة",
+  "onbAreasOne": "تم اختيار منطقة واحدة",
+  "onbAreasTwo": "تم اختيار منطقتين",
+  "onbAreasFew": "تم اختيار {n} مناطق",
+  "@onbAreasFew": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "onbAreasMany": "تم اختيار {n} منطقة",
+  "@onbAreasMany": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "onbAreasError": "يلزم اختيار منطقة واحدة على الأقل.",
+  "onbDocsBody": "رفع صورة واضحة من البطاقة الشخصية من الوجهين.",
+  "onbDocsPrivacy": "تُستخدم الوثائق للتحقق فقط ولا تظهر للعملاء.",
+  "onbDocsRequired": "يلزم رفع وجهي البطاقة الشخصية للمتابعة.",
+  "onbReviewBody": "مراجعة البيانات قبل الإرسال. يمكن التعديل من أي بطاقة.",
+  "onbReviewBasic": "البيانات الأساسية",
+  "onbReviewDocs": "الوثائق",
+  "onbSummaryName": "{name} · خبرة {years}",
+  "@onbSummaryName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "years": {
+        "type": "String"
+      }
+    }
+  },
+  "onbSummaryPrice": "السعر يبدأ من {price} ج.م",
+  "@onbSummaryPrice": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "onbSummaryPhone": "الهاتف: {phone}",
+  "@onbSummaryPhone": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "onbEdit": "تعديل",
+  "onbReviewInfo": "تتم مراجعة الملف قبل ظهوره للعملاء، وتصل النتيجة في الإشعارات.",
+  "onbConfirm": "أؤكد أن البيانات والوثائق المرفوعة صحيحة",
+  "onbSubmit": "إرسال للمراجعة",
+  "onbSubmitting": "جارٍ الإرسال",
+  "onbSubmitOffline": "لا يوجد اتصال بالإنترنت، تعذّر إرسال الملف.",
+  "dtIdFront": "الوجه الأمامي للبطاقة الشخصية",
+  "dtIdBack": "الوجه الخلفي للبطاقة الشخصية",
+  "dtProof": "شهادة خبرة أو ما يثبت المهنة",
+  "dtIdFrontShort": "البطاقة · الوجه الأمامي",
+  "dtIdBackShort": "البطاقة · الوجه الخلفي",
+  "dtProofShort": "إثبات المهنة",
+  "docRequired": "مطلوب",
+  "docOptional": "اختياري",
+  "docReupload": "يلزم إعادة الرفع",
+  "docUpload": "رفع الملف",
+  "docUploadHint": "بحجم حتى 5 ميجابايت PDF أو PNG أو JPG",
+  "docUploading": "جارٍ الرفع {percent}%",
+  "@docUploading": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "docCancel": "إلغاء",
+  "docUploaded": "تم الرفع",
+  "docAccepted": "مقبولة",
+  "docPreview": "معاينة",
+  "docReplace": "استبدال",
+  "docDelete": "حذف",
+  "docPickAnother": "اختيار ملف آخر",
+  "docMbUnit": "ميجابايت",
+  "docDragHint": "اسحب لتحريك الوثيقة",
+  "docZoomIn": "تكبير",
+  "docZoomOut": "تصغير",
+  "docFit": "ملاءمة الشاشة",
+  "docPdfTitle": "ملفات PDF لا تُعرض هنا",
+  "docPdfBody": "معاينة ملفات PDF غير مدعومة في هذه النسخة. تُعرض الصور فقط.",
+  "docLoadFailedTitle": "تعذّر تحميل الوثيقة",
+  "docLoadFailedBody": "يرجى التحقق من الاتصال والمحاولة مرة أخرى.",
+  "vsChipDraft": "مسودة",
+  "vsChipUnderReview": "قيد المراجعة",
+  "vsChipApproved": "موثّق",
+  "vsChipNeedsCorrection": "يلزم تعديل",
+  "vsChipRejected": "مرفوض",
+  "vsTitle": "حالة التوثيق",
+  "vsUnderReviewTitle": "الملف قيد المراجعة",
+  "vsUnderReviewBody": "تراجع الإدارة البيانات والوثائق قبل ظهور الملف للعملاء. تصل النتيجة في الإشعارات، ويبدأ استقبال الطلبات بعد التوثيق.",
+  "vsApprovedTitle": "تم توثيق الملف",
+  "vsApprovedBody": "أصبح الملف ظاهرًا للعملاء مع شارة «صنايعي موثّق». يمكن الآن استقبال الطلبات.",
+  "vsCorrectionTitle": "يلزم تعديل بعض الوثائق",
+  "vsCorrectionBody": "راجعت الإدارة الملف ويلزم تعديل بسيط قبل التوثيق. التعديل المطلوب موضح أدناه.",
+  "vsRejectedTitle": "لم يتم توثيق الملف",
+  "vsRejectedBody": "تعذّر توثيق الملف هذه المرة، والسبب موضح أدناه. يمكن تقديم طلب جديد بعد معالجة السبب.",
+  "vsSubmittedAt": "تاريخ الإرسال",
+  "vsLastUpdate": "آخر تحديث",
+  "vsDocuments": "الوثائق",
+  "vsDocsIds": "البطاقة الشخصية · الوجهان",
+  "vsDocsIdsProof": "البطاقة الشخصية · الوجهان · شهادة خبرة",
+  "vsReceived": "تم الاستلام",
+  "vsAdminNotes": "ملاحظات الإدارة",
+  "vsRejectionReason": "سبب الرفض",
+  "vsEditDocs": "تعديل الوثائق",
+  "vsNewRequest": "تقديم طلب جديد",
+  "vsGoToDashboard": "الذهاب إلى لوحة التحكم",
+  "vsBackToDashboard": "العودة إلى لوحة التحكم",
+  "rsTitle": "تعديل الوثائق",
+  "rsAcceptedInfo": "الوثائق المقبولة لا تحتاج إلى إعادة رفع.",
+  "rsSubmit": "إعادة الإرسال للمراجعة",
+  "wdGreeting": "مرحبًا، {name}",
+  "@wdGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "wdVerifiedBadge": "صنايعي موثّق",
+  "wdNewRequests": "طلبات جديدة",
+  "wdAcceptedRequests": "طلبات مقبولة",
+  "wdInProgressRequests": "قيد التنفيذ",
+  "wdCompletedRequests": "مكتملة",
+  "wdLimitedBody": "استقبال الطلبات يبدأ بعد توثيق الملف. يمكن الاطلاع على لوحة التحكم.",
+  "wdEmptyTitle": "لا توجد طلبات حاليًا",
+  "wdEmptyBody": "تظهر طلبات العملاء الجديدة هنا بعد توثيق الملف.",
+  "wdEmptyBodyApproved": "تظهر طلبات العملاء الجديدة هنا فور وصولها.",
+  "wdViewStatus": "عرض حالة التوثيق",
+  "adLoginTitle": "دخول الإدارة",
+  "adLoginBody": "هذه الصفحة مخصصة لفريق إدارة صنايعي.",
+  "adLoginEmailLabel": "البريد الإلكتروني",
+  "adLoginEmailHelper": "البريد المسجل لدى الإدارة",
+  "adLoginPasswordLabel": "كلمة المرور",
+  "adLoginPasswordHelper": "كلمة المرور حساسة لحالة الأحرف",
+  "adLoginButton": "دخول",
+  "adLoginFooter": "للاستخدام الداخلي فقط. لا يوجد إنشاء حساب للإدارة.",
+  "adLoginEmailError": "يلزم إدخال بريد إلكتروني صحيح",
+  "adLoginPasswordError": "كلمة المرور مطلوبة",
+  "adLoginInvalid": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+  "adShowPassword": "إظهار كلمة المرور",
+  "adHidePassword": "إخفاء كلمة المرور",
+  "adNavVerification": "التوثيق",
+  "adNavCategories": "التصنيفات",
+  "adDashboardTitle": "لوحة الإدارة",
+  "adStatPending": "طلبات توثيق جديدة",
+  "adStatApproved": "صنايعية موثّقون",
+  "adStatCategories": "تصنيفات نشطة",
+  "adStatBookings": "حجوزات هذا الشهر",
+  "adAwaitingReview": "بانتظار المراجعة",
+  "adViewAll": "عرض الكل",
+  "adEmptyTitle": "لا توجد طلبات توثيق",
+  "adEmptyBody": "لا توجد ملفات بانتظار المراجعة الآن. تظهر الطلبات الجديدة هنا فور إرسالها.",
+  "adRefreshList": "تحديث القائمة",
+  "adManageCategories": "إدارة التصنيفات · {n} تصنيفات",
+  "@adManageCategories": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adQueueEmptyTitle": "لا توجد ملفات بانتظار المراجعة",
+  "adQueueEmptyBody": "تظهر الملفات الجديدة هنا فور إرسالها من الصنايعية.",
+  "adQueueEmptyOther": "لا توجد ملفات في هذه القائمة",
+  "adSearchHint": "البحث باسم الصنايعي",
+  "adChipReviewed": "تمت المراجعة",
+  "adActionFailed": "تعذّر تنفيذ الإجراء. يرجى التحقق من الاتصال والمحاولة مرة أخرى.",
+  "adWhenSubmitted": "أرسل {when}",
+  "@adWhenSubmitted": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "adWhenCorrection": "طلب التعديل {when}",
+  "@adWhenCorrection": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "adWhenApproved": "تم التوثيق {when}",
+  "@adWhenApproved": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "adWhenRejected": "تم الرفض {when}",
+  "@adWhenRejected": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "adReviewTitle": "مراجعة الملف",
+  "adBio": "نبذة",
+  "adDocsCount": "{n} وثائق",
+  "@adDocsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adViewDoc": "عرض",
+  "adDocPending": "بانتظار المراجعة",
+  "adApproveAction": "توثيق الصنايعي",
+  "adCorrectionAction": "طلب تعديل",
+  "adRejectAction": "رفض الملف",
+  "adApproveTitle": "توثيق الملف؟",
+  "adApproveBody": "سيظهر ملف {name} في نتائج البحث، وتصل إليه الطلبات الجديدة.",
+  "@adApproveBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adApprove": "توثيق",
+  "adApprovedViewOnly": "تم توثيق هذا الملف في {date}. هذه الصفحة للعرض فقط.",
+  "@adApprovedViewOnly": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "adReviewedViewOnly": "تمت مراجعة هذا الملف. هذه الصفحة للعرض فقط.",
+  "adBackToQueue": "العودة إلى التوثيق",
+  "adActionDone": "تم تنفيذ الإجراء.",
+  "adAlreadyDecided": "تمت مراجعة هذا الملف بالفعل.",
+  "adCancel": "إلغاء",
+  "adCorrectionTitle": "طلب تعديل الوثائق",
+  "adCorrectionBody": "تصل الملاحظة إلى الصنايعي ليعدّل الوثائق ويعيد الإرسال.",
+  "adCorrectionDocs": "الوثائق المطلوب إعادة رفعها",
+  "adCorrectionDocsError": "يلزم اختيار وثيقة واحدة على الأقل.",
+  "adCorrectionNoteLabel": "ما المطلوب تعديله؟",
+  "adCorrectionNoteHint": "اكتب الملاحظة هنا",
+  "adCorrectionNoteError": "يلزم كتابة ملاحظة للصنايعي.",
+  "adCorrectionSend": "إرسال الطلب",
+  "adRejectTitle": "سبب رفض الملف",
+  "adRejectBody": "يصل السبب إلى الصنايعي ولا يمكن تغييره بعد الإرسال.",
+  "adRejectReason1": "تعذّر مطابقة الاسم مع البطاقة الشخصية",
+  "adRejectReason2": "البطاقة الشخصية غير صالحة أو منتهية",
+  "adRejectReason3": "بيانات الملف غير صحيحة",
+  "adRejectReasonOther": "أخرى",
+  "adRejectChoiceError": "يلزم اختيار سبب للمتابعة.",
+  "adRejectDetailsLabel": "تفاصيل السبب",
+  "adRejectDetailsHint": "اكتب سبب الرفض هنا",
+  "adRejectDetailsError": "يلزم كتابة سبب الرفض.",
+  "adRejectConfirm": "تأكيد الرفض",
+  "beWorkerNotAvailable": "هذا الصنايعي غير متاح حاليًا.",
+  "beInvalidTransition": "تغيّرت حالة الحجز. تم تحديث الصفحة.",
+  "beForbidden": "لا تملك صلاحية تنفيذ هذا الإجراء.",
+  "bkListTitle": "حجوزاتي",
+  "bkTabActive": "نشطة",
+  "bkTabCompleted": "مكتملة",
+  "bkTabClosed": "ملغاة ومرفوضة",
+  "bkEmptyTitle": "لا توجد حجوزات بعد",
+  "bkEmptyBody": "عندما تطلب خدمة من صنايعي ستظهر هنا مع حالتها.",
+  "bkExplore": "استكشف الصنايعية",
+  "bkViewDetails": "عرض التفاصيل",
+  "bkAreaPendingCustomer": "{area} · العنوان الكامل يظهر بعد القبول",
+  "@bkAreaPendingCustomer": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "bkAreaPendingWorker": "{area} · العنوان والهاتف يظهران بعد القبول",
+  "@bkAreaPendingWorker": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "bkAreaDetails": "{area} · العنوان الكامل في التفاصيل",
+  "@bkAreaDetails": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "bkStatusPending": "قيد الانتظار",
+  "bkStatusAccepted": "مقبول",
+  "bkStatusInProgress": "جارٍ التنفيذ",
+  "bkStatusCompleted": "مكتمل",
+  "bkStatusRejected": "مرفوض",
+  "bkStatusCancelled": "ملغي",
+  "bkDatePending": "الموعد المطلوب (غير مؤكد)",
+  "bkDateConfirmed": "الموعد المؤكد",
+  "bkDateStarted": "بدأ التنفيذ",
+  "bkDateDone": "تاريخ التنفيذ",
+  "bkDateRequested": "الموعد المطلوب",
+  "bkDetailTitleCustomer": "تفاصيل الحجز",
+  "bkDetailTitleWorker": "تفاصيل الطلب",
+  "bkMsgPendingC": "بانتظار رد الصنايعي. الموعد المطلوب غير مؤكد حتى يقبل الطلب.",
+  "bkMsgAcceptedC": "تم قبول طلبك. الموعد مؤكد، ورقم هاتف الصنايعي ظاهر أدناه.",
+  "bkMsgInProgressC": "بدأ التنفيذ. لا يمكن إلغاء الحجز الآن، ويمكن الإبلاغ عن مشكلة.",
+  "bkMsgCompletedC": "اكتمل الحجز. يمكن تقييم الصنايعي مرة واحدة.",
+  "bkMsgRejectedC": "رفض الصنايعي الطلب. هذه الصفحة للعرض فقط.",
+  "bkMsgCancelledC": "أُلغي الحجز. هذه الصفحة للعرض فقط.",
+  "bkMsgPendingW": "طلب جديد من العميل. الرد مطلوب لتأكيد الموعد.",
+  "bkMsgAcceptedW": "تم قبول الطلب. بيانات التواصل والعنوان ظاهرة الآن.",
+  "bkMsgInProgressW": "بدأ التنفيذ. يمكن تأكيد إتمام العمل بعد الانتهاء.",
+  "bkMsgCompletedW": "تم إتمام الطلب. هذه الصفحة للعرض فقط.",
+  "bkMsgRejectedW": "رفض الصنايعي الطلب.",
+  "bkMsgCancelledW": "أُلغي الطلب. هذه الصفحة للعرض فقط.",
+  "bkRowWorker": "الصنايعي",
+  "bkRowCustomer": "العميل",
+  "bkRowArea": "المنطقة",
+  "bkRowPrice": "السعر",
+  "bkRowAddress": "العنوان",
+  "bkRowPhoneWorker": "رقم هاتف الصنايعي",
+  "bkRowPhoneCustomer": "الهاتف",
+  "bkPhoneLockedPending": "يظهر بعد قبول الطلب",
+  "bkContactHidden": "بيانات التواصل غير متاحة لهذا الحجز.",
+  "bkWorkerLockNote": "العنوان الكامل ورقم الهاتف يظهران بعد قبول الطلب.",
+  "bkBoxDescription": "وصف المشكلة",
+  "bkBoxCustomerDescription": "وصف العميل",
+  "bkBoxRejectReasonCustomer": "سبب الرفض · الصنايعي",
+  "bkBoxRejectReasonWorker": "سبب الرفض",
+  "bkBoxCancelReason": "سبب الإلغاء · {who}",
+  "@bkBoxCancelReason": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "bkBoxReviewCustomer": "تقييمك",
+  "bkBoxReviewWorker": "تقييم العميل",
+  "bkRoleCustomer": "العميل",
+  "bkRoleWorker": "الصنايعي",
+  "bkTimelineCustomer": "مسار الحجز",
+  "bkTimelineWorker": "مسار الطلب",
+  "bkEvCreatedCustomer": "طلب الحجز",
+  "bkEvCreatedWorker": "تم استلام الطلب",
+  "bkEvAcceptedCustomer": "قبول الطلب",
+  "bkEvAcceptedWorker": "تم قبول الطلب",
+  "bkEvRejectedCustomer": "رفض الطلب",
+  "bkEvRejectedWorker": "تم رفض الطلب",
+  "bkEvCancelledCustomer": "إلغاء الحجز",
+  "bkEvCancelledWorker": "تم إلغاء الطلب",
+  "bkEvStarted": "بدأ التنفيذ",
+  "bkEvCompletedCustomer": "اكتمل الحجز",
+  "bkEvCompletedWorker": "تم إتمام العمل",
+  "bkEvReason": "السبب: {note}",
+  "@bkEvReason": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "bkAcceptRequest": "قبول الطلب",
+  "bkRejectRequest": "رفض الطلب",
+  "bkStartWork": "بدء التنفيذ",
+  "bkCompleteWork": "تأكيد إتمام العمل",
+  "bkCancelRequest": "إلغاء الطلب",
+  "bkCancelRequestWorker": "إلغاء الطلب",
+  "bkCancelBooking": "إلغاء الحجز",
+  "bkReportProblem": "الإبلاغ عن مشكلة",
+  "bkRateWorker": "تقييم الصنايعي",
+  "bkFindAnother": "البحث عن صنايعي آخر",
+  "bkNoCancelNote": "لا يمكن إلغاء الحجز بعد بدء التنفيذ.",
+  "bkWorking": "جارٍ المعالجة",
+  "bkBack": "رجوع",
+  "bkDoneAccepted": "تم قبول الطلب. ظهرت بيانات التواصل والعنوان.",
+  "bkDoneRejected": "تم رفض الطلب.",
+  "bkDoneStarted": "بدأ التنفيذ.",
+  "bkDoneCompleted": "تم تأكيد إتمام العمل.",
+  "bkDoneCancelled": "تم الإلغاء.",
+  "bkCancelPendingTitle": "إلغاء الطلب؟",
+  "bkCancelPendingBody": "سيُبلَّغ الصنايعي بإلغاء طلبك. لا يمكن التراجع عن هذا الإجراء.",
+  "bkCompleteTitle": "تأكيد إتمام العمل؟",
+  "bkCompleteBody": "سيصل إشعار للعميل بإتمام الطلب، ولا يمكن التعديل بعد التأكيد.",
+  "bkCompleteConfirm": "تأكيد الإتمام",
+  "bkCustomerCancelTitle": "سبب الإلغاء",
+  "bkCustomerCancelBody": "اختيار السبب مطلوب لإتمام الإلغاء، وسيظهر للصنايعي.",
+  "bkCustomerCancelReason1": "تغيّر الموعد المناسب",
+  "bkCustomerCancelReason2": "وجدت صنايعي آخر",
+  "bkCustomerCancelReason3": "لم تعد الخدمة مطلوبة",
+  "bkCancelChoiceError": "اختيار السبب مطلوب لإتمام الإلغاء.",
+  "bkCancelConfirm": "تأكيد الإلغاء",
+  "bkWorkerCancelTitle": "سبب إلغاء الطلب",
+  "bkWorkerCancelBody": "سيصل السبب إلى العميل. الإلغاء بعد القبول يتطلب سببًا.",
+  "bkWorkerCancelReason1": "ظرف طارئ",
+  "bkWorkerCancelReason2": "تعذر الوصول إلى العنوان",
+  "bkWorkerCancelReason3": "تغيّر نطاق العمل المطلوب",
+  "bkRejectTitle": "سبب رفض الطلب",
+  "bkRejectBody": "يظهر السبب للعميل. اختيار سبب واحد مطلوب.",
+  "bkRejectReason1": "لا يمكن الوصول إلى هذه المنطقة",
+  "bkRejectReason2": "الموعد المطلوب غير مناسب",
+  "bkRejectReason3": "الخدمة خارج التخصص",
+  "bkRejectChoiceError": "اختيار سبب واحد مطلوب.",
+  "bkRejectConfirm": "تأكيد الرفض",
+  "bkRejectOtherError": "يلزم كتابة السبب للمتابعة.",
+  "bkReasonOther": "سبب آخر",
+  "bkReasonOtherShort": "أخرى",
+  "bkReasonOtherHint": "كتابة السبب هنا",
+  "bkReasonOtherError": "كتابة السبب مطلوبة.",
+  "rpTitle": "الإبلاغ عن مشكلة",
+  "rpInfo": "لا يمكن إلغاء الطلب بعد التنفيذ. يمكن إرسال بلاغ إلى الإدارة.",
+  "rpReasonTitle": "سبب البلاغ",
+  "rpReasonOther": "أخرى",
+  "rpWorkerReason1": "العميل لا يرد",
+  "rpWorkerReason2": "العنوان غير صحيح",
+  "rpWorkerReason3": "الطلب مختلف عن الوصف",
+  "rpCustomerReason1": "الصنايعي لا يرد",
+  "rpCustomerReason2": "العمل مختلف عن المتفق عليه",
+  "rpCustomerReason3": "سلوك غير لائق",
+  "rpChoiceError": "اختر سببًا للمتابعة.",
+  "rpDetailsLabel": "تفاصيل المشكلة",
+  "rpDetailsHelper": "يلزم وصف المشكلة بجملة واحدة على الأقل.",
+  "rpDetailsError": "يلزم وصف المشكلة للمتابعة.",
+  "rpSend": "إرسال البلاغ",
+  "rpSending": "جارٍ إرسال البلاغ",
+  "rpSentSnack": "تم إرسال البلاغ إلى الإدارة.",
+  "rqTitle": "الطلبات",
+  "rqTabNew": "طلبات جديدة",
+  "rqTabAccepted": "مقبولة",
+  "rqTabInProgress": "جارية",
+  "rqTabDone": "مكتملة",
+  "rqEmptyNewTitle": "لا توجد طلبات جديدة",
+  "rqEmptyNewBody": "تظهر طلبات العملاء الجدد هنا فور وصولها.",
+  "rqEmptyAcceptedTitle": "لا توجد طلبات مقبولة",
+  "rqEmptyAcceptedBody": "الطلبات التي تقبلها تظهر هنا حتى تبدأ تنفيذها.",
+  "rqEmptyProgressTitle": "لا توجد طلبات جارية",
+  "rqEmptyProgressBody": "الطلبات التي تبدأ تنفيذها تظهر هنا.",
+  "rqEmptyDoneTitle": "لا توجد طلبات مكتملة",
+  "rqEmptyDoneBody": "الطلبات التي تُتمّها تظهر هنا.",
+  "rqRefreshList": "تحديث القائمة",
+  "cnHome": "الرئيسية",
+  "cnBookings": "حجوزاتي",
+  "cnNotifications": "الإشعارات",
+  "cnAccount": "حسابي",
+  "contactCall": "اتصال",
+  "contactWhatsapp": "واتساب",
+  "contactOpenFailed": "تعذّر فتح التطبيق على هذا الجهاز.",
+  "pagedLoadingMore": "جارٍ تحميل المزيد",
+  "pagedStale": "تعذّر تحديث البيانات. المعروض قد لا يكون محدّثًا.",
+  "custGreeting": "مرحبًا، {name}",
+  "@custGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "custGreetingSub": "ما الخدمة التي تحتاجها اليوم؟",
+  "custSearchHint": "البحث عن صنايعي أو خدمة",
+  "custHomeOffline": "لا يوجد اتصال بالإنترنت. بعض البيانات قد لا تكون محدّثة.",
+  "custActiveBooking": "حجزك النشط",
+  "custCategoriesTitle": "التصنيفات",
+  "custTopRated": "الأعلى تقييمًا",
+  "custShowAll": "عرض الكل",
+  "custVerifiedWorker": "صنايعي موثّق",
+  "custViewProfile": "عرض الملف",
+  "custPriceFrom": "يبدأ من {price} ج.م",
+  "@custPriceFrom": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "custPriceNote": "السعر النهائي يُتفق عليه مباشرة بين الطرفين.",
+  "custNoRatingsYet": "لا توجد تقييمات بعد",
+  "custRatingCount": "({count} تقييم)",
+  "@custRatingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custSearchTitle": "البحث عن صنايعي",
+  "custSearchLabel": "البحث",
+  "custSearchClear": "مسح البحث",
+  "custSearchTooShort": "يلزم حرفان على الأقل للبحث.",
+  "custChipCategory": "التخصص",
+  "custChipArea": "المنطقة",
+  "custChipRating": "أدنى تقييم",
+  "custAllCategories": "كل التخصصات",
+  "custAllAreas": "كل المناطق",
+  "custResultsOne": "صنايعي واحد في دمياط",
+  "custResultsTwo": "صنايعيان في دمياط",
+  "custResultsFew": "{count} صنايعية في دمياط",
+  "@custResultsFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custResultsMany": "{count} صنايعي في دمياط",
+  "@custResultsMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custEmptyTitle": "لا توجد نتائج مطابقة",
+  "custEmptyBody": "يمكن تغيير التخصص أو اختيار منطقة أخرى في دمياط.",
+  "custClearFilters": "مسح الفلاتر",
+  "custFilterTitle": "التصفية والترتيب",
+  "custSortBy": "الترتيب حسب",
+  "custSortRating": "الأعلى تقييمًا",
+  "custSortPrice": "الأقل سعرًا",
+  "custSortName": "الاسم (أ - ي)",
+  "custFilterArea": "المنطقة",
+  "custFilterMinRating": "أدنى تقييم",
+  "custMinRatingAny": "أي تقييم",
+  "custMinRating3": "3 فأكثر",
+  "custMinRating4": "4 فأكثر",
+  "custFilterApply": "تطبيق",
+  "custFilterClear": "مسح الكل",
+  "custProfileTitle": "ملف الصنايعي",
+  "custSectionCategories": "التخصصات",
+  "custSectionAreas": "مناطق الخدمة",
+  "custSectionBio": "نبذة",
+  "custYearsLabel": "سنوات الخبرة",
+  "custYearsNone": "أقل من سنة",
+  "custYearsOne": "سنة واحدة",
+  "custYearsTwo": "سنتان",
+  "custYearsFew": "{count} سنوات",
+  "@custYearsFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custYearsMany": "{count} سنة",
+  "@custYearsMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custLockNote": "رقم الهاتف والعنوان يظهران للطرفين بعد قبول الطلب فقط.",
+  "custReviewsTitle": "التقييمات ({count})",
+  "@custReviewsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custShowAllReviews": "عرض كل التقييمات",
+  "custAllReviewsTitle": "كل التقييمات",
+  "custNoReviewsTitle": "لا توجد تقييمات بعد",
+  "custNoReviewsBody": "تظهر التقييمات هنا بعد إتمام الحجوزات.",
+  "custRequestService": "طلب الخدمة",
+  "nbTitle": "طلب الخدمة",
+  "nbInfo": "هذا طلب وليس حجزًا مؤكدًا. الموعد لا يُعتمد حتى يقبله الصنايعي، والسعر النهائي يتفق عليه مباشرة.",
+  "nbFieldCategory": "التخصص",
+  "nbFieldDate": "التاريخ",
+  "nbDateHelper": "اختيار تاريخ من اليوم فصاعدًا",
+  "nbFieldTime": "الوقت المطلوب",
+  "nbTimeHelper": "الوقت مطلوب وغير مؤكد",
+  "nbFieldArea": "المنطقة",
+  "nbFieldAddress": "العنوان",
+  "nbAddressHelper": "يظهر للصنايعي بعد قبول الطلب فقط",
+  "nbFieldDescription": "وصف المشكلة",
+  "nbDescriptionHint": "وصف المشكلة بالتفصيل",
+  "nbDescriptionHelper": "تفاصيل تفيد الصنايعي في التحضير",
+  "nbToday": "اليوم",
+  "nbTomorrow": "غدًا",
+  "nbPickDateFirst": "اختر التاريخ أولًا.",
+  "nbNoTimesToday": "لا توجد أوقات متاحة اليوم. اختر يومًا آخر.",
+  "nbErrCategory": "اختيار التخصص مطلوب.",
+  "nbErrArea": "اختيار المنطقة مطلوب.",
+  "nbErrDateRequired": "اختيار التاريخ مطلوب.",
+  "nbErrDatePast": "لا يمكن اختيار تاريخ في الماضي.",
+  "nbErrTimeRequired": "اختيار الوقت مطلوب.",
+  "nbErrTimePast": "اختر وقتًا لاحقًا من الآن.",
+  "nbErrAddress": "العنوان مطلوب.",
+  "nbErrDescription": "وصف المشكلة مطلوب.",
+  "nbSummaryTitle": "ملخص الطلب",
+  "nbSend": "إرسال الطلب",
+  "nbSending": "جارٍ إرسال الطلب",
+  "nbSentTitle": "تم إرسال طلبك",
+  "nbSentBody": "بانتظار رد الصنايعي. الموعد المطلوب غير مؤكد حتى يقبل الطلب.",
+  "nbSentNext": "ماذا بعد؟",
+  "nbSentStep1": "يراجع الصنايعي الطلب ويقبله أو يرفضه.",
+  "nbSentStep2": "عند القبول يظهر رقم الهاتف والعنوان للطرفين.",
+  "nbSentStep3": "يُتفق على السعر النهائي والتفاصيل مباشرة.",
+  "nbSentViewBookings": "عرض حجوزاتي",
+  "nbSentBackHome": "العودة إلى الرئيسية",
+  "ntfTitle": "الإشعارات",
+  "ntfMarkAllRead": "تحديد الكل كمقروء",
+  "ntfGroupToday": "اليوم",
+  "ntfGroupYesterday": "أمس",
+  "ntfGroupOlder": "الأقدم",
+  "ntfEmptyTitle": "لا توجد إشعارات",
+  "ntfEmptyBody": "تظهر هنا تحديثات حجوزاتك فور حدوثها.",
+  "ntfNow": "الآن",
+  "ntfMinOne": "منذ دقيقة",
+  "ntfMinTwo": "منذ دقيقتين",
+  "ntfMinFew": "منذ {count} دقائق",
+  "@ntfMinFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfMinMany": "منذ {count} دقيقة",
+  "@ntfMinMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfHourOne": "منذ ساعة",
+  "ntfHourTwo": "منذ ساعتين",
+  "ntfHourFew": "منذ {count} ساعات",
+  "@ntfHourFew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfHourMany": "منذ {count} ساعة",
+  "@ntfHourMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ntfYesterdayAt": "أمس · {time}",
+  "@ntfYesterdayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
+}

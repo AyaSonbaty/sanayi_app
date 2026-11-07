@@ -103,6 +103,13 @@ class _BookingDetailScreenState extends ConsumerState<BookingDetailScreen> {
 
   BookingRepository get _repo => ref.read(bookingRepositoryProvider);
 
+  /// شاشة التقييم (إرسال أو تعديل). لما نرجع بنحمّل الحجز من جديد علشان الزرار والتقييم يتحدّثوا.
+  Future<void> _openReview(BookingDetail d) async {
+    await context.push<bool>(AppRoutes.bookingReview(d.id));
+    if (!mounted) return;
+    await _load();
+  }
+
   // ───────────────────────────────────────────── الإجراءات
 
   Future<void> _accept(BookingDetail d) =>
@@ -491,7 +498,13 @@ class _BookingDetailScreenState extends ConsumerState<BookingDetailScreen> {
           if (d.can(BookingActions.review)) {
             add(BusyButton(
               label: l10n.bkRateWorker,
-              onPressed: () => context.push(AppRoutes.bookingReview(d.id)),
+              onPressed: () => _openReview(d),
+            ));
+          } else if (d.can(BookingActions.editReview)) {
+            add(BusyButton(
+              label: l10n.rvEditButton,
+              style: BusyButtonStyle.outlined,
+              onPressed: () => _openReview(d),
             ));
           }
         case BookingStatus.rejected:

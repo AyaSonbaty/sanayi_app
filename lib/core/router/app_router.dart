@@ -2,6 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../features/account/presentation/change_password_screen.dart';
+import '../../features/account/presentation/edit_profile_screen.dart';
+import '../../features/account/presentation/language_settings_screen.dart';
+import '../../features/admin/presentation/admin_categories_screen.dart';
 import '../../features/admin/presentation/admin_dashboard_screen.dart';
 import '../../features/admin/presentation/admin_file_review_screen.dart';
 import '../../features/admin/presentation/admin_login_screen.dart';
@@ -27,15 +31,14 @@ import '../../features/discovery/presentation/worker_profile_screen.dart';
 import '../../features/discovery/presentation/worker_reviews_screen.dart';
 import '../../features/discovery/presentation/workers_search_screen.dart';
 import '../../features/notifications/presentation/notifications_screen.dart';
+import '../../features/review/presentation/review_screen.dart';
 import '../../features/shared/presentation/account_screen.dart';
-import '../../features/shared/presentation/stub_screen.dart';
 import '../../features/worker/presentation/verification_status_screen.dart';
 import '../../features/worker/presentation/worker_dashboard_screen.dart';
 import '../../features/worker/presentation/worker_onboarding_screen.dart';
 import '../../features/worker/presentation/worker_requests_screen.dart';
 import '../../features/worker/presentation/worker_resubmit_screen.dart';
 import '../../features/worker/presentation/worker_shell.dart';
-import '../l10n_x.dart';
 import '../session/auth_models.dart';
 
 abstract final class AppRoutes {
@@ -90,6 +93,34 @@ abstract final class AppRoutes {
 
   static String adminVerificationOf(String workerId) =>
       '/admin/verification/$workerId';
+
+  // صفحات «حسابي» الفرعية. لكل دور مساره، علشان كل دور يفضل جوه منطقته (شوف _redirect).
+  static const profileEdit = '/profile/edit';
+  static const profileLanguage = '/profile/language';
+  static const profilePassword = '/profile/password';
+  static const workerAccountEdit = '/worker/account/edit';
+  static const workerAccountLanguage = '/worker/account/language';
+  static const workerAccountPassword = '/worker/account/password';
+  static const adminAccountLanguage = '/admin/account/language';
+  static const adminAccountPassword = '/admin/account/password';
+
+  static String accountEdit(UserRole role) => switch (role) {
+        UserRole.worker => workerAccountEdit,
+        UserRole.customer => profileEdit,
+        UserRole.admin => adminAccount,
+      };
+
+  static String accountLanguage(UserRole role) => switch (role) {
+        UserRole.worker => workerAccountLanguage,
+        UserRole.customer => profileLanguage,
+        UserRole.admin => adminAccountLanguage,
+      };
+
+  static String accountPassword(UserRole role) => switch (role) {
+        UserRole.worker => workerAccountPassword,
+        UserRole.customer => profilePassword,
+        UserRole.admin => adminAccountPassword,
+      };
 
   /// الوجهة بعد تسجيل الدخول حسب الدور.
   static String homeFor(UserRole role) => switch (role) {
@@ -256,11 +287,20 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: '/bookings/:bookingId/review',
-        // تقييم الصنايعي بيتبني في المرحلة 4.
-        builder: (context, state) => StubScreen(
-          title: context.l10n.bkRateWorker,
-          icon: Icons.star_outline_rounded,
-        ),
+        builder: (context, state) =>
+            ReviewScreen(bookingId: state.pathParameters['bookingId']!),
+      ),
+      GoRoute(
+        path: AppRoutes.profileEdit,
+        builder: (context, state) => const EditProfileScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.profileLanguage,
+        builder: (context, state) => const LanguageSettingsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.profilePassword,
+        builder: (context, state) => const ChangePasswordScreen(),
       ),
 
       // ───── العميل: الشريط السفلي ─────
@@ -318,6 +358,18 @@ final routerProvider = Provider<GoRouter>((ref) {
           forWorker: true,
         ),
       ),
+      GoRoute(
+        path: AppRoutes.workerAccountEdit,
+        builder: (context, state) => const EditProfileScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.workerAccountLanguage,
+        builder: (context, state) => const LanguageSettingsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.workerAccountPassword,
+        builder: (context, state) => const ChangePasswordScreen(),
+      ),
       ShellRoute(
         builder: (context, state, child) =>
             WorkerShell(location: state.uri.path, child: child),
@@ -354,6 +406,14 @@ final routerProvider = Provider<GoRouter>((ref) {
           workerId: state.pathParameters['workerId']!,
         ),
       ),
+      GoRoute(
+        path: AppRoutes.adminAccountLanguage,
+        builder: (context, state) => const LanguageSettingsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.adminAccountPassword,
+        builder: (context, state) => const ChangePasswordScreen(),
+      ),
       ShellRoute(
         builder: (context, state, child) =>
             AdminShell(location: state.uri.path, child: child),
@@ -370,10 +430,7 @@ final routerProvider = Provider<GoRouter>((ref) {
           ),
           GoRoute(
             path: AppRoutes.adminCategories,
-            builder: (context, state) => StubScreen(
-              title: context.l10n.adNavCategories,
-              icon: Icons.category_outlined,
-            ),
+            builder: (context, state) => const AdminCategoriesScreen(),
           ),
           GoRoute(
             path: AppRoutes.adminAccount,
