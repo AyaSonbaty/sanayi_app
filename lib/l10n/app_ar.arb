@@ -157,7 +157,7 @@
     }
   },
   "onbStep1Title": "البيانات الأساسية",
-  "onbStep2Title": "التخصصات",
+  "onbStep2Title": "التخصص",
   "onbStep3Title": "مناطق الخدمة",
   "onbStep4Title": "وثائق التوثيق",
   "onbStep5Title": "المراجعة والإرسال",
@@ -202,19 +202,8 @@
   "onbErrPhone": "رقم الهاتف يجب أن يكون 11 رقمًا",
   "onbErrPrice": "يلزم إدخال سعر أكبر من 0",
   "onbErrPriceMax": "السعر يجب ألا يزيد على 100000 ج.م",
-  "onbCategoriesBody": "يمكن اختيار أكثر من تخصص. تظهر في ملفك وفي نتائج البحث.",
-  "onbCategoriesCounter": "تم اختيار {n} من {total}",
-  "@onbCategoriesCounter": {
-    "placeholders": {
-      "n": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "onbCategoriesError": "يلزم اختيار تخصص واحد على الأقل للمتابعة.",
+  "onbCategoriesBody": "اختر التخصص الذي تعمل فيه. يظهر في ملفك وفي نتائج البحث.",
+  "onbCategoriesError": "يلزم اختيار تخصص للمتابعة.",
   "onbAreasBody": "اختيار المناطق التي يمكن الوصول إليها لتنفيذ الطلبات.",
   "onbAreasNone": "لم يتم اختيار أي منطقة",
   "onbAreasOne": "تم اختيار منطقة واحدة",
@@ -936,9 +925,6 @@
   "accEditData": "تعديل البيانات",
   "accLanguage": "اللغة",
   "accChangePassword": "تغيير كلمة المرور",
-  "accBookingNotifications": "إشعارات الحجوزات",
-  "accNotifOn": "مفعّل",
-  "accNotifOff": "متوقف",
   "accLogoutTitle": "تسجيل الخروج؟",
   "accLogoutBody": "سنحتاج إلى تسجيل الدخول مرة أخرى للوصول إلى حسابك وحجوزاتك.",
   "accLogoutCancel": "إلغاء",
@@ -1073,5 +1059,87 @@
       }
     }
   },
-  "adCatEditedSnack": "تم حفظ التعديل."
+  "adCatEditedSnack": "تم حفظ التعديل.",
+  "errTooManyRequests": "محاولات كثيرة في وقت قصير. يرجى الانتظار دقيقة ثم المحاولة مرة أخرى.",
+  "loginStaffLink": "دخول فريق الإدارة",
+  "adLoginBackToLogin": "الرجوع إلى تسجيل الدخول",
+  "termsReadLink": "قراءة الشروط وسياسة الخصوصية",
+  "legalTitle": "الشروط والخصوصية",
+  "legalTabTerms": "الشروط",
+  "legalTabPrivacy": "الخصوصية",
+  "accTermsRow": "الشروط والخصوصية",
+  "accDeleteRow": "حذف الحساب",
+  "accEditWorkProfile": "تعديل ملف العمل",
+  "wpEditTitle": "تعديل ملف العمل",
+  "wpEditSubtitle": "تظهر التعديلات للعملاء فور الحفظ. الصورة والوثائق لا تتغير من هنا.",
+  "wpSaved": "تم حفظ التعديلات",
+  "dlTitle": "حذف الحساب",
+  "dlHeading": "حذف الحساب نهائي",
+  "dlIntro": "لا يمكن التراجع عن الحذف. ستُغلق جلساتك على كل الأجهزة ولن تتمكن من استعادة الحساب.",
+  "dlErasedTitle": "ما الذي سيُمسح",
+  "dlErasedIdentity": "الاسم والبريد الإلكتروني ورقم الهاتف والمنطقة",
+  "dlErasedWorkerFiles": "صورتك ووثائقك وبيانات ملف العمل، ويختفي ملفك من البحث",
+  "dlErasedAddresses": "عنوان حجوزاتك القديمة",
+  "dlErasedNotifications": "الإشعارات ورموز التأكيد",
+  "dlErasedSessions": "جلسات الدخول على كل الأجهزة",
+  "dlKeptTitle": "ما الذي سيبقى",
+  "dlKeptHistory": "سجل الحجوزات والتقييمات القديمة يظل ظاهرًا للطرف الآخر باسم «حساب محذوف» دون أي بيانات تعريفية",
+  "dlKeptEmailFree": "يصبح بريدك الإلكتروني متاحًا للتسجيل من جديد",
+  "dlPasswordLabel": "كلمة المرور",
+  "dlPasswordHelper": "نطلبها للتأكد من أنك صاحب الحساب",
+  "dlErrPasswordRequired": "كلمة المرور مطلوبة",
+  "dlErrPasswordWrong": "كلمة المرور غير صحيحة",
+  "dlPrivacyLink": "كيف نتعامل مع بياناتك: سياسة الخصوصية",
+  "dlButton": "حذف حسابي نهائيًا",
+  "dlButtonBusy": "جارٍ الحذف",
+  "dlConfirmTitle": "حذف الحساب نهائيًا؟",
+  "dlConfirmBody": "لن تتمكن من استعادة الحساب بعد الحذف.",
+  "dlConfirmAction": "حذف الحساب",
+  "dlDoneSnack": "تم حذف حسابك",
+  "dlActiveBookings": "لا يمكن حذف الحساب لوجود حجز جارٍ (جديد أو مقبول أو قيد التنفيذ). يلزم إنهاؤه أو إلغاؤه أولًا.",
+  "dlViewBookings": "عرض الحجوزات",
+  "adReportsRow": "البلاغات",
+  "adReportsTitle": "البلاغات",
+  "adReportsEmptyTitle": "لا توجد بلاغات",
+  "adReportsEmptyBody": "تظهر هنا البلاغات التي يرسلها العملاء والصنايعية من الحجوزات الجارية.",
+  "adReportFrom": "مقدّم البلاغ",
+  "adReportAbout": "المُبلَّغ عنه",
+  "adReportMessage": "نص البلاغ",
+  "adReportBooking": "الطلب",
+  "adReportSuspended": "الحساب موقوف",
+  "adReportDeleted": "الحساب محذوف",
+  "adSuspendAction": "إيقاف الحساب",
+  "adSuspendTitle": "إيقاف الحساب؟",
+  "adSuspendBody": "لن يتمكن {name} من تسجيل الدخول أو استخدام التطبيق، وسيختفي من نتائج البحث إن كان صنايعيًا. يمكنك إعادة التفعيل في أي وقت.",
+  "@adSuspendBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adSuspendConfirm": "إيقاف الحساب",
+  "adSuspendDone": "تم إيقاف الحساب",
+  "adReactivateAction": "إعادة تفعيل الحساب",
+  "adReactivateTitle": "إعادة تفعيل الحساب؟",
+  "adReactivateBody": "سيتمكن {name} من تسجيل الدخول واستخدام التطبيق من جديد.",
+  "@adReactivateBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adReactivateConfirm": "إعادة التفعيل",
+  "adReactivateDone": "تمت إعادة تفعيل الحساب",
+  "nbPhotosTitle": "صور المشكلة (اختياري)",
+  "nbPhotosHelper": "حتى 3 صور بصيغة JPG أو PNG، وحجم الصورة حتى 5 ميجابايت. تساعد الصنايعي على فهم المشكلة والتحضير لها.",
+  "nbPhotosAdd": "إضافة صورة",
+  "nbPhotosRemove": "حذف",
+  "nbPhotoErrType": "الصورة غير صالحة. الصيغ المسموحة: JPG أو PNG.",
+  "nbSendingPhotos": "جارٍ رفع الصور",
+  "nbSentPhotosFailed": "تم إرسال طلبك، لكن تعذّر رفع بعض الصور. يمكنك وصف المشكلة للصنايعي عند التواصل معه بعد القبول.",
+  "bkBoxPhotos": "صور المشكلة",
+  "bkPhotoLoadFailed": "تعذّر تحميل الصورة. اضغط لإعادة المحاولة.",
+  "dlErasedPhotos": "صور المشكلة التي أرفقتها بطلباتك"
 }

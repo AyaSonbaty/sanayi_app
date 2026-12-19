@@ -290,6 +290,13 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
             if (_submitted) _errors = _validate();
           }),
         ),
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: TextButton(
+            onPressed: _loading ? null : () => context.push(AppRoutes.terms),
+            child: Text(l10n.termsReadLink),
+          ),
+        ),
         gap,
         LoadingButton(
           label: l10n.createAccountButton,

@@ -8,16 +8,17 @@ import '../../../core/session/auth_models.dart';
 import '../../../core/theme/app_tokens.dart';
 import '../../../shared/widgets/verification_chip.dart';
 import '../../../shared/widgets/wk_widgets.dart';
-import '../../account/application/account_providers.dart';
 import '../../auth/application/session_provider.dart';
 import '../../auth/data/auth_repository.dart';
 import '../../booking/presentation/booking_sheets.dart';
 import '../../catalog/data/catalog_repository.dart';
 import '../../worker/application/worker_providers.dart';
+import '../../worker/domain/worker_models.dart' show VerificationStatus;
 
 /// «حسابي» للأدوار التلاتة. نفس الشاشة بصفوف مختلفة حسب الدور:
-/// العميل: تعديل البيانات واللغة وكلمة المرور والإشعارات. الصنايعي: + حالة التوثيق.
-/// الأدمن: اللغة وكلمة المرور بس. وتسجيل الخروج بتأكيد.
+/// العميل: تعديل البيانات واللغة وكلمة المرور والإشعارات. الصنايعي: + حالة التوثيق،
+/// و«تعديل ملف العمل» بعد الموافقة. الأدمن: اللغة وكلمة المرور بس.
+/// الكل: الشروط والخصوصية وتسجيل الخروج بتأكيد. العميل والصنايعي: حذف الحساب.
 class AccountScreen extends ConsumerWidget {
   const AccountScreen({super.key});
 
@@ -40,7 +41,6 @@ class AccountScreen extends ConsumerWidget {
 
     final worker = isWorker ? ref.watch(workerProfileProvider).data : null;
     final catalog = isWorker ? ref.watch(catalogProvider).data : null;
-    final notificationsOn = ref.watch(bookingNotificationsProvider);
 
     // «سباكة، كهرباء · دمياط الجديدة» تحت اسم الصنايعي.
     String? workerLine;
@@ -134,6 +134,12 @@ class AccountScreen extends ConsumerWidget {
                   title: l10n.accEditData,
                   onTap: () => context.push(AppRoutes.accountEdit(role)),
                 ),
+              if (isWorker && worker?.status == VerificationStatus.approved)
+                _NavTile(
+                  icon: Icons.handyman_outlined,
+                  title: l10n.accEditWorkProfile,
+                  onTap: () => context.push(AppRoutes.workerProfileEdit),
+                ),
               _NavTile(
                 icon: Icons.language_rounded,
                 title: l10n.accLanguage,
@@ -145,18 +151,11 @@ class AccountScreen extends ConsumerWidget {
                 title: l10n.accChangePassword,
                 onTap: () => context.push(AppRoutes.accountPassword(role)),
               ),
-              if (!isAdmin)
-                SwitchListTile(
-                  secondary: const Icon(Icons.notifications_none_rounded),
-                  title: Text(l10n.accBookingNotifications),
-                  subtitle: Text(
-                    notificationsOn ? l10n.accNotifOn : l10n.accNotifOff,
-                  ),
-                  value: notificationsOn,
-                  onChanged: (value) => ref
-                      .read(bookingNotificationsProvider.notifier)
-                      .setEnabled(value),
-                ),
+              _NavTile(
+                icon: Icons.description_outlined,
+                title: l10n.accTermsRow,
+                onTap: () => context.push(AppRoutes.terms),
+              ),
             ],
           ),
           const SizedBox(height: AppSpacing.s2),
@@ -170,6 +169,16 @@ class AccountScreen extends ConsumerWidget {
                 ),
                 onTap: () => _logout(context, ref),
               ),
+              if (!isAdmin)
+                ListTile(
+                  leading: Icon(Icons.delete_forever_outlined, color: scheme.error),
+                  title: Text(
+                    l10n.accDeleteRow,
+                    style:
+                        theme.textTheme.bodyLarge?.copyWith(color: scheme.error),
+                  ),
+                  onTap: () => context.push(AppRoutes.accountDelete(role)),
+                ),
             ],
           ),
         ],

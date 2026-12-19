@@ -229,6 +229,32 @@ class BookingReview {
   final int editDaysLeft;
 }
 
+/// صورة مشكلة مرفقة بطلب الخدمة. البايتات بتتحمّل بالتوكن من
+/// GET /bookings/{id}/photos/{photoId} (مفيش روابط عامة للملفات).
+class BookingPhoto {
+  const BookingPhoto({
+    required this.id,
+    required this.name,
+    required this.contentType,
+    required this.sizeBytes,
+  });
+
+  factory BookingPhoto.fromJson(Map<String, dynamic> json) => BookingPhoto(
+        id: _text(json['id']),
+        name: _text(json['name']),
+        contentType: _text(json['contentType']),
+        sizeBytes: _int(json['sizeBytes']),
+      );
+
+  final String id;
+  final String name;
+  final String contentType;
+  final int sizeBytes;
+
+  /// نوع الصورة للعرض في العارض ("PNG" أو "JPG").
+  String get formatLabel => contentType.toLowerCase().contains('png') ? 'PNG' : 'JPG';
+}
+
 /// تفاصيل الحجز كاملة (GET /bookings/{id}) ومعاها المسار الزمني والإجراءات المسموحة.
 class BookingDetail {
   const BookingDetail({
@@ -257,6 +283,7 @@ class BookingDetail {
     required this.actions,
     required this.events,
     required this.review,
+    required this.photos,
   });
 
   factory BookingDetail.fromJson(Map<String, dynamic> json) => BookingDetail(
@@ -293,6 +320,9 @@ class BookingDetail {
         review: json['review'] == null
             ? null
             : BookingReview.fromJson(json['review'] as Map<String, dynamic>),
+        photos: (json['photos'] as List<dynamic>? ?? [])
+            .map((e) => BookingPhoto.fromJson(e as Map<String, dynamic>))
+            .toList(),
       );
 
   final String id;
@@ -322,6 +352,9 @@ class BookingDetail {
   final List<String> actions;
   final List<BookingEvent> events;
   final BookingReview? review;
+
+  /// صور المشكلة اللي العميل رفقها (فاضية لو مفيش).
+  final List<BookingPhoto> photos;
 
   bool get viewerIsWorker => viewerRole == 'Worker';
 

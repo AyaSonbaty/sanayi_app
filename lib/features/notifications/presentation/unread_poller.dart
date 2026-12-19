@@ -5,7 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../application/notification_providers.dart';
 
-/// بيحدّث عدّاد الإشعارات غير المقروءة كل 60 ثانية طول ما التطبيق ظاهر،
+/// بيحدّث عدّاد الإشعارات غير المقروءة كل 15 ثانية طول ما التطبيق ظاهر،
 /// ومرة كمان أول ما التطبيق يرجع من الخلفية. بيلفّ الشريط السفلي للعميل والصنايعي.
 class UnreadPoller extends ConsumerStatefulWidget {
   const UnreadPoller({super.key, required this.child});
@@ -18,7 +18,7 @@ class UnreadPoller extends ConsumerStatefulWidget {
 
 class _UnreadPollerState extends ConsumerState<UnreadPoller>
     with WidgetsBindingObserver {
-  static const _interval = Duration(seconds: 60);
+  static const _interval = Duration(seconds: 15);
 
   Timer? _timer;
 

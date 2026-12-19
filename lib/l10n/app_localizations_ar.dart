@@ -387,7 +387,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get onbStep1Title => 'البيانات الأساسية';
 
   @override
-  String get onbStep2Title => 'التخصصات';
+  String get onbStep2Title => 'التخصص';
 
   @override
   String get onbStep3Title => 'مناطق الخدمة';
@@ -485,15 +485,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get onbCategoriesBody =>
-      'يمكن اختيار أكثر من تخصص. تظهر في ملفك وفي نتائج البحث.';
+      'اختر التخصص الذي تعمل فيه. يظهر في ملفك وفي نتائج البحث.';
 
   @override
-  String onbCategoriesCounter(int n, int total) {
-    return 'تم اختيار $n من $total';
-  }
-
-  @override
-  String get onbCategoriesError => 'يلزم اختيار تخصص واحد على الأقل للمتابعة.';
+  String get onbCategoriesError => 'يلزم اختيار تخصص للمتابعة.';
 
   @override
   String get onbAreasBody =>
@@ -2003,15 +1998,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get accChangePassword => 'تغيير كلمة المرور';
 
   @override
-  String get accBookingNotifications => 'إشعارات الحجوزات';
-
-  @override
-  String get accNotifOn => 'مفعّل';
-
-  @override
-  String get accNotifOff => 'متوقف';
-
-  @override
   String get accLogoutTitle => 'تسجيل الخروج؟';
 
   @override
@@ -2258,4 +2244,222 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get adCatEditedSnack => 'تم حفظ التعديل.';
+
+  @override
+  String get errTooManyRequests =>
+      'محاولات كثيرة في وقت قصير. يرجى الانتظار دقيقة ثم المحاولة مرة أخرى.';
+
+  @override
+  String get loginStaffLink => 'دخول فريق الإدارة';
+
+  @override
+  String get adLoginBackToLogin => 'الرجوع إلى تسجيل الدخول';
+
+  @override
+  String get termsReadLink => 'قراءة الشروط وسياسة الخصوصية';
+
+  @override
+  String get legalTitle => 'الشروط والخصوصية';
+
+  @override
+  String get legalTabTerms => 'الشروط';
+
+  @override
+  String get legalTabPrivacy => 'الخصوصية';
+
+  @override
+  String get accTermsRow => 'الشروط والخصوصية';
+
+  @override
+  String get accDeleteRow => 'حذف الحساب';
+
+  @override
+  String get accEditWorkProfile => 'تعديل ملف العمل';
+
+  @override
+  String get wpEditTitle => 'تعديل ملف العمل';
+
+  @override
+  String get wpEditSubtitle =>
+      'تظهر التعديلات للعملاء فور الحفظ. الصورة والوثائق لا تتغير من هنا.';
+
+  @override
+  String get wpSaved => 'تم حفظ التعديلات';
+
+  @override
+  String get dlTitle => 'حذف الحساب';
+
+  @override
+  String get dlHeading => 'حذف الحساب نهائي';
+
+  @override
+  String get dlIntro =>
+      'لا يمكن التراجع عن الحذف. ستُغلق جلساتك على كل الأجهزة ولن تتمكن من استعادة الحساب.';
+
+  @override
+  String get dlErasedTitle => 'ما الذي سيُمسح';
+
+  @override
+  String get dlErasedIdentity =>
+      'الاسم والبريد الإلكتروني ورقم الهاتف والمنطقة';
+
+  @override
+  String get dlErasedWorkerFiles =>
+      'صورتك ووثائقك وبيانات ملف العمل، ويختفي ملفك من البحث';
+
+  @override
+  String get dlErasedAddresses => 'عنوان حجوزاتك القديمة';
+
+  @override
+  String get dlErasedNotifications => 'الإشعارات ورموز التأكيد';
+
+  @override
+  String get dlErasedSessions => 'جلسات الدخول على كل الأجهزة';
+
+  @override
+  String get dlKeptTitle => 'ما الذي سيبقى';
+
+  @override
+  String get dlKeptHistory =>
+      'سجل الحجوزات والتقييمات القديمة يظل ظاهرًا للطرف الآخر باسم «حساب محذوف» دون أي بيانات تعريفية';
+
+  @override
+  String get dlKeptEmailFree => 'يصبح بريدك الإلكتروني متاحًا للتسجيل من جديد';
+
+  @override
+  String get dlPasswordLabel => 'كلمة المرور';
+
+  @override
+  String get dlPasswordHelper => 'نطلبها للتأكد من أنك صاحب الحساب';
+
+  @override
+  String get dlErrPasswordRequired => 'كلمة المرور مطلوبة';
+
+  @override
+  String get dlErrPasswordWrong => 'كلمة المرور غير صحيحة';
+
+  @override
+  String get dlPrivacyLink => 'كيف نتعامل مع بياناتك: سياسة الخصوصية';
+
+  @override
+  String get dlButton => 'حذف حسابي نهائيًا';
+
+  @override
+  String get dlButtonBusy => 'جارٍ الحذف';
+
+  @override
+  String get dlConfirmTitle => 'حذف الحساب نهائيًا؟';
+
+  @override
+  String get dlConfirmBody => 'لن تتمكن من استعادة الحساب بعد الحذف.';
+
+  @override
+  String get dlConfirmAction => 'حذف الحساب';
+
+  @override
+  String get dlDoneSnack => 'تم حذف حسابك';
+
+  @override
+  String get dlActiveBookings =>
+      'لا يمكن حذف الحساب لوجود حجز جارٍ (جديد أو مقبول أو قيد التنفيذ). يلزم إنهاؤه أو إلغاؤه أولًا.';
+
+  @override
+  String get dlViewBookings => 'عرض الحجوزات';
+
+  @override
+  String get adReportsRow => 'البلاغات';
+
+  @override
+  String get adReportsTitle => 'البلاغات';
+
+  @override
+  String get adReportsEmptyTitle => 'لا توجد بلاغات';
+
+  @override
+  String get adReportsEmptyBody =>
+      'تظهر هنا البلاغات التي يرسلها العملاء والصنايعية من الحجوزات الجارية.';
+
+  @override
+  String get adReportFrom => 'مقدّم البلاغ';
+
+  @override
+  String get adReportAbout => 'المُبلَّغ عنه';
+
+  @override
+  String get adReportMessage => 'نص البلاغ';
+
+  @override
+  String get adReportBooking => 'الطلب';
+
+  @override
+  String get adReportSuspended => 'الحساب موقوف';
+
+  @override
+  String get adReportDeleted => 'الحساب محذوف';
+
+  @override
+  String get adSuspendAction => 'إيقاف الحساب';
+
+  @override
+  String get adSuspendTitle => 'إيقاف الحساب؟';
+
+  @override
+  String adSuspendBody(String name) {
+    return 'لن يتمكن $name من تسجيل الدخول أو استخدام التطبيق، وسيختفي من نتائج البحث إن كان صنايعيًا. يمكنك إعادة التفعيل في أي وقت.';
+  }
+
+  @override
+  String get adSuspendConfirm => 'إيقاف الحساب';
+
+  @override
+  String get adSuspendDone => 'تم إيقاف الحساب';
+
+  @override
+  String get adReactivateAction => 'إعادة تفعيل الحساب';
+
+  @override
+  String get adReactivateTitle => 'إعادة تفعيل الحساب؟';
+
+  @override
+  String adReactivateBody(String name) {
+    return 'سيتمكن $name من تسجيل الدخول واستخدام التطبيق من جديد.';
+  }
+
+  @override
+  String get adReactivateConfirm => 'إعادة التفعيل';
+
+  @override
+  String get adReactivateDone => 'تمت إعادة تفعيل الحساب';
+
+  @override
+  String get nbPhotosTitle => 'صور المشكلة (اختياري)';
+
+  @override
+  String get nbPhotosHelper =>
+      'حتى 3 صور بصيغة JPG أو PNG، وحجم الصورة حتى 5 ميجابايت. تساعد الصنايعي على فهم المشكلة والتحضير لها.';
+
+  @override
+  String get nbPhotosAdd => 'إضافة صورة';
+
+  @override
+  String get nbPhotosRemove => 'حذف';
+
+  @override
+  String get nbPhotoErrType => 'الصورة غير صالحة. الصيغ المسموحة: JPG أو PNG.';
+
+  @override
+  String get nbSendingPhotos => 'جارٍ رفع الصور';
+
+  @override
+  String get nbSentPhotosFailed =>
+      'تم إرسال طلبك، لكن تعذّر رفع بعض الصور. يمكنك وصف المشكلة للصنايعي عند التواصل معه بعد القبول.';
+
+  @override
+  String get bkBoxPhotos => 'صور المشكلة';
+
+  @override
+  String get bkPhotoLoadFailed => 'تعذّر تحميل الصورة. اضغط لإعادة المحاولة.';
+
+  @override
+  String get dlErasedPhotos => 'صور المشكلة التي أرفقتها بطلباتك';
 }

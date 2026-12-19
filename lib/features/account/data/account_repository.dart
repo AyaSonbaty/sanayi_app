@@ -58,6 +58,14 @@ class AccountRepository {
     });
     await _session.save(AuthSession.fromJson(json));
   }
+
+  /// حذف الحساب نهائيًا (POST /me/delete-account بكلمة المرور). السيرفر بيقفل كل الجلسات،
+  /// فلو الطلب نجح بنمسح الجلسة من الجهاز والراوتر بيرجّعنا لشاشة الدخول.
+  /// الأخطاء: password في الحقول (incorrect)، أو 409 account_has_active_bookings.
+  Future<void> deleteAccount({required String password}) async {
+    await _api.postNoContent('/me/delete-account', data: {'password': password});
+    await _session.clear();
+  }
 }
 
 final accountRepositoryProvider = Provider<AccountRepository>(

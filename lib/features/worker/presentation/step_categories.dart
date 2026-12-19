@@ -16,7 +16,7 @@ import '../data/worker_repository.dart';
 import '../domain/worker_models.dart';
 import 'onboarding_scaffold.dart';
 
-/// الخطوة 2: اختيار تخصص أو أكتر.
+/// الخطوة 2: اختيار تخصص واحد.
 class StepCategories extends ConsumerStatefulWidget {
   const StepCategories({super.key, required this.profile});
 
@@ -27,22 +27,26 @@ class StepCategories extends ConsumerStatefulWidget {
 }
 
 class _StepCategoriesState extends ConsumerState<StepCategories> {
-  late final Set<String> _selected = widget.profile.categoryIds.toSet();
+  /// التخصص المختار. لو الصنايعي عنده أكتر من تخصص محفوظ من قبل (بيانات تجريبية قديمة)
+  /// بنبدأ بأول واحد، والحفظ بيخلّيه تخصص واحد.
+  late String? _selectedId = widget.profile.categoryIds.isEmpty
+      ? null
+      : widget.profile.categoryIds.first;
   bool _showEmptyError = false;
   bool _saving = false;
   ApiException? _apiError;
 
-  void _toggle(String id) {
+  void _select(String id) {
     setState(() {
-      if (!_selected.remove(id)) _selected.add(id);
+      _selectedId = id;
       _showEmptyError = false;
     });
   }
 
   Future<void> _next(Catalog catalog) async {
-    // نبعت بس التصنيفات الفعّالة (ممكن تصنيف اتعطّل بعد ما اتختار).
-    final ids = _selected.where((id) => catalog.categoryById(id) != null).toList();
-    if (ids.isEmpty) {
+    // نبعت التصنيف لو لسه فعّال (ممكن يكون اتعطّل بعد ما اتختار).
+    final id = _selectedId;
+    if (id == null || catalog.categoryById(id) == null) {
       setState(() => _showEmptyError = true);
       return;
     }
@@ -52,7 +56,7 @@ class _StepCategoriesState extends ConsumerState<StepCategories> {
       _apiError = null;
     });
     try {
-      final saved = await ref.read(workerRepositoryProvider).setCategories(ids);
+      final saved = await ref.read(workerRepositoryProvider).setCategories([id]);
       ref.read(workerProfileProvider.notifier).setData(saved);
       if (!mounted) return;
       goToOnboardingStep(context, 3);
@@ -91,16 +95,9 @@ class _StepCategoriesState extends ConsumerState<StepCategories> {
             : const LoadingView(),
       );
     } else {
-      final selectedCount =
-          _selected.where((id) => catalog.categoryById(id) != null).length;
       content = Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            l10n.onbCategoriesCounter(selectedCount, catalog.categories.length),
-            style: theme.textTheme.titleSmall,
-          ),
-          const SizedBox(height: AppSpacing.s2),
           GridView.builder(
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
@@ -113,12 +110,12 @@ class _StepCategoriesState extends ConsumerState<StepCategories> {
             ),
             itemBuilder: (context, index) {
               final category = catalog.categories[index];
-              final selected = _selected.contains(category.id);
+              final selected = _selectedId == category.id;
               return _CategoryTile(
                 label: category.name(arabic: arabic),
                 icon: categoryIcon(category.iconName),
                 selected: selected,
-                onTap: _saving ? null : () => _toggle(category.id),
+                onTap: _saving ? null : () => _select(category.id),
               );
             },
           ),

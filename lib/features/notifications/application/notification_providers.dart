@@ -7,7 +7,7 @@ import '../data/notification_repository.dart';
 import '../domain/notification_models.dart';
 
 /// عدد الإشعارات غير المقروءة (للنقطة على أيقونة الإشعارات في الشريط السفلي).
-/// بيتحدّث من [UnreadPoller] كل 60 ثانية والتطبيق ظاهر، ومن قايمة الإشعارات نفسها.
+/// بيتحدّث من [UnreadPoller] كل 15 ثانية والتطبيق ظاهر، ومن قايمة الإشعارات نفسها.
 class UnreadCountNotifier extends Notifier<int> {
   int _generation = 0;
 

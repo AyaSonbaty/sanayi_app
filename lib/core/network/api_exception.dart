@@ -16,6 +16,8 @@ abstract final class ApiCodes {
   static const otpInvalid = 'otp_invalid';
   static const otpExpired = 'otp_expired';
   static const otpTooManyAttempts = 'otp_too_many_attempts';
+  static const accountHasActiveBookings = 'account_has_active_bookings';
+  static const tooManyRequests = 'too_many_requests';
 
   // من التطبيق، مش من الـ API.
   static const networkError = 'network_error';

@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../../core/errors/worker_error_text.dart';
 import '../../../core/l10n_x.dart';
 import '../../../core/network/api_exception.dart';
+import '../../../core/router/app_router.dart';
 import '../../../core/theme/app_tokens.dart';
 import '../../../shared/widgets/app_text_field.dart';
 import '../../../shared/widgets/wk_widgets.dart';
@@ -12,6 +14,7 @@ import '../data/admin_repository.dart';
 final _emailPattern = RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$');
 
 /// دخول الإدارة (/admin/login). مفيش تسجيل للأدمن: الحساب بيتعمل بالـ seed بس.
+/// بيتفتح من رابط «دخول فريق الإدارة» في شاشة الدخول، وفيه رجوع ليها.
 /// لو نجح الدخول، الراوتر بيحوّل لوحده للوحة الإدارة.
 class AdminLoginScreen extends ConsumerStatefulWidget {
   const AdminLoginScreen({super.key});
@@ -172,6 +175,16 @@ class _AdminLoginScreenState extends ConsumerState<AdminLoginScreen> {
                       color: scheme.onSurfaceVariant,
                       fontSize: 12,
                     ),
+                  ),
+                  const SizedBox(height: AppSpacing.s1),
+                  TextButton.icon(
+                    onPressed: _loading
+                        ? null
+                        : () => context.canPop()
+                            ? context.pop()
+                            : context.go(AppRoutes.login),
+                    icon: const Icon(Icons.arrow_back_rounded, size: 18),
+                    label: Text(l10n.adLoginBackToLogin),
                   ),
                 ],
               ),

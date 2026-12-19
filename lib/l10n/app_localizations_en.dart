@@ -391,7 +391,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onbStep1Title => 'Basic info';
 
   @override
-  String get onbStep2Title => 'Specialties';
+  String get onbStep2Title => 'Specialty';
 
   @override
   String get onbStep3Title => 'Service areas';
@@ -493,15 +493,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get onbCategoriesBody =>
-      'You can choose more than one specialty. They appear on your profile and in search results.';
+      'Choose the trade you work in. It appears on your profile and in search results.';
 
   @override
-  String onbCategoriesCounter(int n, int total) {
-    return '$n of $total selected';
-  }
-
-  @override
-  String get onbCategoriesError => 'Choose at least one specialty to continue.';
+  String get onbCategoriesError => 'Choose a specialty to continue.';
 
   @override
   String get onbAreasBody =>
@@ -2040,15 +2035,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get accChangePassword => 'Change password';
 
   @override
-  String get accBookingNotifications => 'Booking notifications';
-
-  @override
-  String get accNotifOn => 'On';
-
-  @override
-  String get accNotifOff => 'Off';
-
-  @override
   String get accLogoutTitle => 'Sign out?';
 
   @override
@@ -2304,4 +2290,226 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get adCatEditedSnack => 'Changes saved.';
+
+  @override
+  String get errTooManyRequests =>
+      'Too many attempts in a short time. Please wait a minute and try again.';
+
+  @override
+  String get loginStaffLink => 'Staff sign in';
+
+  @override
+  String get adLoginBackToLogin => 'Back to sign in';
+
+  @override
+  String get termsReadLink => 'Read the Terms and Privacy Policy';
+
+  @override
+  String get legalTitle => 'Terms & Privacy';
+
+  @override
+  String get legalTabTerms => 'Terms';
+
+  @override
+  String get legalTabPrivacy => 'Privacy';
+
+  @override
+  String get accTermsRow => 'Terms & Privacy';
+
+  @override
+  String get accDeleteRow => 'Delete account';
+
+  @override
+  String get accEditWorkProfile => 'Edit work profile';
+
+  @override
+  String get wpEditTitle => 'Edit work profile';
+
+  @override
+  String get wpEditSubtitle =>
+      'Changes show to customers as soon as you save. Your photo and documents are not changed here.';
+
+  @override
+  String get wpSaved => 'Changes saved';
+
+  @override
+  String get dlTitle => 'Delete account';
+
+  @override
+  String get dlHeading => 'Deleting your account is permanent';
+
+  @override
+  String get dlIntro =>
+      'This cannot be undone. All your sessions will be closed and the account cannot be recovered.';
+
+  @override
+  String get dlErasedTitle => 'What will be erased';
+
+  @override
+  String get dlErasedIdentity => 'Your name, email, phone number and area';
+
+  @override
+  String get dlErasedWorkerFiles =>
+      'Your photo, documents and work profile details, and your profile disappears from search';
+
+  @override
+  String get dlErasedAddresses => 'The address on your old bookings';
+
+  @override
+  String get dlErasedNotifications => 'Notifications and confirmation codes';
+
+  @override
+  String get dlErasedSessions => 'Sign-in sessions on every device';
+
+  @override
+  String get dlKeptTitle => 'What will remain';
+
+  @override
+  String get dlKeptHistory =>
+      'The record of old bookings and reviews stays visible to the other side as \"Deleted account\", with no identifying details';
+
+  @override
+  String get dlKeptEmailFree =>
+      'Your email address becomes free to register again';
+
+  @override
+  String get dlPasswordLabel => 'Password';
+
+  @override
+  String get dlPasswordHelper => 'We ask for it to make sure it is really you';
+
+  @override
+  String get dlErrPasswordRequired => 'Password is required';
+
+  @override
+  String get dlErrPasswordWrong => 'Incorrect password';
+
+  @override
+  String get dlPrivacyLink => 'How we handle your data: Privacy Policy';
+
+  @override
+  String get dlButton => 'Delete my account permanently';
+
+  @override
+  String get dlButtonBusy => 'Deleting';
+
+  @override
+  String get dlConfirmTitle => 'Delete your account permanently?';
+
+  @override
+  String get dlConfirmBody =>
+      'You will not be able to recover the account after deleting it.';
+
+  @override
+  String get dlConfirmAction => 'Delete account';
+
+  @override
+  String get dlDoneSnack => 'Your account has been deleted';
+
+  @override
+  String get dlActiveBookings =>
+      'You cannot delete your account while a booking is ongoing (new, accepted or in progress). Finish or cancel it first.';
+
+  @override
+  String get dlViewBookings => 'View bookings';
+
+  @override
+  String get adReportsRow => 'Reports';
+
+  @override
+  String get adReportsTitle => 'Reports';
+
+  @override
+  String get adReportsEmptyTitle => 'No reports';
+
+  @override
+  String get adReportsEmptyBody =>
+      'Reports that customers and craftsmen send from ongoing bookings appear here.';
+
+  @override
+  String get adReportFrom => 'Reported by';
+
+  @override
+  String get adReportAbout => 'Reported about';
+
+  @override
+  String get adReportMessage => 'Report';
+
+  @override
+  String get adReportBooking => 'Request';
+
+  @override
+  String get adReportSuspended => 'Account suspended';
+
+  @override
+  String get adReportDeleted => 'Account deleted';
+
+  @override
+  String get adSuspendAction => 'Suspend account';
+
+  @override
+  String get adSuspendTitle => 'Suspend this account?';
+
+  @override
+  String adSuspendBody(String name) {
+    return '$name will not be able to sign in or use the app, and will disappear from search if a craftsman. You can restore the account at any time.';
+  }
+
+  @override
+  String get adSuspendConfirm => 'Suspend';
+
+  @override
+  String get adSuspendDone => 'Account suspended';
+
+  @override
+  String get adReactivateAction => 'Restore account';
+
+  @override
+  String get adReactivateTitle => 'Restore this account?';
+
+  @override
+  String adReactivateBody(String name) {
+    return '$name will be able to sign in and use the app again.';
+  }
+
+  @override
+  String get adReactivateConfirm => 'Restore';
+
+  @override
+  String get adReactivateDone => 'Account restored';
+
+  @override
+  String get nbPhotosTitle => 'Photos of the problem (optional)';
+
+  @override
+  String get nbPhotosHelper =>
+      'Up to 3 photos in JPG or PNG, each up to 5 MB. They help the craftsman understand the problem and prepare.';
+
+  @override
+  String get nbPhotosAdd => 'Add a photo';
+
+  @override
+  String get nbPhotosRemove => 'Remove';
+
+  @override
+  String get nbPhotoErrType =>
+      'This photo is not valid. Allowed formats: JPG or PNG.';
+
+  @override
+  String get nbSendingPhotos => 'Uploading photos';
+
+  @override
+  String get nbSentPhotosFailed =>
+      'Your request was sent, but some photos could not be uploaded. You can describe the problem to the craftsman when you contact them after they accept.';
+
+  @override
+  String get bkBoxPhotos => 'Photos of the problem';
+
+  @override
+  String get bkPhotoLoadFailed =>
+      'The photo could not be loaded. Tap to try again.';
+
+  @override
+  String get dlErasedPhotos =>
+      'The photos of the problem you attached to your requests';
 }

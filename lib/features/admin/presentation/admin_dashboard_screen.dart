@@ -164,6 +164,31 @@ class _Content extends ConsumerWidget {
             ),
           ),
         ),
+        const SizedBox(height: AppSpacing.s1),
+        InkWell(
+          onTap: () => context.push(AppRoutes.adminReports),
+          borderRadius: BorderRadius.circular(AppRadius.lg),
+          child: OutlinedCard(
+            child: Row(
+              children: [
+                Icon(Icons.flag_outlined, color: scheme.primary),
+                const SizedBox(width: AppSpacing.s1),
+                Expanded(
+                  child: Text(
+                    l10n.adReportsRow,
+                    style: theme.textTheme.titleSmall,
+                  ),
+                ),
+                Icon(
+                  Directionality.of(context) == TextDirection.rtl
+                      ? Icons.chevron_left_rounded
+                      : Icons.chevron_right_rounded,
+                  color: scheme.onSurfaceVariant,
+                ),
+              ],
+            ),
+          ),
+        ),
       ],
     );
   }

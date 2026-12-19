@@ -16,6 +16,7 @@ import '../application/booking_providers.dart';
 import '../data/booking_repository.dart';
 import '../domain/booking_models.dart';
 import 'booking_labels.dart';
+import 'booking_photos_section.dart';
 import 'booking_sheets.dart';
 import 'booking_timeline.dart';
 import 'contact_actions.dart';
@@ -353,6 +354,10 @@ class _BookingDetailScreenState extends ConsumerState<BookingDetailScreen> {
           title: isWorker ? l10n.bkBoxCustomerDescription : l10n.bkBoxDescription,
           text: d.description,
         ),
+        if (d.photos.isNotEmpty) ...[
+          const SizedBox(height: AppSpacing.s2),
+          BookingPhotosBox(bookingId: d.id, photos: d.photos),
+        ],
         if (d.status == BookingStatus.rejected &&
             (d.rejectReason ?? '').trim().isNotEmpty) ...[
           const SizedBox(height: AppSpacing.s2),

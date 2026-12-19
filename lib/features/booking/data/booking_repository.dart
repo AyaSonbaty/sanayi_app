@@ -1,3 +1,6 @@
+import 'dart:typed_data';
+
+import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/network/api_client.dart';
@@ -71,6 +74,26 @@ class BookingRepository {
 
   Future<void> report(String id, String message) =>
       _api.postNoContent('/bookings/$id/report', data: {'message': message});
+
+  // ------------------------------------------------------------ صور المشكلة
+
+  /// بيرفع صورة واحدة على طلب لسه قيد الانتظار (3 كحد أقصى، JPG أو PNG، لحد 5 ميجا).
+  Future<BookingPhoto> uploadPhoto({
+    required String bookingId,
+    required String name,
+    required Uint8List bytes,
+  }) async =>
+      BookingPhoto.fromJson(
+        await _api.postMultipart(
+          '/bookings/$bookingId/photos',
+          () => FormData.fromMap({
+            'file': MultipartFile.fromBytes(bytes, filename: name),
+          }),
+        ),
+      );
+
+  Future<Uint8List> getPhotoBytes(String bookingId, String photoId) =>
+      _api.getBytes('/bookings/$bookingId/photos/$photoId');
 }
 
 final bookingRepositoryProvider = Provider<BookingRepository>(

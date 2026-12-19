@@ -142,9 +142,24 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
     return AuthPage(
       title: l10n.loginTitle,
       backFallback: AppRoutes.welcome,
-      bottom: TextButton(
-        onPressed: _loading ? null : () => context.go(AppRoutes.register),
-        child: Text(l10n.createNewAccount),
+      bottom: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          TextButton(
+            onPressed: _loading ? null : () => context.go(AppRoutes.register),
+            child: Text(l10n.createNewAccount),
+          ),
+          // دخول الإدارة: رابط صغير ظاهر (زي أي تطبيق عنده لوحة للموظفين)، مش مخفي.
+          TextButton.icon(
+            onPressed: _loading ? null : () => context.push(AppRoutes.adminLogin),
+            icon: const Icon(Icons.admin_panel_settings_outlined, size: 18),
+            label: Text(l10n.loginStaffLink),
+            style: TextButton.styleFrom(
+              foregroundColor: theme.colorScheme.onSurfaceVariant,
+              textStyle: theme.textTheme.bodySmall,
+            ),
+          ),
+        ],
       ),
       children: [
         if (_offline) ...[

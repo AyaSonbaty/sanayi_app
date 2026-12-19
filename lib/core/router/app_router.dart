@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../features/account/presentation/change_password_screen.dart';
+import '../../features/account/presentation/delete_account_screen.dart';
 import '../../features/account/presentation/edit_profile_screen.dart';
 import '../../features/account/presentation/language_settings_screen.dart';
 import '../../features/admin/presentation/admin_categories_screen.dart';
@@ -10,6 +11,7 @@ import '../../features/admin/presentation/admin_dashboard_screen.dart';
 import '../../features/admin/presentation/admin_file_review_screen.dart';
 import '../../features/admin/presentation/admin_login_screen.dart';
 import '../../features/admin/presentation/admin_queue_screen.dart';
+import '../../features/admin/presentation/admin_reports_screen.dart';
 import '../../features/admin/presentation/admin_shell.dart';
 import '../../features/auth/application/session_provider.dart';
 import '../../features/auth/presentation/forgot_password_screen.dart';
@@ -30,9 +32,11 @@ import '../../features/customer/presentation/customer_shell.dart';
 import '../../features/discovery/presentation/worker_profile_screen.dart';
 import '../../features/discovery/presentation/worker_reviews_screen.dart';
 import '../../features/discovery/presentation/workers_search_screen.dart';
+import '../../features/legal/presentation/terms_screen.dart';
 import '../../features/notifications/presentation/notifications_screen.dart';
 import '../../features/review/presentation/review_screen.dart';
 import '../../features/shared/presentation/account_screen.dart';
+import '../../features/worker/presentation/edit_worker_profile_screen.dart';
 import '../../features/worker/presentation/verification_status_screen.dart';
 import '../../features/worker/presentation/worker_dashboard_screen.dart';
 import '../../features/worker/presentation/worker_onboarding_screen.dart';
@@ -52,6 +56,9 @@ abstract final class AppRoutes {
   static const forgotPassword = '/forgot-password';
   static const resetPassword = '/reset-password';
 
+  /// الشروط وسياسة الخصوصية (مفتوحة قبل الدخول وبعده). `?tab=privacy` لتبويب الخصوصية.
+  static const terms = '/terms';
+
   // العميل: تبويبات الشريط السفلي
   static const home = '/home';
   static const bookings = '/bookings';
@@ -66,6 +73,10 @@ abstract final class AppRoutes {
   static String workerProfile(String id) => '/workers/$id';
   static String workerReviews(String id) => '/workers/$id/reviews';
   static String bookingNewFor(String workerId) => '$bookingNew?workerId=$workerId';
+
+  /// «تم إرسال طلبك» مع تنبيه إن [photosFailed] صور ما اترفعتش.
+  static String bookingSentWith({required int photosFailed}) =>
+      '$bookingSent?photosFailed=$photosFailed';
   static String bookingDetail(String id) => '/bookings/$id';
   static String bookingReport(String id) => '/bookings/$id/report';
   static String bookingReview(String id) => '/bookings/$id/review';
@@ -91,6 +102,9 @@ abstract final class AppRoutes {
   static const adminCategories = '/admin/categories';
   static const adminAccount = '/admin/account';
 
+  /// بلاغات المشاكل (شاشة فوق الشريط السفلي، من لوحة الإدارة).
+  static const adminReports = '/admin/reports';
+
   static String adminVerificationOf(String workerId) =>
       '/admin/verification/$workerId';
 
@@ -98,9 +112,14 @@ abstract final class AppRoutes {
   static const profileEdit = '/profile/edit';
   static const profileLanguage = '/profile/language';
   static const profilePassword = '/profile/password';
+  static const profileDelete = '/profile/delete';
   static const workerAccountEdit = '/worker/account/edit';
   static const workerAccountLanguage = '/worker/account/language';
   static const workerAccountPassword = '/worker/account/password';
+  static const workerAccountDelete = '/worker/account/delete';
+
+  /// تعديل ملف العمل (الصنايعي الموثّق: السعر والنبذة والتخصصات والمناطق).
+  static const workerProfileEdit = '/worker/account/profile';
   static const adminAccountLanguage = '/admin/account/language';
   static const adminAccountPassword = '/admin/account/password';
 
@@ -120,6 +139,13 @@ abstract final class AppRoutes {
         UserRole.worker => workerAccountPassword,
         UserRole.customer => profilePassword,
         UserRole.admin => adminAccountPassword,
+      };
+
+  /// حذف الحساب: للعميل والصنايعي بس (الأدمن مالوش حذف).
+  static String accountDelete(UserRole role) => switch (role) {
+        UserRole.worker => workerAccountDelete,
+        UserRole.customer => profileDelete,
+        UserRole.admin => adminAccount,
       };
 
   /// الوجهة بعد تسجيل الدخول حسب الدور.
@@ -180,8 +206,8 @@ String? _redirect(AuthSession? session, String path) {
   return null;
 }
 
-/// نقطة البداية. للتجربة: `--dart-define=START_ROUTE=/admin/login` بيفتح دخول الأدمن مباشرة
-/// (مفيش زرار ليه في التطبيق العادي).
+/// نقطة البداية. للتجربة: `--dart-define=START_ROUTE=/admin/login` بيفتح دخول الأدمن مباشرة.
+/// (في التطبيق العادي دخول الإدارة من رابط «دخول فريق الإدارة» في شاشة الدخول.)
 const _startRoute = String.fromEnvironment(
   'START_ROUTE',
   defaultValue: AppRoutes.splash,
@@ -237,6 +263,11 @@ final routerProvider = Provider<GoRouter>((ref) {
           email: state.uri.queryParameters['email'] ?? '',
         ),
       ),
+      GoRoute(
+        path: AppRoutes.terms,
+        builder: (context, state) =>
+            TermsScreen(initialTab: state.uri.queryParameters['tab']),
+      ),
 
       // ───── العميل: شاشات فوق الشريط السفلي ─────
       // المسارات الثابتة (/bookings/new, /bookings/sent) قبل مسار الـ id علشان ما يتاخدوش كـ id.
@@ -271,7 +302,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: AppRoutes.bookingSent,
-        builder: (context, state) => const BookingSentScreen(),
+        builder: (context, state) => BookingSentScreen(
+          photosFailed:
+              int.tryParse(state.uri.queryParameters['photosFailed'] ?? '') ?? 0,
+        ),
       ),
       GoRoute(
         path: '/bookings/:bookingId',
@@ -301,6 +335,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.profilePassword,
         builder: (context, state) => const ChangePasswordScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.profileDelete,
+        builder: (context, state) => const DeleteAccountScreen(),
       ),
 
       // ───── العميل: الشريط السفلي ─────
@@ -370,6 +408,14 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: AppRoutes.workerAccountPassword,
         builder: (context, state) => const ChangePasswordScreen(),
       ),
+      GoRoute(
+        path: AppRoutes.workerAccountDelete,
+        builder: (context, state) => const DeleteAccountScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.workerProfileEdit,
+        builder: (context, state) => const EditWorkerProfileScreen(),
+      ),
       ShellRoute(
         builder: (context, state, child) =>
             WorkerShell(location: state.uri.path, child: child),
@@ -405,6 +451,10 @@ final routerProvider = Provider<GoRouter>((ref) {
         builder: (context, state) => AdminFileReviewScreen(
           workerId: state.pathParameters['workerId']!,
         ),
+      ),
+      GoRoute(
+        path: AppRoutes.adminReports,
+        builder: (context, state) => const AdminReportsScreen(),
       ),
       GoRoute(
         path: AppRoutes.adminAccountLanguage,

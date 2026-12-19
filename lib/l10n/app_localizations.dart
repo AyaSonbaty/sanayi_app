@@ -797,7 +797,7 @@ abstract class AppLocalizations {
   /// No description provided for @onbStep2Title.
   ///
   /// In ar, this message translates to:
-  /// **'التخصصات'**
+  /// **'التخصص'**
   String get onbStep2Title;
 
   /// No description provided for @onbStep3Title.
@@ -983,19 +983,13 @@ abstract class AppLocalizations {
   /// No description provided for @onbCategoriesBody.
   ///
   /// In ar, this message translates to:
-  /// **'يمكن اختيار أكثر من تخصص. تظهر في ملفك وفي نتائج البحث.'**
+  /// **'اختر التخصص الذي تعمل فيه. يظهر في ملفك وفي نتائج البحث.'**
   String get onbCategoriesBody;
-
-  /// No description provided for @onbCategoriesCounter.
-  ///
-  /// In ar, this message translates to:
-  /// **'تم اختيار {n} من {total}'**
-  String onbCategoriesCounter(int n, int total);
 
   /// No description provided for @onbCategoriesError.
   ///
   /// In ar, this message translates to:
-  /// **'يلزم اختيار تخصص واحد على الأقل للمتابعة.'**
+  /// **'يلزم اختيار تخصص للمتابعة.'**
   String get onbCategoriesError;
 
   /// No description provided for @onbAreasBody.
@@ -3794,24 +3788,6 @@ abstract class AppLocalizations {
   /// **'تغيير كلمة المرور'**
   String get accChangePassword;
 
-  /// No description provided for @accBookingNotifications.
-  ///
-  /// In ar, this message translates to:
-  /// **'إشعارات الحجوزات'**
-  String get accBookingNotifications;
-
-  /// No description provided for @accNotifOn.
-  ///
-  /// In ar, this message translates to:
-  /// **'مفعّل'**
-  String get accNotifOn;
-
-  /// No description provided for @accNotifOff.
-  ///
-  /// In ar, this message translates to:
-  /// **'متوقف'**
-  String get accNotifOff;
-
   /// No description provided for @accLogoutTitle.
   ///
   /// In ar, this message translates to:
@@ -4267,6 +4243,414 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تم حفظ التعديل.'**
   String get adCatEditedSnack;
+
+  /// No description provided for @errTooManyRequests.
+  ///
+  /// In ar, this message translates to:
+  /// **'محاولات كثيرة في وقت قصير. يرجى الانتظار دقيقة ثم المحاولة مرة أخرى.'**
+  String get errTooManyRequests;
+
+  /// No description provided for @loginStaffLink.
+  ///
+  /// In ar, this message translates to:
+  /// **'دخول فريق الإدارة'**
+  String get loginStaffLink;
+
+  /// No description provided for @adLoginBackToLogin.
+  ///
+  /// In ar, this message translates to:
+  /// **'الرجوع إلى تسجيل الدخول'**
+  String get adLoginBackToLogin;
+
+  /// No description provided for @termsReadLink.
+  ///
+  /// In ar, this message translates to:
+  /// **'قراءة الشروط وسياسة الخصوصية'**
+  String get termsReadLink;
+
+  /// No description provided for @legalTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الشروط والخصوصية'**
+  String get legalTitle;
+
+  /// No description provided for @legalTabTerms.
+  ///
+  /// In ar, this message translates to:
+  /// **'الشروط'**
+  String get legalTabTerms;
+
+  /// No description provided for @legalTabPrivacy.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخصوصية'**
+  String get legalTabPrivacy;
+
+  /// No description provided for @accTermsRow.
+  ///
+  /// In ar, this message translates to:
+  /// **'الشروط والخصوصية'**
+  String get accTermsRow;
+
+  /// No description provided for @accDeleteRow.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف الحساب'**
+  String get accDeleteRow;
+
+  /// No description provided for @accEditWorkProfile.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل ملف العمل'**
+  String get accEditWorkProfile;
+
+  /// No description provided for @wpEditTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل ملف العمل'**
+  String get wpEditTitle;
+
+  /// No description provided for @wpEditSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تظهر التعديلات للعملاء فور الحفظ. الصورة والوثائق لا تتغير من هنا.'**
+  String get wpEditSubtitle;
+
+  /// No description provided for @wpSaved.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم حفظ التعديلات'**
+  String get wpSaved;
+
+  /// No description provided for @dlTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف الحساب'**
+  String get dlTitle;
+
+  /// No description provided for @dlHeading.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف الحساب نهائي'**
+  String get dlHeading;
+
+  /// No description provided for @dlIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن التراجع عن الحذف. ستُغلق جلساتك على كل الأجهزة ولن تتمكن من استعادة الحساب.'**
+  String get dlIntro;
+
+  /// No description provided for @dlErasedTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما الذي سيُمسح'**
+  String get dlErasedTitle;
+
+  /// No description provided for @dlErasedIdentity.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاسم والبريد الإلكتروني ورقم الهاتف والمنطقة'**
+  String get dlErasedIdentity;
+
+  /// No description provided for @dlErasedWorkerFiles.
+  ///
+  /// In ar, this message translates to:
+  /// **'صورتك ووثائقك وبيانات ملف العمل، ويختفي ملفك من البحث'**
+  String get dlErasedWorkerFiles;
+
+  /// No description provided for @dlErasedAddresses.
+  ///
+  /// In ar, this message translates to:
+  /// **'عنوان حجوزاتك القديمة'**
+  String get dlErasedAddresses;
+
+  /// No description provided for @dlErasedNotifications.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإشعارات ورموز التأكيد'**
+  String get dlErasedNotifications;
+
+  /// No description provided for @dlErasedSessions.
+  ///
+  /// In ar, this message translates to:
+  /// **'جلسات الدخول على كل الأجهزة'**
+  String get dlErasedSessions;
+
+  /// No description provided for @dlKeptTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما الذي سيبقى'**
+  String get dlKeptTitle;
+
+  /// No description provided for @dlKeptHistory.
+  ///
+  /// In ar, this message translates to:
+  /// **'سجل الحجوزات والتقييمات القديمة يظل ظاهرًا للطرف الآخر باسم «حساب محذوف» دون أي بيانات تعريفية'**
+  String get dlKeptHistory;
+
+  /// No description provided for @dlKeptEmailFree.
+  ///
+  /// In ar, this message translates to:
+  /// **'يصبح بريدك الإلكتروني متاحًا للتسجيل من جديد'**
+  String get dlKeptEmailFree;
+
+  /// No description provided for @dlPasswordLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور'**
+  String get dlPasswordLabel;
+
+  /// No description provided for @dlPasswordHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'نطلبها للتأكد من أنك صاحب الحساب'**
+  String get dlPasswordHelper;
+
+  /// No description provided for @dlErrPasswordRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور مطلوبة'**
+  String get dlErrPasswordRequired;
+
+  /// No description provided for @dlErrPasswordWrong.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة المرور غير صحيحة'**
+  String get dlErrPasswordWrong;
+
+  /// No description provided for @dlPrivacyLink.
+  ///
+  /// In ar, this message translates to:
+  /// **'كيف نتعامل مع بياناتك: سياسة الخصوصية'**
+  String get dlPrivacyLink;
+
+  /// No description provided for @dlButton.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف حسابي نهائيًا'**
+  String get dlButton;
+
+  /// No description provided for @dlButtonBusy.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ الحذف'**
+  String get dlButtonBusy;
+
+  /// No description provided for @dlConfirmTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف الحساب نهائيًا؟'**
+  String get dlConfirmTitle;
+
+  /// No description provided for @dlConfirmBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'لن تتمكن من استعادة الحساب بعد الحذف.'**
+  String get dlConfirmBody;
+
+  /// No description provided for @dlConfirmAction.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف الحساب'**
+  String get dlConfirmAction;
+
+  /// No description provided for @dlDoneSnack.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم حذف حسابك'**
+  String get dlDoneSnack;
+
+  /// No description provided for @dlActiveBookings.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن حذف الحساب لوجود حجز جارٍ (جديد أو مقبول أو قيد التنفيذ). يلزم إنهاؤه أو إلغاؤه أولًا.'**
+  String get dlActiveBookings;
+
+  /// No description provided for @dlViewBookings.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض الحجوزات'**
+  String get dlViewBookings;
+
+  /// No description provided for @adReportsRow.
+  ///
+  /// In ar, this message translates to:
+  /// **'البلاغات'**
+  String get adReportsRow;
+
+  /// No description provided for @adReportsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'البلاغات'**
+  String get adReportsTitle;
+
+  /// No description provided for @adReportsEmptyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد بلاغات'**
+  String get adReportsEmptyTitle;
+
+  /// No description provided for @adReportsEmptyBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'تظهر هنا البلاغات التي يرسلها العملاء والصنايعية من الحجوزات الجارية.'**
+  String get adReportsEmptyBody;
+
+  /// No description provided for @adReportFrom.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقدّم البلاغ'**
+  String get adReportFrom;
+
+  /// No description provided for @adReportAbout.
+  ///
+  /// In ar, this message translates to:
+  /// **'المُبلَّغ عنه'**
+  String get adReportAbout;
+
+  /// No description provided for @adReportMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'نص البلاغ'**
+  String get adReportMessage;
+
+  /// No description provided for @adReportBooking.
+  ///
+  /// In ar, this message translates to:
+  /// **'الطلب'**
+  String get adReportBooking;
+
+  /// No description provided for @adReportSuspended.
+  ///
+  /// In ar, this message translates to:
+  /// **'الحساب موقوف'**
+  String get adReportSuspended;
+
+  /// No description provided for @adReportDeleted.
+  ///
+  /// In ar, this message translates to:
+  /// **'الحساب محذوف'**
+  String get adReportDeleted;
+
+  /// No description provided for @adSuspendAction.
+  ///
+  /// In ar, this message translates to:
+  /// **'إيقاف الحساب'**
+  String get adSuspendAction;
+
+  /// No description provided for @adSuspendTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'إيقاف الحساب؟'**
+  String get adSuspendTitle;
+
+  /// No description provided for @adSuspendBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'لن يتمكن {name} من تسجيل الدخول أو استخدام التطبيق، وسيختفي من نتائج البحث إن كان صنايعيًا. يمكنك إعادة التفعيل في أي وقت.'**
+  String adSuspendBody(String name);
+
+  /// No description provided for @adSuspendConfirm.
+  ///
+  /// In ar, this message translates to:
+  /// **'إيقاف الحساب'**
+  String get adSuspendConfirm;
+
+  /// No description provided for @adSuspendDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم إيقاف الحساب'**
+  String get adSuspendDone;
+
+  /// No description provided for @adReactivateAction.
+  ///
+  /// In ar, this message translates to:
+  /// **'إعادة تفعيل الحساب'**
+  String get adReactivateAction;
+
+  /// No description provided for @adReactivateTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'إعادة تفعيل الحساب؟'**
+  String get adReactivateTitle;
+
+  /// No description provided for @adReactivateBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيتمكن {name} من تسجيل الدخول واستخدام التطبيق من جديد.'**
+  String adReactivateBody(String name);
+
+  /// No description provided for @adReactivateConfirm.
+  ///
+  /// In ar, this message translates to:
+  /// **'إعادة التفعيل'**
+  String get adReactivateConfirm;
+
+  /// No description provided for @adReactivateDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمت إعادة تفعيل الحساب'**
+  String get adReactivateDone;
+
+  /// No description provided for @nbPhotosTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'صور المشكلة (اختياري)'**
+  String get nbPhotosTitle;
+
+  /// No description provided for @nbPhotosHelper.
+  ///
+  /// In ar, this message translates to:
+  /// **'حتى 3 صور بصيغة JPG أو PNG، وحجم الصورة حتى 5 ميجابايت. تساعد الصنايعي على فهم المشكلة والتحضير لها.'**
+  String get nbPhotosHelper;
+
+  /// No description provided for @nbPhotosAdd.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافة صورة'**
+  String get nbPhotosAdd;
+
+  /// No description provided for @nbPhotosRemove.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف'**
+  String get nbPhotosRemove;
+
+  /// No description provided for @nbPhotoErrType.
+  ///
+  /// In ar, this message translates to:
+  /// **'الصورة غير صالحة. الصيغ المسموحة: JPG أو PNG.'**
+  String get nbPhotoErrType;
+
+  /// No description provided for @nbSendingPhotos.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ رفع الصور'**
+  String get nbSendingPhotos;
+
+  /// No description provided for @nbSentPhotosFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم إرسال طلبك، لكن تعذّر رفع بعض الصور. يمكنك وصف المشكلة للصنايعي عند التواصل معه بعد القبول.'**
+  String get nbSentPhotosFailed;
+
+  /// No description provided for @bkBoxPhotos.
+  ///
+  /// In ar, this message translates to:
+  /// **'صور المشكلة'**
+  String get bkBoxPhotos;
+
+  /// No description provided for @bkPhotoLoadFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تحميل الصورة. اضغط لإعادة المحاولة.'**
+  String get bkPhotoLoadFailed;
+
+  /// No description provided for @dlErasedPhotos.
+  ///
+  /// In ar, this message translates to:
+  /// **'صور المشكلة التي أرفقتها بطلباتك'**
+  String get dlErasedPhotos;
 }
 
 class _AppLocalizationsDelegate

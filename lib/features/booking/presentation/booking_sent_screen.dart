@@ -10,7 +10,10 @@ import '../domain/booking_models.dart';
 
 /// «تم إرسال طلبك». زرار الرجوع في الجهاز بيودّي للرئيسية (مش لنموذج الحجز).
 class BookingSentScreen extends StatelessWidget {
-  const BookingSentScreen({super.key});
+  const BookingSentScreen({super.key, this.photosFailed = 0});
+
+  /// عدد صور المشكلة اللي ما اترفعتش (الطلب نفسه اتسجّل). لو أكتر من صفر بيظهر تنبيه.
+  final int photosFailed;
 
   @override
   Widget build(BuildContext context) {
@@ -70,6 +73,13 @@ class BookingSentScreen extends StatelessWidget {
                   label: bookingStatusLabel(l10n, BookingStatus.pending),
                 ),
               ),
+              if (photosFailed > 0) ...[
+                const SizedBox(height: AppSpacing.s3),
+                NoticeBanner(
+                  message: l10n.nbSentPhotosFailed,
+                  kind: NoticeKind.info,
+                ),
+              ],
               const SizedBox(height: AppSpacing.s3),
               OutlinedCard(
                 child: Column(

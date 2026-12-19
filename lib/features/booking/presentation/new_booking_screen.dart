@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/errors/booking_error_text.dart';
+import '../../../core/files/file_choice.dart';
 import '../../../core/format/cairo_time.dart';
 import '../../../core/l10n_x.dart';
 import '../../../core/network/api_exception.dart';
@@ -17,9 +18,10 @@ import '../../discovery/data/discovery_repository.dart';
 import '../../discovery/domain/discovery_models.dart';
 import '../application/booking_providers.dart';
 import '../data/booking_repository.dart';
+import 'booking_photo_picker.dart';
 
 /// طلب خدمة من صنايعي: تخصص (من تخصصاته)، يوم ووقت (بتوقيت القاهرة)، منطقة (من مناطقه)،
-/// عنوان، ووصف المشكلة. الموعد «مطلوب» مش مؤكد لحد ما الصنايعي يقبل.
+/// عنوان، ووصف المشكلة، وصور اختيارية للمشكلة (لحد 3). الموعد «مطلوب» مش مؤكد لحد ما الصنايعي يقبل.
 class NewBookingScreen extends ConsumerStatefulWidget {
   const NewBookingScreen({super.key, required this.workerId});
 
@@ -32,6 +34,7 @@ class NewBookingScreen extends ConsumerStatefulWidget {
 class _NewBookingScreenState extends ConsumerState<NewBookingScreen> {
   static const _maxAddress = 300;
   static const _maxDescription = 500;
+  static const _maxPhotos = BookingPhotoPicker.maxPhotos;
 
   // الأوقات المتاحة للاختيار: من 7:00 ص لـ 11:00 م كل نص ساعة.
   static const _firstSlot = 7 * 60;
@@ -54,8 +57,15 @@ class _NewBookingScreenState extends ConsumerState<NewBookingScreen> {
   /// الوقت المختار بالدقايق من بداية اليوم.
   int? _minutes;
 
+  /// صور المشكلة المختارة (لسه ما اترفعتش: بتترفع بعد ما الطلب يتسجّل).
+  final List<PickedFile> _photos = [];
+  String? _photoError;
+
   bool _submitted = false;
   bool _sending = false;
+
+  /// الطلب اتسجّل والصور بتترفع دلوقتي (بيغيّر نص الزرار).
+  bool _uploadingPhotos = false;
   ApiException? _error;
   Map<String, String> _serverErrors = const {};
 
@@ -241,6 +251,38 @@ class _NewBookingScreenState extends ConsumerState<NewBookingScreen> {
       ..showSnackBar(SnackBar(content: Text(message)));
   }
 
+  // ───────────────────────────────────────────── صور المشكلة
+
+  Future<void> _addPhoto() async {
+    final l10n = context.l10n;
+    if (_sending || _photos.length >= _maxPhotos) return;
+
+    final picked = await pickFileSafely(imagesOnly: true);
+    if (picked == null || !mounted) return;
+
+    if (!isAllowedExtension(picked.name, imagesOnly: true)) {
+      setState(() => _photoError = l10n.nbPhotoErrType);
+      return;
+    }
+    if (picked.size > maxUploadBytes) {
+      setState(() => _photoError = l10n.wkErrFileTooLarge);
+      return;
+    }
+
+    setState(() {
+      _photos.add(picked);
+      _photoError = null;
+    });
+  }
+
+  void _removePhoto(int index) {
+    if (_sending || index < 0 || index >= _photos.length) return;
+    setState(() {
+      _photos.removeAt(index);
+      _photoError = null;
+    });
+  }
+
   // ───────────────────────────────────────────── التحقق والإرسال
 
   bool _momentIsPast(DateTime day, int minutes) {
@@ -310,22 +352,47 @@ class _NewBookingScreenState extends ConsumerState<NewBookingScreen> {
 
     setState(() => _sending = true);
     try {
-      await ref.read(bookingRepositoryProvider).create(
-            workerId: profile.id,
-            categoryId: _categoryId!,
-            areaId: _areaId!,
-            address: _address.text.trim(),
-            description: _description.text.trim(),
-            requestedAt: cairoToInstant(wall),
-          );
+      final repo = ref.read(bookingRepositoryProvider);
+      final created = await repo.create(
+        workerId: profile.id,
+        categoryId: _categoryId!,
+        areaId: _areaId!,
+        address: _address.text.trim(),
+        description: _description.text.trim(),
+        requestedAt: cairoToInstant(wall),
+      );
+
+      // الطلب اتسجّل. الصور بتتبعت بعده واحدة واحدة، وفشل صورة ما بيلغيش الطلب
+      // (الشاشة اللي بعدها بتقول للعميل إن في صور ما اترفعتش).
+      var failedPhotos = 0;
+      if (_photos.isNotEmpty) {
+        if (mounted) setState(() => _uploadingPhotos = true);
+        for (final photo in List<PickedFile>.of(_photos)) {
+          try {
+            await repo.uploadPhoto(
+              bookingId: created.id,
+              name: photo.name,
+              bytes: photo.bytes,
+            );
+          } on ApiException {
+            failedPhotos++;
+          }
+        }
+      }
+
       if (!mounted) return;
       refreshBookingData(ref);
-      context.pushReplacement(AppRoutes.bookingSent);
+      context.pushReplacement(
+        failedPhotos > 0
+            ? AppRoutes.bookingSentWith(photosFailed: failedPhotos)
+            : AppRoutes.bookingSent,
+      );
     } on ApiException catch (e) {
       if (!mounted) return;
       final fields = _fromServer(e, l10n);
       setState(() {
         _sending = false;
+        _uploadingPhotos = false;
         _serverErrors = fields;
         // لو مفيش حقل نشاور عليه: رسالة عامة فوق.
         _error = fields.isEmpty ? e : null;
@@ -374,7 +441,7 @@ class _NewBookingScreenState extends ConsumerState<NewBookingScreen> {
           padding: const EdgeInsets.all(AppSpacing.formPadding),
           child: BusyButton(
             label: l10n.nbSend,
-            busyLabel: l10n.nbSending,
+            busyLabel: _uploadingPhotos ? l10n.nbSendingPhotos : l10n.nbSending,
             isBusy: _sending,
             onPressed: _submit,
           ),
@@ -481,6 +548,14 @@ class _NewBookingScreenState extends ConsumerState<NewBookingScreen> {
           enabled: !_sending,
           errorText: errorOf('description'),
           onChanged: (_) => setState(() => _dropServerError('description')),
+        ),
+        const SizedBox(height: AppSpacing.s2),
+        BookingPhotoPicker(
+          photos: _photos,
+          enabled: !_sending,
+          errorText: _photoError,
+          onAdd: _addPhoto,
+          onRemove: _removePhoto,
         ),
         const SizedBox(height: AppSpacing.s3),
         OutlinedCard(
