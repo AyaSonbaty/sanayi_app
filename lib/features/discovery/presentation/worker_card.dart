@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/format/format_x.dart';
 import '../../../core/l10n_x.dart';
@@ -7,27 +8,56 @@ import '../../../core/theme/status_colors.dart';
 import '../../../shared/widgets/rating_stars.dart';
 import '../../../shared/widgets/wk_widgets.dart';
 import '../../catalog/presentation/category_icon.dart';
+import '../application/discovery_providers.dart';
 import '../domain/discovery_models.dart';
 
-/// دايرة بالحرف الأول (مفيش صور للصنايعية في العرض للعميل).
-class WorkerAvatar extends StatelessWidget {
-  const WorkerAvatar({super.key, required this.name, this.radius = 26});
+/// صورة الصنايعي لو رفع صورة، وإلا دايرة بالحرف الأول من اسمه.
+/// [workerId] و[hasPhoto] من نتيجة البحث أو الملف العام. الصورة بتتحمّل بالتوكن وبتتخزّن في الذاكرة.
+class WorkerAvatar extends ConsumerWidget {
+  const WorkerAvatar({
+    super.key,
+    required this.name,
+    this.workerId,
+    this.hasPhoto = false,
+    this.radius = 26,
+  });
 
   final String name;
+  final String? workerId;
+  final bool hasPhoto;
   final double radius;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
 
-    return CircleAvatar(
+    final fallback = CircleAvatar(
       radius: radius,
       backgroundColor: scheme.primaryContainer,
       child: Text(
         initialOf(name),
         style: (radius > 30 ? theme.textTheme.headlineSmall : theme.textTheme.titleMedium)
             ?.copyWith(color: scheme.onPrimaryContainer),
+      ),
+    );
+
+    final id = workerId;
+    if (!hasPhoto || id == null) return fallback;
+
+    final bytes = ref.watch(workerPhotoProvider(id)).value;
+    if (bytes == null) return fallback;
+
+    final size = radius * 2;
+    return ClipOval(
+      child: Image.memory(
+        bytes,
+        width: size,
+        height: size,
+        fit: BoxFit.cover,
+        gaplessPlayback: true,
+        cacheWidth: (size * MediaQuery.devicePixelRatioOf(context)).round(),
+        errorBuilder: (_, _, _) => fallback,
       ),
     );
   }
@@ -87,7 +117,11 @@ class WorkerCard extends StatelessWidget {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  WorkerAvatar(name: worker.displayName),
+                  WorkerAvatar(
+                    name: worker.displayName,
+                    workerId: worker.id,
+                    hasPhoto: worker.hasPhoto,
+                  ),
                   const SizedBox(width: AppSpacing.s1 + AppSpacing.half),
                   Expanded(
                     child: Column(

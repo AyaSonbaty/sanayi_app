@@ -52,6 +52,9 @@ class AdminRepository {
         await _api.getJson('/admin/verification/$workerId'),
       );
 
+  Future<Uint8List> getPhotoBytes(String workerId) =>
+      _api.getBytes('/admin/verification/$workerId/photo');
+
   Future<Uint8List> getDocumentBytes(String workerId, String documentId) =>
       _api.getBytes('/admin/verification/$workerId/documents/$documentId');
 

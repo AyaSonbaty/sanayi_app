@@ -136,7 +136,12 @@ class _WorkerProfileScreenState extends ConsumerState<WorkerProfileScreen> {
       children: [
         Row(
           children: [
-            WorkerAvatar(name: p.displayName, radius: 36),
+            WorkerAvatar(
+              name: p.displayName,
+              workerId: p.id,
+              hasPhoto: p.hasPhoto,
+              radius: 36,
+            ),
             const SizedBox(width: AppSpacing.s2),
             Expanded(
               child: Column(

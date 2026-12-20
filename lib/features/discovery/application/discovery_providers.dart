@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../shared/application/load_notifier.dart';
@@ -39,6 +41,16 @@ final workerSearchProvider =
     NotifierProvider<WorkerSearchNotifier, PagedState<WorkerSummary>>(
   WorkerSearchNotifier.new,
 );
+
+/// صورة صنايعي (بالـ id). بتتحمّل مرة وتتخزّن في الذاكرة لحد ما التطبيق يتقفل.
+/// أي خطأ بيرجّع null، فالكارت بيعرض الحرف الأول بدل الصورة.
+final workerPhotoProvider = FutureProvider.family<Uint8List?, String>((ref, id) async {
+  try {
+    return await ref.read(discoveryRepositoryProvider).getWorkerPhoto(id);
+  } catch (_) {
+    return null;
+  }
+});
 
 /// «الأعلى تقييمًا» في الرئيسية: أول 5 بالترتيب الافتراضي.
 class TopWorkersNotifier extends LoadNotifier<List<WorkerSummary>> {

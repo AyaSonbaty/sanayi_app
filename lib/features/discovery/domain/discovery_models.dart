@@ -63,6 +63,7 @@ class WorkerSummary {
     required this.ratingCount,
     required this.priceFrom,
     required this.yearsExperience,
+    this.hasPhoto = false,
   });
 
   factory WorkerSummary.fromJson(Map<String, dynamic> json) => WorkerSummary(
@@ -74,6 +75,7 @@ class WorkerSummary {
         ratingCount: _int(json['ratingCount']),
         priceFrom: _int(json['priceFrom']),
         yearsExperience: _int(json['yearsExperience']),
+        hasPhoto: json['hasPhoto'] as bool? ?? false,
       );
 
   final String id;
@@ -84,6 +86,9 @@ class WorkerSummary {
   final int ratingCount;
   final int priceFrom;
   final int yearsExperience;
+
+  /// الصنايعي رفع صورة شخصية (الصورة نفسها بتتحمّل من `/workers/{id}/photo`).
+  final bool hasPhoto;
 
   /// "سباكة، صيانة أجهزة".
   String categoriesLabel({required bool arabic}) =>
@@ -156,6 +161,7 @@ class WorkerPublicProfile {
     required this.categories,
     required this.areas,
     required this.recentReviews,
+    this.hasPhoto = false,
   });
 
   factory WorkerPublicProfile.fromJson(Map<String, dynamic> json) =>
@@ -172,6 +178,7 @@ class WorkerPublicProfile {
         recentReviews: (json['recentReviews'] as List<dynamic>? ?? [])
             .map((e) => WorkerReview.fromJson(e as Map<String, dynamic>))
             .toList(),
+        hasPhoto: json['hasPhoto'] as bool? ?? false,
       );
 
   final String id;
@@ -184,6 +191,7 @@ class WorkerPublicProfile {
   final List<CategoryRef> categories;
   final List<AreaRef> areas;
   final List<WorkerReview> recentReviews;
+  final bool hasPhoto;
 }
 
 enum WorkerSort {

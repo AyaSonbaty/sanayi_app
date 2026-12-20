@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -34,6 +36,7 @@ class AdminFileReviewScreen extends ConsumerStatefulWidget {
 class _AdminFileReviewScreenState extends ConsumerState<AdminFileReviewScreen> {
   AdminWorkerFile? _file;
   ApiException? _loadError;
+  Uint8List? _photo;
 
   bool _busy = false;
   String? _actionError;
@@ -54,6 +57,7 @@ class _AdminFileReviewScreenState extends ConsumerState<AdminFileReviewScreen> {
       final file = await _repo.getFile(widget.workerId);
       if (!mounted) return;
       setState(() => _file = file);
+      if (file.hasPhoto) _loadPhoto();
     } on ApiException catch (e) {
       if (!mounted) return;
       setState(() => _loadError = e);
@@ -194,6 +198,16 @@ class _AdminFileReviewScreenState extends ConsumerState<AdminFileReviewScreen> {
     );
   }
 
+  /// الصورة الشخصية اختيارية: لو فشل تحميلها بنفضل على الحرف الأول.
+  Future<void> _loadPhoto() async {
+    try {
+      final bytes = await _repo.getPhotoBytes(widget.workerId);
+      if (mounted) setState(() => _photo = bytes);
+    } on ApiException {
+      // نتجاهل الخطأ.
+    }
+  }
+
   Widget _buildFile(BuildContext context, AdminWorkerFile file) {
     final l10n = context.l10n;
     final theme = Theme.of(context);
@@ -209,11 +223,14 @@ class _AdminFileReviewScreenState extends ConsumerState<AdminFileReviewScreen> {
             CircleAvatar(
               radius: 28,
               backgroundColor: scheme.primaryContainer,
-              child: Text(
-                initialOf(file.displayName),
-                style: theme.textTheme.titleLarge
-                    ?.copyWith(color: scheme.onPrimaryContainer),
-              ),
+              backgroundImage: _photo == null ? null : MemoryImage(_photo!),
+              child: _photo == null
+                  ? Text(
+                      initialOf(file.displayName),
+                      style: theme.textTheme.titleLarge
+                          ?.copyWith(color: scheme.onPrimaryContainer),
+                    )
+                  : null,
             ),
             const SizedBox(width: AppSpacing.s2),
             Expanded(

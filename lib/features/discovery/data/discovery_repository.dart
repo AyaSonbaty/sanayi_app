@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/network/api_client.dart';
@@ -29,6 +31,9 @@ class DiscoveryRepository {
 
     return WorkerPage.fromJson(await _api.getJson('/workers', query: query));
   }
+
+  /// صورة الصنايعي (بالتوكن). بترمي ApiException لو مفيش صورة.
+  Future<Uint8List> getWorkerPhoto(String id) => _api.getBytes('/workers/$id/photo');
 
   Future<WorkerPublicProfile> getWorker(String id) async =>
       WorkerPublicProfile.fromJson(await _api.getJson('/workers/$id'));

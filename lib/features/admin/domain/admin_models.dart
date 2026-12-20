@@ -114,6 +114,7 @@ class AdminWorkerFile {
     required this.adminNote,
     required this.rejectionReason,
     required this.documents,
+    this.hasPhoto = false,
   });
 
   factory AdminWorkerFile.fromJson(Map<String, dynamic> json) =>
@@ -133,6 +134,7 @@ class AdminWorkerFile {
         documents: (json['documents'] as List<dynamic>? ?? [])
             .map((e) => WorkerDocument.fromJson(e as Map<String, dynamic>))
             .toList(),
+        hasPhoto: json['hasPhoto'] as bool? ?? false,
       );
 
   final String workerId;
@@ -148,4 +150,5 @@ class AdminWorkerFile {
   final String? adminNote;
   final String? rejectionReason;
   final List<WorkerDocument> documents;
+  final bool hasPhoto;
 }
